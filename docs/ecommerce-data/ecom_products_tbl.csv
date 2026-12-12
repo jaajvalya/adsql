@@ -1,0 +1,1201 @@
+product_id,product_name,category,brand,price,cost,stock_qty,created_at,status
+1,Samsung Pro Phone,mobile,Samsung,85616.29,40884.06,1912,2000-03-10,active
+2,Realme Max Handset,mobile,Realme,37471.50,29886.71,4932,2011-05-12,active
+3,Xiaomi Ultra Smartphone,mobile,Xiaomi,21572.79,16636.53,3767,2019-02-01,active
+4,Google Premium Smartphone,mobile,Google,31352.67,16898.21,2193,2009-08-13,out_of_stock
+5,Samsung Essential Phone,mobile,Samsung,96886.40,45376.16,1100,2020-12-14,discontinued
+6,Xiaomi Modern Smartphone,mobile,Xiaomi,71891.28,39325.72,3254,2022-09-22,discontinued
+7,Vivo Essential Phone,mobile,Vivo,81218.58,46724.75,1507,2002-07-26,active
+8,Xiaomi Ultra Handset,mobile,Xiaomi,23839.34,18634.97,2765,2003-06-03,active
+9,OnePlus Neo Handset,mobile,OnePlus,58757.67,45000.11,1482,2015-12-03,out_of_stock
+10,OnePlus Modern Phone,mobile,OnePlus,50309.34,40830.81,666,2015-07-28,out_of_stock
+11,Motorola Plus Phone,mobile,Motorola,63501.32,36956.66,775,2012-08-07,active
+12,Realme Modern Smartphone,mobile,Realme,65572.80,43089.14,1875,2023-10-24,active
+13,Realme Classic Phone,mobile,Realme,85629.20,40287.93,4780,2005-01-23,active
+14,Samsung Smart Phone,mobile,Samsung,64484.73,43413.92,4117,2008-03-07,active
+15,OnePlus Modern Smartphone,mobile,OnePlus,37992.39,22564.32,2005,2012-03-20,active
+16,Google Eco Phone,mobile,Google,82968.12,38095.78,743,2022-03-01,out_of_stock
+17,Google Lite Handset,mobile,Google,64889.68,35854.55,2480,2026-03-01,out_of_stock
+18,Vivo Modern Handset,mobile,Vivo,30512.00,16590.05,441,2010-08-08,active
+19,Realme Smart Smartphone,mobile,Realme,12533.75,7339.77,1892,2006-10-10,active
+20,OnePlus Studio Phone,mobile,OnePlus,26089.05,13455.69,95,2016-09-02,active
+21,Motorola Lite Handset,mobile,Motorola,24844.80,16727.46,3507,2011-10-05,out_of_stock
+22,Xiaomi Classic Phone,mobile,Xiaomi,33885.62,26436.47,2539,2023-11-30,active
+23,Realme Compact Smartphone,mobile,Realme,21124.70,14024.07,2271,2017-05-28,out_of_stock
+24,Realme Eco Smartphone,mobile,Realme,56607.45,38345.18,2980,2008-12-08,active
+25,Xiaomi Modern Handset,mobile,Xiaomi,62022.89,30384.81,1000,2007-04-23,out_of_stock
+26,OnePlus Essential Phone,mobile,OnePlus,106634.05,53003.15,4674,2004-06-30,active
+27,Xiaomi Premium Smartphone,mobile,Xiaomi,34646.29,24693.82,4890,2009-06-14,active
+28,OnePlus Lite Smartphone,mobile,OnePlus,16309.59,12751.67,1291,2007-10-07,active
+29,Samsung Eco Handset,mobile,Samsung,108319.06,69179.44,1842,2000-08-05,active
+30,Apple Neo Smartphone,mobile,Apple,88809.61,44149.97,284,2023-09-26,discontinued
+31,OnePlus Classic Phone,mobile,OnePlus,113900.07,96159.37,3746,2008-09-08,out_of_stock
+32,Vivo Edge Smartphone,mobile,Vivo,16593.46,10972.22,4869,2020-01-17,active
+33,Xiaomi Max Phone,mobile,Xiaomi,48892.27,34227.26,3314,2003-08-12,active
+34,Google Prime Handset,mobile,Google,90073.35,70814.35,3818,2000-07-03,out_of_stock
+35,Google Max Phone,mobile,Google,61436.72,39901.29,224,2010-03-06,active
+36,Motorola Modern Smartphone,mobile,Motorola,27191.10,15881.82,4195,2016-06-29,active
+37,Realme Plus Smartphone,mobile,Realme,70193.59,48579.21,3299,2017-10-22,discontinued
+38,Samsung Eco Phone,mobile,Samsung,81305.55,36854.03,1345,2021-07-27,active
+39,OnePlus Modern Smartphone,mobile,OnePlus,35664.37,27860.89,4444,2010-03-18,active
+40,Samsung Ultra Handset,mobile,Samsung,11158.41,9244.93,3345,2025-03-24,active
+41,OnePlus Prime Handset,mobile,OnePlus,82617.65,44879.69,2163,2003-07-19,active
+42,Google Edge Handset,mobile,Google,117579.30,68301.59,2507,2025-09-25,active
+43,Apple Essential Handset,mobile,Apple,91173.78,59854.72,3993,2021-01-17,out_of_stock
+44,Realme Compact Handset,mobile,Realme,119543.12,81206.66,4588,2000-12-07,active
+45,Apple Neo Handset,mobile,Apple,49072.82,35829.35,3475,2020-04-18,active
+46,Xiaomi Premium Phone,mobile,Xiaomi,111173.28,78209.80,4014,2001-08-10,active
+47,OnePlus Lite Phone,mobile,OnePlus,82887.09,57901.07,3525,2019-04-09,discontinued
+48,Google Eco Phone,mobile,Google,115606.81,53729.03,2896,2005-01-13,discontinued
+49,Samsung Premium Smartphone,mobile,Samsung,29909.14,17193.08,252,2008-06-12,active
+50,Realme Smart Phone,mobile,Realme,10117.30,6021.30,220,2016-03-17,active
+51,Motorola Compact Phone,mobile,Motorola,100527.36,53406.27,3282,2022-11-24,active
+52,Google Pro Handset,mobile,Google,10115.07,4990.28,1117,2024-12-15,active
+53,OnePlus Edge Handset,mobile,OnePlus,24256.69,19816.52,90,2000-09-05,active
+54,Motorola Smart Smartphone,mobile,Motorola,41672.83,23313.68,563,2023-10-04,discontinued
+55,Vivo Edge Phone,mobile,Vivo,71177.49,34933.43,2381,2006-07-15,active
+56,OnePlus Air Handset,mobile,OnePlus,56993.31,34760.13,1999,2010-08-22,active
+57,Realme Modern Phone,mobile,Realme,29789.51,22550.51,2296,2026-03-29,active
+58,Motorola Elite Phone,mobile,Motorola,76774.59,35067.23,2394,2014-06-30,out_of_stock
+59,Samsung Air Phone,mobile,Samsung,30826.80,14998.94,3013,2010-11-08,active
+60,Motorola Elite Phone,mobile,Motorola,89848.75,52545.85,4948,2016-05-17,active
+61,Samsung Classic Handset,mobile,Samsung,85932.65,71211.91,2608,2004-08-21,active
+62,Vivo Smart Phone,mobile,Vivo,107955.06,56809.88,1943,2025-08-31,active
+63,Realme Classic Smartphone,mobile,Realme,24101.53,10858.62,2234,2014-04-20,active
+64,Samsung Compact Phone,mobile,Samsung,9193.60,6450.66,4712,2010-07-07,out_of_stock
+65,Samsung Plus Phone,mobile,Samsung,25562.21,17926.33,255,2019-01-01,active
+66,Samsung Ultra Phone,mobile,Samsung,40747.18,23895.38,4572,2021-09-20,active
+67,Realme Edge Smartphone,mobile,Realme,59706.27,39011.99,3302,2006-04-28,active
+68,Xiaomi Studio Phone,mobile,Xiaomi,53931.01,39355.02,4569,2004-05-12,out_of_stock
+69,Samsung Smart Handset,mobile,Samsung,30111.68,22786.56,1167,2003-04-16,active
+70,Vivo Prime Phone,mobile,Vivo,89834.96,43925.89,2105,2006-07-09,active
+71,OnePlus Max Handset,mobile,OnePlus,39971.20,27905.05,2311,2004-05-05,discontinued
+72,OnePlus Prime Phone,mobile,OnePlus,18326.90,11457.40,648,2001-01-13,discontinued
+73,Samsung Elite Smartphone,mobile,Samsung,14086.84,11350.75,4456,2012-03-11,out_of_stock
+74,Apple Prime Smartphone,mobile,Apple,27448.26,15760.71,4521,2024-12-17,out_of_stock
+75,Realme Neo Phone,mobile,Realme,82799.89,37927.64,1528,2002-10-15,active
+76,Xiaomi Premium Handset,mobile,Xiaomi,105767.35,48855.89,2202,2008-07-12,discontinued
+77,Motorola Studio Phone,mobile,Motorola,81597.92,37019.23,3478,2010-12-02,active
+78,Samsung Modern Handset,mobile,Samsung,108140.28,85938.76,2540,2018-01-22,active
+79,Motorola Smart Smartphone,mobile,Motorola,18564.22,12887.25,590,2018-09-04,active
+80,Apple Smart Smartphone,mobile,Apple,93379.61,65627.09,3721,2011-10-17,active
+81,Google Edge Phone,mobile,Google,56079.81,43183.71,2132,2023-07-20,active
+82,Realme Prime Phone,mobile,Realme,89967.18,76088.88,2595,2023-11-28,active
+83,Realme Lite Phone,mobile,Realme,65489.84,54889.36,4136,2003-01-28,active
+84,Realme Pro Smartphone,mobile,Realme,30886.75,15503.28,3698,2001-01-20,active
+85,OnePlus Max Smartphone,mobile,OnePlus,44766.16,35077.42,1873,2012-01-09,out_of_stock
+86,Xiaomi Elite Phone,mobile,Xiaomi,110386.65,67527.89,3307,2012-07-25,active
+87,Xiaomi Studio Smartphone,mobile,Xiaomi,108343.85,67022.72,230,2009-05-16,active
+88,Google Classic Smartphone,mobile,Google,102641.17,86198.20,1320,2000-01-31,active
+89,OnePlus Prime Handset,mobile,OnePlus,32807.43,16757.31,3041,2025-05-06,active
+90,Xiaomi Edge Phone,mobile,Xiaomi,99358.24,73871.61,3058,2010-10-02,active
+91,Google Air Smartphone,mobile,Google,79453.58,42073.66,80,2000-11-01,active
+92,Vivo Compact Phone,mobile,Vivo,117435.06,60274.16,1385,2014-07-21,active
+93,Google Neo Phone,mobile,Google,34830.06,29295.69,707,2004-01-30,active
+94,OnePlus Essential Smartphone,mobile,OnePlus,31525.67,15944.03,3560,2019-09-15,out_of_stock
+95,Vivo Essential Handset,mobile,Vivo,13727.81,10344.33,2186,2024-12-05,active
+96,OnePlus Pro Phone,mobile,OnePlus,44750.96,32868.38,4323,2026-11-18,out_of_stock
+97,Google Modern Handset,mobile,Google,43020.56,22145.11,1797,2021-05-09,active
+98,Motorola Ultra Handset,mobile,Motorola,54039.90,29350.94,4144,2000-05-26,active
+99,Xiaomi Compact Phone,mobile,Xiaomi,21184.14,14382.46,1456,2020-07-25,active
+100,Vivo Compact Smartphone,mobile,Vivo,61768.08,47959.73,3806,2024-08-21,active
+101,Apple Max Notebook,laptop,Apple,186441.46,131994.66,4050,2025-05-27,active
+102,HP Eco Notebook,laptop,HP,69859.63,46967.20,4966,2015-06-26,active
+103,HP Lite Laptop,laptop,HP,164933.19,96071.49,3173,2015-09-27,active
+104,MSI Studio Notebook,laptop,MSI,27505.30,17847.47,4898,2006-04-11,out_of_stock
+105,HP Compact Notebook,laptop,HP,237089.36,198962.55,3017,2023-05-10,active
+106,Acer Ultra Notebook,laptop,Acer,157177.12,91607.94,4575,2019-09-04,active
+107,Microsoft Ultra Ultrabook,laptop,Microsoft,197301.66,159507.89,951,2008-09-24,active
+108,Apple Ultra Notebook,laptop,Apple,99338.50,58600.02,817,2023-04-16,active
+109,MSI Air Laptop,laptop,MSI,121425.78,92855.61,4764,2023-01-22,out_of_stock
+110,HP Pro Laptop,laptop,HP,245567.51,143884.20,412,2007-06-21,discontinued
+111,Lenovo Premium Notebook,laptop,Lenovo,90659.11,75766.53,4327,2002-12-06,active
+112,Asus Classic Notebook,laptop,Asus,178033.20,83351.57,529,2021-05-09,out_of_stock
+113,Asus Modern Laptop,laptop,Asus,195126.31,92058.93,3423,2011-06-18,active
+114,MSI Max Laptop,laptop,MSI,46957.97,29525.79,4125,2006-08-26,out_of_stock
+115,Asus Classic Laptop,laptop,Asus,164994.55,115120.64,1587,2002-02-12,active
+116,Microsoft Ultra Notebook,laptop,Microsoft,40764.12,32176.59,3459,2022-06-23,active
+117,MSI Compact Notebook,laptop,MSI,210229.05,119764.75,1857,2001-04-14,active
+118,Apple Classic Notebook,laptop,Apple,226440.73,123956.99,101,2016-03-29,discontinued
+119,Acer Pro Ultrabook,laptop,Acer,84198.82,42605.46,1155,2020-04-02,active
+120,Microsoft Studio Notebook,laptop,Microsoft,55477.81,31592.50,2256,2026-07-23,active
+121,Asus Air Notebook,laptop,Asus,98495.51,61566.94,1050,2025-05-29,active
+122,Microsoft Classic Ultrabook,laptop,Microsoft,144031.61,80618.95,2717,2009-05-27,active
+123,Microsoft Max Laptop,laptop,Microsoft,227047.28,107330.81,3872,2000-07-17,discontinued
+124,Asus Edge Notebook,laptop,Asus,131071.39,61447.05,767,2010-05-11,active
+125,Lenovo Max Ultrabook,laptop,Lenovo,59044.09,46403.88,274,2011-09-08,out_of_stock
+126,Apple Neo Notebook,laptop,Apple,201388.01,122272.27,2759,2003-03-05,discontinued
+127,Microsoft Pro Ultrabook,laptop,Microsoft,249702.04,200236.04,1957,2003-09-07,active
+128,Lenovo Max Laptop,laptop,Lenovo,80026.42,50565.12,1988,2025-01-13,active
+129,Lenovo Compact Laptop,laptop,Lenovo,239232.32,178709.48,497,2021-05-31,active
+130,HP Essential Notebook,laptop,HP,188499.28,121523.93,4928,2019-10-06,active
+131,Dell Plus Notebook,laptop,Dell,225677.78,117773.85,4381,2023-12-30,active
+132,Dell Prime Notebook,laptop,Dell,178335.81,118236.77,2193,2002-08-25,active
+133,Dell Pro Ultrabook,laptop,Dell,173205.22,120392.82,4175,2026-09-21,active
+134,Apple Eco Ultrabook,laptop,Apple,103860.97,62290.05,3842,2011-05-05,discontinued
+135,Acer Essential Ultrabook,laptop,Acer,111795.22,64922.48,4991,2009-08-21,active
+136,Apple Neo Laptop,laptop,Apple,46211.52,23168.61,3982,2001-04-21,out_of_stock
+137,Apple Edge Ultrabook,laptop,Apple,242745.58,136644.82,3724,2005-12-31,out_of_stock
+138,Dell Plus Laptop,laptop,Dell,235197.16,134131.02,4837,2010-04-11,active
+139,Asus Studio Laptop,laptop,Asus,91100.26,59364.04,2577,2010-02-20,active
+140,HP Modern Ultrabook,laptop,HP,25888.73,14359.04,3739,2023-07-23,active
+141,Lenovo Neo Notebook,laptop,Lenovo,179191.30,142878.75,3477,2023-02-13,out_of_stock
+142,Microsoft Eco Notebook,laptop,Microsoft,39310.81,27563.04,3879,2008-02-24,active
+143,Acer Max Ultrabook,laptop,Acer,239292.42,109612.88,2102,2007-06-22,discontinued
+144,Lenovo Ultra Notebook,laptop,Lenovo,193962.97,153934.44,3917,2018-08-26,active
+145,Dell Edge Laptop,laptop,Dell,177852.11,113366.44,3017,2018-10-13,discontinued
+146,Microsoft Classic Ultrabook,laptop,Microsoft,157463.77,124474.85,3282,2012-04-15,active
+147,Lenovo Classic Ultrabook,laptop,Lenovo,66788.65,34690.62,3711,2025-12-27,active
+148,Microsoft Modern Notebook,laptop,Microsoft,209409.96,165619.64,709,2020-12-20,discontinued
+149,Apple Prime Notebook,laptop,Apple,100219.87,73713.79,1272,2001-10-10,active
+150,Microsoft Modern Laptop,laptop,Microsoft,174192.01,128021.46,4147,2017-01-03,active
+151,Acer Max Laptop,laptop,Acer,249597.11,175219.64,3735,2013-08-12,active
+152,Acer Elite Ultrabook,laptop,Acer,238525.03,149651.87,3156,2021-08-30,active
+153,HP Compact Notebook,laptop,HP,101833.43,48779.66,24,2000-02-28,active
+154,HP Essential Laptop,laptop,HP,210975.57,131049.48,3555,2009-07-23,active
+155,Acer Premium Laptop,laptop,Acer,40318.40,31903.34,2266,2012-09-21,active
+156,HP Eco Laptop,laptop,HP,82963.06,56116.83,4824,2021-11-20,discontinued
+157,Acer Plus Laptop,laptop,Acer,91933.58,43884.28,2807,2007-05-22,active
+158,Acer Eco Ultrabook,laptop,Acer,246507.53,129247.82,552,2011-01-19,discontinued
+159,Lenovo Prime Laptop,laptop,Lenovo,206612.89,163368.47,304,2017-03-04,active
+160,Acer Studio Laptop,laptop,Acer,73766.03,56445.53,1990,2009-02-21,discontinued
+161,Dell Prime Ultrabook,laptop,Dell,171356.56,123223.71,177,2018-08-05,active
+162,Dell Classic Ultrabook,laptop,Dell,169753.69,95089.08,2518,2016-03-13,discontinued
+163,MSI Neo Notebook,laptop,MSI,157625.99,132122.66,1326,2001-05-11,out_of_stock
+164,Apple Ultra Ultrabook,laptop,Apple,83280.57,61919.64,2280,2018-09-16,active
+165,Microsoft Air Notebook,laptop,Microsoft,93711.81,52789.77,4447,2003-03-14,active
+166,MSI Elite Notebook,laptop,MSI,179916.00,96586.60,3817,2001-11-23,out_of_stock
+167,Dell Max Notebook,laptop,Dell,125728.39,81699.73,2994,2004-10-02,active
+168,Asus Smart Ultrabook,laptop,Asus,191616.09,121473.78,3556,2009-09-30,active
+169,Dell Max Ultrabook,laptop,Dell,128476.69,61511.70,122,2022-02-23,active
+170,MSI Prime Ultrabook,laptop,MSI,169448.44,128488.26,4821,2011-06-05,discontinued
+171,Microsoft Ultra Laptop,laptop,Microsoft,48390.09,25034.52,4515,2020-03-09,discontinued
+172,Dell Eco Notebook,laptop,Dell,103853.63,77354.09,667,2017-01-08,discontinued
+173,HP Lite Notebook,laptop,HP,239849.62,116696.54,404,2006-04-07,active
+174,Acer Elite Notebook,laptop,Acer,207498.49,164913.72,3771,2005-06-14,active
+175,Microsoft Edge Notebook,laptop,Microsoft,40882.55,20741.92,1691,2025-09-01,active
+176,Apple Premium Notebook,laptop,Apple,62130.20,29761.75,3038,2011-04-30,out_of_stock
+177,Microsoft Plus Laptop,laptop,Microsoft,191065.26,146759.17,2542,2002-12-29,active
+178,Microsoft Pro Laptop,laptop,Microsoft,187478.00,130747.16,517,2009-02-03,active
+179,Microsoft Studio Notebook,laptop,Microsoft,160270.09,100988.44,2046,2011-04-28,discontinued
+180,Microsoft Lite Notebook,laptop,Microsoft,191777.33,86482.83,4210,2025-11-18,active
+181,MSI Pro Ultrabook,laptop,MSI,176493.40,81493.82,1987,2002-12-21,active
+182,Apple Elite Laptop,laptop,Apple,199433.80,90873.75,3937,2016-01-14,active
+183,Dell Studio Laptop,laptop,Dell,170738.95,82303.35,4980,2009-06-20,active
+184,Dell Modern Ultrabook,laptop,Dell,93946.94,43144.87,1390,2017-11-11,active
+185,Acer Modern Ultrabook,laptop,Acer,47824.11,30872.88,4940,2009-03-15,discontinued
+186,Acer Premium Notebook,laptop,Acer,119111.59,84127.12,4731,2000-05-29,active
+187,Dell Compact Notebook,laptop,Dell,111419.06,60090.62,3016,2025-11-22,discontinued
+188,Apple Classic Laptop,laptop,Apple,136789.08,99223.32,3331,2002-08-29,active
+189,HP Studio Notebook,laptop,HP,196106.26,106938.26,1091,2025-10-27,discontinued
+190,Asus Compact Laptop,laptop,Asus,133182.27,107098.42,2633,2018-09-25,active
+191,Dell Elite Ultrabook,laptop,Dell,32824.01,25801.28,147,2001-11-20,out_of_stock
+192,MSI Neo Ultrabook,laptop,MSI,51419.55,23630.75,1344,2016-05-08,active
+193,MSI Smart Notebook,laptop,MSI,128245.96,107905.51,946,2025-10-05,active
+194,Dell Elite Laptop,laptop,Dell,177698.44,97938.40,275,2002-12-03,out_of_stock
+195,Microsoft Compact Laptop,laptop,Microsoft,114689.30,63145.41,1642,2008-01-04,active
+196,MSI Smart Ultrabook,laptop,MSI,43236.52,34712.19,2170,2004-06-01,active
+197,HP Prime Notebook,laptop,HP,146735.50,115088.06,2282,2019-06-16,active
+198,Microsoft Neo Notebook,laptop,Microsoft,163716.17,101609.64,2899,2012-03-03,discontinued
+199,Dell Ultra Notebook,laptop,Dell,175510.11,105684.87,833,2010-12-27,active
+200,MSI Max Ultrabook,laptop,MSI,231641.94,157208.60,915,2014-12-19,active
+201,Anker Edge Headphones,electronics,Anker,74599.82,55403.02,1783,2005-03-06,active
+202,Panasonic Studio PowerBank,electronics,Panasonic,68479.15,56565.08,1212,2008-08-06,active
+203,Anker Modern Camera,electronics,Anker,72645.14,53585.34,2944,2022-07-30,active
+204,Sony Elite Camera,electronics,Sony,58160.77,33341.93,2241,2004-04-11,out_of_stock
+205,Philips Eco Camera,electronics,Philips,53413.73,41348.20,4666,2019-04-06,active
+206,LG Eco Charger,electronics,LG,32318.63,26695.39,2909,2012-07-08,active
+207,LG Premium Tablet,electronics,LG,6511.78,4249.05,2045,2010-03-10,active
+208,Bose Plus Camera,electronics,Bose,19637.61,11448.57,4300,2011-07-10,discontinued
+209,Sony Ultra Camera,electronics,Sony,49146.31,35298.04,1862,2018-01-18,active
+210,Bose Max Headphones,electronics,Bose,42634.83,20464.18,3154,2022-12-17,active
+211,Panasonic Plus PowerBank,electronics,Panasonic,24507.54,16606.18,949,2023-06-01,active
+212,Logitech Neo Router,electronics,Logitech,12525.05,10254.04,917,2008-06-04,discontinued
+213,Panasonic Prime Charger,electronics,Panasonic,74476.75,50571.70,4473,2017-08-08,discontinued
+214,Bose Essential Charger,electronics,Bose,75235.43,51538.43,3624,2022-12-25,active
+215,Anker Essential Speaker,electronics,Anker,9102.72,5889.87,4883,2000-12-09,active
+216,JBL Studio Headphones,electronics,JBL,74427.75,35424.18,1055,2008-10-27,discontinued
+217,Sony Premium Tablet,electronics,Sony,9528.89,5970.05,4520,2009-07-02,discontinued
+218,Bose Classic Tablet,electronics,Bose,73855.97,38848.50,1959,2011-07-17,active
+219,Bose Essential Tablet,electronics,Bose,53272.02,27711.29,3815,2021-09-21,discontinued
+220,Panasonic Elite Headphones,electronics,Panasonic,28831.29,13550.84,4582,2012-08-31,active
+221,LG Max Camera,electronics,LG,31877.32,19176.34,3349,2015-01-31,discontinued
+222,Logitech Elite PowerBank,electronics,Logitech,79896.59,48677.19,3618,2016-10-17,active
+223,Logitech Compact PowerBank,electronics,Logitech,57506.63,42966.91,2179,2010-12-31,active
+224,JBL Plus Tablet,electronics,JBL,60508.71,42047.08,4998,2001-07-31,out_of_stock
+225,Logitech Elite Speaker,electronics,Logitech,51203.35,39324.26,1481,2009-05-06,active
+226,Logitech Modern Headphones,electronics,Logitech,46860.35,26423.88,2515,2003-10-19,out_of_stock
+227,JBL Classic Router,electronics,JBL,70139.38,49414.44,258,2013-09-25,active
+228,Sony Studio Tablet,electronics,Sony,55044.43,40505.50,3634,2011-08-15,discontinued
+229,Sony Premium PowerBank,electronics,Sony,57051.09,36383.53,2225,2019-11-24,active
+230,Bose Premium Tablet,electronics,Bose,28034.44,22739.02,1465,2000-12-12,discontinued
+231,Sony Eco PowerBank,electronics,Sony,26579.37,15557.85,2344,2001-07-01,active
+232,Panasonic Smart Router,electronics,Panasonic,66259.50,43405.83,3551,2003-09-23,active
+233,JBL Essential Camera,electronics,JBL,12857.38,8475.87,858,2020-10-05,out_of_stock
+234,Philips Max Camera,electronics,Philips,34886.95,20928.21,4903,2017-08-05,out_of_stock
+235,Philips Studio Tablet,electronics,Philips,63749.73,32055.42,695,2017-09-18,active
+236,JBL Compact Tablet,electronics,JBL,60981.19,51796.76,1106,2012-06-05,out_of_stock
+237,Logitech Studio Router,electronics,Logitech,59301.78,46727.47,4396,2001-07-13,active
+238,Sony Pro Speaker,electronics,Sony,38519.52,22871.02,717,2021-09-06,active
+239,LG Essential Headphones,electronics,LG,32360.36,25331.63,3579,2010-11-12,active
+240,Anker Prime PowerBank,electronics,Anker,22303.62,12084.94,3733,2005-10-20,discontinued
+241,JBL Essential Charger,electronics,JBL,20791.62,15679.18,3125,2005-10-10,active
+242,Logitech Premium Camera,electronics,Logitech,16882.36,12171.42,3507,2009-01-18,active
+243,Philips Eco Speaker,electronics,Philips,29102.29,19076.97,3044,2020-03-09,active
+244,Panasonic Edge Camera,electronics,Panasonic,65937.98,45617.72,295,2005-12-16,active
+245,Panasonic Essential Router,electronics,Panasonic,76054.09,48435.36,4514,2022-11-14,discontinued
+246,Logitech Prime Charger,electronics,Logitech,21132.65,15560.92,987,2009-09-13,discontinued
+247,Panasonic Prime Speaker,electronics,Panasonic,4981.88,4050.25,1984,2021-09-21,active
+248,Panasonic Premium Router,electronics,Panasonic,28337.28,23697.82,4309,2018-08-17,active
+249,LG Essential Camera,electronics,LG,1796.97,1501.41,4832,2019-07-03,discontinued
+250,Logitech Eco PowerBank,electronics,Logitech,17362.00,9866.31,2735,2017-09-21,active
+251,Logitech Plus PowerBank,electronics,Logitech,11005.95,8907.47,233,2008-08-16,discontinued
+252,JBL Edge Tablet,electronics,JBL,44129.35,36427.88,298,2022-05-07,active
+253,Anker Eco Camera,electronics,Anker,41390.66,21213.90,1656,2000-11-05,active
+254,Logitech Air Router,electronics,Logitech,64301.55,35199.00,1111,2003-12-21,active
+255,Logitech Lite Tablet,electronics,Logitech,41234.79,19904.07,4604,2025-02-16,discontinued
+256,Logitech Lite Router,electronics,Logitech,16393.82,9185.65,323,2023-05-14,out_of_stock
+257,Logitech Neo Camera,electronics,Logitech,60948.32,50451.52,2376,2010-02-23,active
+258,Philips Classic Camera,electronics,Philips,75410.86,43452.07,4518,2018-02-28,out_of_stock
+259,JBL Smart Router,electronics,JBL,53421.94,38540.60,4706,2024-05-15,active
+260,JBL Classic Speaker,electronics,JBL,12947.20,7889.74,3373,2022-10-26,active
+261,Logitech Modern Camera,electronics,Logitech,33088.03,15202.30,91,2000-04-22,discontinued
+262,Philips Edge Speaker,electronics,Philips,37696.75,30272.07,241,2001-12-19,out_of_stock
+263,Anker Edge Router,electronics,Anker,49280.95,27462.58,4508,2012-04-17,out_of_stock
+264,Bose Edge Speaker,electronics,Bose,76335.53,41356.04,4266,2011-01-18,active
+265,Logitech Premium Router,electronics,Logitech,22087.97,14811.87,1401,2012-01-04,discontinued
+266,JBL Premium Speaker,electronics,JBL,50356.82,40358.70,2692,2019-03-22,active
+267,JBL Compact Tablet,electronics,JBL,56166.29,34488.32,4469,2005-08-09,active
+268,Anker Prime Charger,electronics,Anker,65703.32,51372.49,1927,2019-06-21,active
+269,Sony Air Charger,electronics,Sony,20872.21,13152.93,744,2015-03-12,active
+270,Sony Elite Camera,electronics,Sony,46359.29,23661.36,3101,2022-04-05,active
+271,Anker Modern Charger,electronics,Anker,20060.89,14936.22,3309,2008-02-19,active
+272,Bose Eco Headphones,electronics,Bose,55323.66,44720.36,4753,2003-02-28,out_of_stock
+273,Logitech Plus Camera,electronics,Logitech,8008.23,6687.54,3222,2005-11-07,active
+274,Philips Pro Charger,electronics,Philips,25894.74,20581.17,19,2021-06-18,active
+275,Panasonic Essential Router,electronics,Panasonic,40547.41,26158.23,1747,2018-04-11,active
+276,LG Edge Tablet,electronics,LG,16604.81,8852.23,1962,2022-11-25,active
+277,Anker Essential Headphones,electronics,Anker,59327.00,31709.28,714,2004-03-16,discontinued
+278,Panasonic Compact PowerBank,electronics,Panasonic,54568.69,43334.07,3287,2000-03-25,active
+279,Bose Elite Charger,electronics,Bose,65306.01,45163.86,1441,2022-10-26,active
+280,Sony Max Speaker,electronics,Sony,17016.44,11358.42,3453,2007-09-07,active
+281,JBL Plus Speaker,electronics,JBL,43121.09,35321.01,4534,2019-10-04,active
+282,Bose Max Tablet,electronics,Bose,51530.71,41893.31,820,2021-05-27,active
+283,Anker Essential Headphones,electronics,Anker,2707.83,1232.73,2854,2014-11-09,out_of_stock
+284,LG Premium Router,electronics,LG,73738.21,50757.77,237,2014-10-29,active
+285,Logitech Plus Camera,electronics,Logitech,39139.44,20940.23,1387,2009-03-03,discontinued
+286,Logitech Eco Router,electronics,Logitech,68687.86,51818.34,1992,2004-12-16,active
+287,Philips Smart Headphones,electronics,Philips,28411.69,19079.91,1260,2012-06-04,active
+288,Philips Max Tablet,electronics,Philips,34015.53,27470.12,1859,2015-12-17,active
+289,Anker Ultra Camera,electronics,Anker,20849.97,14035.92,727,2002-06-16,active
+290,Logitech Air Charger,electronics,Logitech,29202.01,19394.35,809,2003-07-26,active
+291,Logitech Elite Speaker,electronics,Logitech,56990.72,29518.87,3003,2020-02-04,active
+292,Panasonic Classic Speaker,electronics,Panasonic,65487.01,41300.29,4128,2018-05-16,active
+293,Bose Pro Headphones,electronics,Bose,33034.23,20707.92,1487,2004-11-10,active
+294,Bose Edge Charger,electronics,Bose,24680.38,18957.10,1205,2011-11-09,active
+295,Anker Essential Speaker,electronics,Anker,40604.37,29618.66,1577,2022-10-19,discontinued
+296,Philips Air Tablet,electronics,Philips,55375.74,28392.23,554,2023-02-12,active
+297,LG Neo Router,electronics,LG,50389.35,25864.21,4469,2009-09-21,active
+298,Logitech Essential Camera,electronics,Logitech,43450.61,33884.25,1654,2022-04-04,active
+299,Philips Pro Charger,electronics,Philips,18826.90,15778.43,2028,2011-07-28,active
+300,JBL Neo Speaker,electronics,JBL,69953.27,43828.80,3322,2022-11-28,active
+301,Nike Pro Jacket,clothing,Nike,3860.66,1898.83,4101,2022-08-01,discontinued
+302,Puma Edge Hoodie,clothing,Puma,1076.48,795.18,3207,2009-02-27,active
+303,H&M Neo Hoodie,clothing,H&M,2166.37,1665.75,2019,2002-04-28,active
+304,H&M Premium Hoodie,clothing,H&M,6232.47,2907.63,4000,2005-12-08,active
+305,Nike Eco Shirt,clothing,Nike,3911.15,2171.59,1606,2002-02-27,discontinued
+306,Zara Neo Jacket,clothing,Zara,6228.83,2836.83,2028,2001-05-11,active
+307,Uniqlo Prime Hoodie,clothing,Uniqlo,5837.00,3528.07,420,2008-04-23,discontinued
+308,Nike Ultra Hoodie,clothing,Nike,1437.14,1188.50,4299,2025-02-15,active
+309,Zara Plus Shirt,clothing,Zara,3658.87,1739.68,2040,2003-10-13,discontinued
+310,Nike Eco Dress,clothing,Nike,1537.65,1086.43,3351,2016-11-30,active
+311,Levi's Ultra Jeans,clothing,Levi's,4698.35,3315.25,3289,2007-12-31,active
+312,Gap Modern Jacket,clothing,Gap,2948.41,2425.59,3868,2008-10-01,out_of_stock
+313,Zara Classic Shirt,clothing,Zara,3969.65,2990.26,4042,2022-10-10,out_of_stock
+314,Zara Smart Jacket,clothing,Zara,4406.25,3080.27,800,2010-09-19,discontinued
+315,Uniqlo Plus Shorts,clothing,Uniqlo,1175.05,948.75,3726,2011-06-13,discontinued
+316,Uniqlo Neo Dress,clothing,Uniqlo,4512.25,3092.86,1687,2024-11-12,out_of_stock
+317,Nike Edge Shorts,clothing,Nike,7173.67,5533.20,2138,2016-07-19,active
+318,Levi's Modern Dress,clothing,Levi's,5034.69,4252.17,965,2006-03-15,active
+319,H&M Classic Shirt,clothing,H&M,6080.33,3986.39,983,2016-12-06,discontinued
+320,Gap Pro Dress,clothing,Gap,6605.60,3748.63,808,2025-01-23,discontinued
+321,Nike Lite Jeans,clothing,Nike,1043.67,783.76,4366,2003-08-09,active
+322,H&M Premium T-Shirt,clothing,H&M,5283.06,4415.28,2199,2025-06-19,discontinued
+323,Zara Compact T-Shirt,clothing,Zara,796.59,369.94,206,2021-12-06,active
+324,Gap Essential Jeans,clothing,Gap,3995.90,3114.33,4115,2025-09-03,active
+325,Adidas Lite Jacket,clothing,Adidas,4866.82,2958.25,4310,2026-06-16,active
+326,Zara Air Shorts,clothing,Zara,1648.46,760.78,2987,2007-03-14,active
+327,H&M Studio T-Shirt,clothing,H&M,6600.69,3630.07,3974,2007-06-08,out_of_stock
+328,Gap Edge Hoodie,clothing,Gap,1063.44,519.37,513,2014-03-17,active
+329,Puma Smart Shorts,clothing,Puma,3107.57,2371.33,185,2010-08-10,active
+330,Gap Max Dress,clothing,Gap,6548.69,3542.75,1864,2011-07-13,out_of_stock
+331,H&M Smart Shirt,clothing,H&M,2037.84,974.78,3629,2012-10-26,active
+332,Adidas Elite Jeans,clothing,Adidas,553.16,400.24,4904,2006-08-01,out_of_stock
+333,Zara Compact Hoodie,clothing,Zara,7575.87,4406.88,427,2013-03-20,active
+334,Gap Essential Shirt,clothing,Gap,7416.20,4764.94,1395,2011-02-15,active
+335,Levi's Elite Dress,clothing,Levi's,1102.08,774.93,2271,2025-08-23,active
+336,Uniqlo Prime Dress,clothing,Uniqlo,4098.60,2180.86,4236,2018-02-08,active
+337,H&M Neo Shorts,clothing,H&M,3473.40,1721.11,550,2023-02-18,out_of_stock
+338,Adidas Neo Hoodie,clothing,Adidas,5465.94,4413.99,1343,2014-04-07,out_of_stock
+339,Adidas Eco Jacket,clothing,Adidas,1704.59,1394.92,579,2009-04-25,active
+340,Zara Prime Shorts,clothing,Zara,1427.06,1031.89,3145,2007-05-24,active
+341,Gap Eco Hoodie,clothing,Gap,2766.78,1301.63,103,2011-01-01,active
+342,Uniqlo Premium T-Shirt,clothing,Uniqlo,5206.84,2735.67,2792,2016-09-28,out_of_stock
+343,Gap Ultra Hoodie,clothing,Gap,2336.58,1638.98,4624,2019-06-04,out_of_stock
+344,Adidas Max Hoodie,clothing,Adidas,2772.05,1991.65,464,2005-11-02,active
+345,Puma Elite Jacket,clothing,Puma,2565.84,1286.88,555,2011-10-24,active
+346,Gap Eco Jacket,clothing,Gap,7602.84,5288.45,2489,2010-05-07,out_of_stock
+347,Puma Elite Shorts,clothing,Puma,4888.13,3756.79,2574,2020-09-17,active
+348,Nike Air Hoodie,clothing,Nike,6139.87,4126.10,1637,2018-08-21,active
+349,Adidas Prime Jeans,clothing,Adidas,1854.73,1456.81,765,2025-03-01,active
+350,Levi's Ultra T-Shirt,clothing,Levi's,3612.37,2313.58,3152,2006-07-30,active
+351,Nike Elite Hoodie,clothing,Nike,6894.47,5483.58,1757,2001-04-07,active
+352,H&M Smart T-Shirt,clothing,H&M,6437.51,4055.60,2917,2007-01-25,out_of_stock
+353,Gap Edge Jeans,clothing,Gap,5232.70,2618.61,3690,2001-08-28,active
+354,Puma Elite Shorts,clothing,Puma,1459.86,1219.35,2645,2008-05-12,active
+355,Puma Eco T-Shirt,clothing,Puma,2311.51,1491.78,3307,2003-10-11,active
+356,Zara Prime Jacket,clothing,Zara,2142.65,1179.55,4958,2026-09-18,out_of_stock
+357,H&M Compact Shirt,clothing,H&M,417.98,341.83,4214,2002-10-24,active
+358,Gap Max Dress,clothing,Gap,6741.98,4270.83,4952,2001-07-28,active
+359,Puma Air Jeans,clothing,Puma,5011.84,3704.01,3646,2009-05-15,active
+360,Levi's Neo Shorts,clothing,Levi's,2990.02,2396.98,1873,2006-12-27,out_of_stock
+361,Uniqlo Elite Shorts,clothing,Uniqlo,2569.35,1407.22,90,2012-11-18,discontinued
+362,Puma Plus Jeans,clothing,Puma,4275.07,2093.61,1275,2024-07-15,out_of_stock
+363,Puma Compact Dress,clothing,Puma,7645.06,5705.45,3879,2007-11-16,active
+364,Puma Modern Shirt,clothing,Puma,7420.17,5505.57,1796,2003-01-11,active
+365,Nike Lite Dress,clothing,Nike,7578.63,3547.37,640,2009-12-27,out_of_stock
+366,Gap Plus Jacket,clothing,Gap,6474.14,3584.31,4863,2023-10-13,discontinued
+367,Adidas Studio Hoodie,clothing,Adidas,5626.98,3062.57,4103,2013-09-08,out_of_stock
+368,H&M Eco Jeans,clothing,H&M,1699.99,1018.29,2396,2000-11-28,active
+369,Adidas Classic Dress,clothing,Adidas,6517.83,5181.14,2851,2017-12-20,active
+370,Puma Pro T-Shirt,clothing,Puma,4555.81,2346.42,1928,2023-03-15,active
+371,Puma Lite Dress,clothing,Puma,4956.79,2976.97,2672,2015-06-24,active
+372,Uniqlo Smart Shirt,clothing,Uniqlo,6056.16,3209.63,2621,2008-09-13,active
+373,Uniqlo Eco Jeans,clothing,Uniqlo,879.13,598.58,3121,2008-05-12,discontinued
+374,Adidas Lite Shirt,clothing,Adidas,7489.85,5294.72,1096,2019-02-11,active
+375,Nike Smart Hoodie,clothing,Nike,4518.55,2384.11,423,2017-05-03,active
+376,Puma Ultra Jacket,clothing,Puma,7047.57,5724.12,2598,2010-04-07,out_of_stock
+377,Zara Neo Hoodie,clothing,Zara,5410.85,2720.79,1489,2013-02-17,discontinued
+378,Nike Pro T-Shirt,clothing,Nike,7754.38,4279.37,3274,2018-11-01,discontinued
+379,H&M Air Jacket,clothing,H&M,7181.01,4677.99,3805,2024-05-16,active
+380,Nike Lite Shirt,clothing,Nike,4714.21,2736.53,1799,2009-08-31,active
+381,Zara Ultra Shorts,clothing,Zara,2261.44,1262.41,699,2018-07-07,active
+382,Levi's Modern Jeans,clothing,Levi's,3178.87,1840.67,3210,2026-02-02,active
+383,Uniqlo Essential Hoodie,clothing,Uniqlo,3606.56,2252.83,486,2022-06-10,active
+384,Levi's Ultra Shorts,clothing,Levi's,6307.05,2885.07,3506,2000-05-20,active
+385,Adidas Studio Shirt,clothing,Adidas,1625.33,1235.23,3487,2023-08-22,active
+386,Puma Studio Jeans,clothing,Puma,3722.42,2529.40,2194,2003-11-16,out_of_stock
+387,Nike Prime Jacket,clothing,Nike,4661.31,2731.10,3365,2008-02-28,active
+388,Puma Prime Shorts,clothing,Puma,3124.50,1478.01,3348,2006-10-17,out_of_stock
+389,Adidas Compact Jacket,clothing,Adidas,5548.15,3067.72,2155,2016-09-06,active
+390,Levi's Edge Hoodie,clothing,Levi's,1897.35,1585.45,2969,2002-02-11,active
+391,Zara Neo Jacket,clothing,Zara,7378.28,5229.39,3907,2013-04-04,active
+392,Levi's Smart Jeans,clothing,Levi's,1386.67,913.00,3084,2006-10-17,out_of_stock
+393,Nike Ultra Hoodie,clothing,Nike,2074.58,1619.64,3133,2026-10-27,active
+394,H&M Classic Jeans,clothing,H&M,3320.98,2532.33,1876,2004-07-21,discontinued
+395,H&M Classic Hoodie,clothing,H&M,4876.54,2643.46,3696,2017-05-06,active
+396,Gap Edge Shirt,clothing,Gap,3814.54,2732.17,4094,2008-03-23,active
+397,Zara Lite T-Shirt,clothing,Zara,6481.67,4026.69,3605,2021-06-08,active
+398,Gap Max T-Shirt,clothing,Gap,5155.21,2990.98,4856,2017-12-07,active
+399,Gap Max Shirt,clothing,Gap,1599.13,1030.02,2736,2018-11-25,active
+400,Gap Neo Shirt,clothing,Gap,7086.59,3525.87,227,2011-05-04,active
+401,Wildcraft Pro Wallet,accessories,Wildcraft,491.91,320.75,3573,2007-04-16,active
+402,Fossil Ultra Bag,accessories,Fossil,10957.51,5665.77,4771,2001-01-03,active
+403,Fastrack Air Watch,accessories,Fastrack,641.26,428.35,1730,2025-03-05,active
+404,Fastrack Smart Belt,accessories,Fastrack,10194.71,5553.51,1646,2016-06-01,active
+405,American Tourister Neo Backpack,accessories,American Tourister,1014.28,851.78,628,2011-08-23,out_of_stock
+406,Fastrack Essential Belt,accessories,Fastrack,2425.80,1303.94,27,2013-02-24,active
+407,Fossil Smart Backpack,accessories,Fossil,7579.19,3592.32,784,2026-11-14,discontinued
+408,Timex Classic Belt,accessories,Timex,5035.08,2889.51,2398,2000-08-31,active
+409,Fastrack Eco Backpack,accessories,Fastrack,3594.57,1680.25,3563,2016-02-13,active
+410,Casio Classic Wallet,accessories,Casio,13456.90,7012.71,3036,2008-10-04,discontinued
+411,Fossil Neo Belt,accessories,Fossil,13788.08,6935.55,3802,2001-04-19,active
+412,Timex Smart Sunglasses,accessories,Timex,6083.45,3336.03,140,2010-02-05,active
+413,Fossil Classic Watch,accessories,Fossil,6023.34,3895.94,4365,2004-02-16,discontinued
+414,Wildcraft Plus Bag,accessories,Wildcraft,4286.65,2851.18,508,2008-11-10,active
+415,Casio Pro Wallet,accessories,Casio,10880.22,8794.05,2406,2016-10-21,out_of_stock
+416,Titan Max Wallet,accessories,Titan,2687.80,1994.86,1517,2024-04-24,discontinued
+417,Wildcraft Studio Bag,accessories,Wildcraft,948.07,431.84,785,2013-11-24,out_of_stock
+418,Casio Lite Sunglasses,accessories,Casio,3448.92,2786.10,1482,2013-10-30,active
+419,American Tourister Classic Backpack,accessories,American Tourister,7867.24,6038.58,1545,2003-03-07,active
+420,Fastrack Elite Belt,accessories,Fastrack,7484.89,6255.86,4500,2026-04-04,active
+421,Timex Essential Watch,accessories,Timex,9959.97,6589.33,2944,2018-06-04,active
+422,Ray-Ban Studio Bag,accessories,Ray-Ban,9862.33,5912.64,3682,2007-09-06,discontinued
+423,Titan Smart Sunglasses,accessories,Titan,3039.92,1735.56,947,2000-03-24,out_of_stock
+424,Fossil Max Bag,accessories,Fossil,14927.04,10807.96,4012,2022-07-21,active
+425,Wildcraft Compact Watch,accessories,Wildcraft,10259.61,8368.92,4466,2019-09-18,active
+426,Titan Premium Watch,accessories,Titan,7699.69,5078.18,2815,2017-02-26,discontinued
+427,Timex Neo Bag,accessories,Timex,9573.34,7240.24,1957,2013-07-06,active
+428,Timex Neo Bag,accessories,Timex,5450.72,4052.69,2802,2003-08-06,active
+429,Casio Max Belt,accessories,Casio,5482.75,3524.96,1382,2026-10-14,out_of_stock
+430,American Tourister Classic Wallet,accessories,American Tourister,3554.33,2771.30,1164,2025-09-23,active
+431,Fastrack Modern Sunglasses,accessories,Fastrack,14281.60,9386.72,4124,2010-07-30,active
+432,Wildcraft Neo Belt,accessories,Wildcraft,3090.86,2137.34,2779,2015-07-23,active
+433,Ray-Ban Lite Wallet,accessories,Ray-Ban,5215.14,3907.48,4597,2021-03-07,active
+434,Ray-Ban Plus Bag,accessories,Ray-Ban,2913.05,1977.50,2743,2009-09-24,out_of_stock
+435,Fastrack Eco Belt,accessories,Fastrack,1292.51,1011.75,928,2019-06-04,active
+436,Ray-Ban Prime Watch,accessories,Ray-Ban,12628.16,10436.03,4148,2017-01-25,discontinued
+437,Fastrack Premium Belt,accessories,Fastrack,1336.31,742.23,2253,2022-08-03,out_of_stock
+438,Timex Compact Bag,accessories,Timex,9042.19,4876.16,1019,2024-06-05,active
+439,Ray-Ban Eco Wallet,accessories,Ray-Ban,6973.41,5769.98,1002,2021-08-29,active
+440,Fastrack Essential Bag,accessories,Fastrack,13472.86,8426.40,1651,2021-07-16,active
+441,Ray-Ban Pro Belt,accessories,Ray-Ban,8001.32,3691.83,329,2022-04-04,discontinued
+442,American Tourister Premium Watch,accessories,American Tourister,6300.78,3953.80,3272,2003-07-25,active
+443,Fossil Essential Bag,accessories,Fossil,9714.55,6085.11,4160,2025-02-07,active
+444,Titan Eco Bag,accessories,Titan,1723.46,913.68,697,2023-01-22,active
+445,Timex Plus Wallet,accessories,Timex,11770.54,6440.48,4954,2020-05-15,active
+446,Ray-Ban Pro Bag,accessories,Ray-Ban,12056.49,8631.72,2961,2025-09-27,discontinued
+447,Timex Neo Watch,accessories,Timex,2718.45,1517.43,688,2024-09-02,out_of_stock
+448,Wildcraft Essential Bag,accessories,Wildcraft,10469.08,4924.39,2325,2022-02-24,active
+449,Titan Premium Wallet,accessories,Titan,14155.73,11932.42,2018,2008-05-05,active
+450,Casio Max Backpack,accessories,Casio,13888.40,8023.66,4447,2009-09-25,active
+451,Fossil Plus Sunglasses,accessories,Fossil,11955.31,8577.99,1150,2025-07-09,active
+452,Fastrack Premium Belt,accessories,Fastrack,11691.79,7722.11,2320,2004-08-26,active
+453,American Tourister Prime Sunglasses,accessories,American Tourister,9172.73,4806.09,502,2019-02-23,active
+454,Casio Essential Watch,accessories,Casio,2629.02,1949.25,774,2001-08-17,active
+455,Fastrack Plus Watch,accessories,Fastrack,6817.07,5570.30,205,2026-09-19,active
+456,Titan Plus Sunglasses,accessories,Titan,6689.65,4182.47,674,2022-05-06,out_of_stock
+457,Titan Neo Belt,accessories,Titan,14522.73,10347.28,4650,2002-07-10,active
+458,American Tourister Elite Wallet,accessories,American Tourister,9800.88,5942.23,1237,2017-06-27,discontinued
+459,Casio Pro Belt,accessories,Casio,5127.34,3665.79,3629,2002-04-14,active
+460,Fastrack Smart Belt,accessories,Fastrack,1562.85,1024.49,2117,2020-04-18,active
+461,Timex Prime Backpack,accessories,Timex,9331.18,6745.20,2961,2005-05-04,active
+462,Titan Pro Wallet,accessories,Titan,14553.03,8614.07,1570,2019-09-15,active
+463,Wildcraft Classic Bag,accessories,Wildcraft,11337.75,5228.51,382,2021-01-20,out_of_stock
+464,Ray-Ban Air Backpack,accessories,Ray-Ban,11410.16,7788.26,2899,2000-02-16,active
+465,Fastrack Max Sunglasses,accessories,Fastrack,502.69,348.42,2959,2019-05-23,active
+466,Wildcraft Neo Backpack,accessories,Wildcraft,8771.52,6403.25,2845,2002-04-24,active
+467,Wildcraft Air Belt,accessories,Wildcraft,1672.50,1103.37,1029,2005-03-26,active
+468,Titan Smart Backpack,accessories,Titan,12496.54,7750.22,1799,2015-01-12,active
+469,Fastrack Eco Belt,accessories,Fastrack,4650.61,2894.36,1460,2011-04-03,active
+470,Timex Elite Belt,accessories,Timex,2508.46,1451.73,2002,2007-06-11,active
+471,Titan Plus Backpack,accessories,Titan,11759.49,6610.52,3206,2014-07-20,discontinued
+472,Fossil Premium Backpack,accessories,Fossil,2495.88,1456.10,232,2000-05-02,active
+473,Titan Studio Wallet,accessories,Titan,9410.83,5452.71,4486,2005-04-20,active
+474,American Tourister Pro Watch,accessories,American Tourister,11475.66,6864.57,4676,2003-08-02,active
+475,Ray-Ban Elite Backpack,accessories,Ray-Ban,5021.79,2885.40,2997,2004-02-27,discontinued
+476,Casio Compact Bag,accessories,Casio,2545.85,1659.29,3668,2020-11-29,active
+477,Casio Studio Wallet,accessories,Casio,9695.91,8136.92,4989,2005-03-29,out_of_stock
+478,American Tourister Pro Sunglasses,accessories,American Tourister,5418.65,4586.17,2956,2022-11-18,out_of_stock
+479,Fastrack Classic Bag,accessories,Fastrack,5157.13,3389.15,3414,2010-11-14,active
+480,Fastrack Studio Watch,accessories,Fastrack,14071.59,6519.05,1271,2020-07-13,active
+481,American Tourister Modern Wallet,accessories,American Tourister,13487.90,6853.77,1109,2006-03-03,active
+482,American Tourister Smart Belt,accessories,American Tourister,10355.50,5101.84,2140,2012-06-11,out_of_stock
+483,Fossil Classic Belt,accessories,Fossil,10356.95,6741.60,3973,2011-10-09,active
+484,American Tourister Air Sunglasses,accessories,American Tourister,5958.36,2960.51,1326,2007-11-05,out_of_stock
+485,Casio Ultra Sunglasses,accessories,Casio,460.73,355.08,3325,2021-08-15,active
+486,American Tourister Classic Backpack,accessories,American Tourister,9556.32,5247.33,654,2004-04-26,active
+487,Ray-Ban Neo Bag,accessories,Ray-Ban,4310.97,2865.12,1524,2011-02-09,active
+488,Fastrack Classic Belt,accessories,Fastrack,1730.02,1435.08,3542,2024-06-17,active
+489,Ray-Ban Eco Sunglasses,accessories,Ray-Ban,13860.91,9305.28,3880,2002-02-17,discontinued
+490,Wildcraft Eco Sunglasses,accessories,Wildcraft,14863.99,10922.99,496,2010-02-16,active
+491,Fossil Edge Backpack,accessories,Fossil,12257.54,7393.60,703,2007-12-04,active
+492,American Tourister Smart Watch,accessories,American Tourister,4245.82,3521.68,4853,2001-02-05,active
+493,Timex Pro Sunglasses,accessories,Timex,10287.84,7505.96,743,2007-03-10,active
+494,Titan Classic Watch,accessories,Titan,7218.93,3499.89,872,2016-02-27,discontinued
+495,American Tourister Edge Wallet,accessories,American Tourister,3325.39,2689.07,662,2016-07-04,active
+496,Titan Eco Wallet,accessories,Titan,14653.46,7848.78,2852,2020-03-23,active
+497,Fastrack Plus Wallet,accessories,Fastrack,10608.37,6923.36,1619,2021-04-05,active
+498,Casio Premium Belt,accessories,Casio,3538.22,2830.67,2569,2001-09-05,active
+499,Titan Pro Wallet,accessories,Titan,11706.40,6068.06,4969,2015-03-24,active
+500,Fastrack Classic Sunglasses,accessories,Fastrack,712.19,481.74,3955,2010-08-01,active
+501,IKEA Ultra Lamp,home decor,IKEA,10435.35,7001.32,3885,2003-02-27,active
+502,Urban Ladder Plus Mirror,home decor,Urban Ladder,560.66,457.17,1544,2000-06-22,active
+503,Pepperfry Max Lamp,home decor,Pepperfry,1844.06,833.90,3784,2008-06-03,active
+504,DecorMania Modern Vase,home decor,DecorMania,10994.23,8265.43,4700,2018-12-30,out_of_stock
+505,West Elm Max Cushion,home decor,West Elm,6318.29,2951.62,1175,2020-06-20,active
+506,Wayfair Pro Lamp,home decor,Wayfair,4696.10,3605.92,4689,2012-05-13,active
+507,IKEA Smart Candle Set,home decor,IKEA,15717.54,11199.17,2266,2017-06-01,out_of_stock
+508,Pepperfry Air Lamp,home decor,Pepperfry,5188.76,3159.37,1417,2003-05-01,active
+509,DecorMania Ultra Rug,home decor,DecorMania,16166.99,13075.01,1070,2002-09-26,active
+510,Urban Ladder Lite Cushion,home decor,Urban Ladder,22220.57,17340.24,1144,2004-06-02,active
+511,Wayfair Lite Candle Set,home decor,Wayfair,17040.99,12388.86,1419,2012-11-24,active
+512,Pottery Barn Eco Rug,home decor,Pottery Barn,6953.55,3953.51,1500,2022-12-08,active
+513,HomeCentre Studio Vase,home decor,HomeCentre,19595.34,10110.82,1627,2020-11-28,active
+514,Pepperfry Premium Lamp,home decor,Pepperfry,11249.45,5977.13,1746,2016-07-24,active
+515,DecorMania Premium Wall Art,home decor,DecorMania,7085.26,4263.57,1232,2000-07-07,active
+516,IKEA Modern Wall Art,home decor,IKEA,16253.28,11827.14,937,2005-09-29,active
+517,West Elm Compact Vase,home decor,West Elm,22536.19,13144.44,2083,2026-10-13,active
+518,HomeCentre Eco Lamp,home decor,HomeCentre,518.29,399.19,2301,2005-04-29,active
+519,Pepperfry Smart Vase,home decor,Pepperfry,12492.93,8581.66,1116,2005-01-07,active
+520,Pottery Barn Premium Mirror,home decor,Pottery Barn,14418.45,11115.44,1537,2000-06-13,active
+521,HomeCentre Premium Cushion,home decor,HomeCentre,17832.06,10672.08,3235,2000-05-25,active
+522,IKEA Pro Cushion,home decor,IKEA,24152.40,20065.08,3197,2023-07-18,active
+523,Pottery Barn Elite Lamp,home decor,Pottery Barn,5194.72,4342.94,3059,2018-01-17,out_of_stock
+524,Pottery Barn Essential Wall Art,home decor,Pottery Barn,20581.97,12908.71,2254,2013-08-31,discontinued
+525,HomeCentre Smart Mirror,home decor,HomeCentre,24158.90,17347.59,4023,2003-11-27,active
+526,HomeCentre Eco Wall Art,home decor,HomeCentre,10341.15,7087.68,1467,2019-03-12,active
+527,Pottery Barn Neo Wall Art,home decor,Pottery Barn,1644.09,775.25,2342,2019-04-02,discontinued
+528,DecorMania Pro Lamp,home decor,DecorMania,3744.92,2793.72,1696,2012-01-26,out_of_stock
+529,Wayfair Prime Candle Set,home decor,Wayfair,2724.77,1739.71,2377,2011-08-01,discontinued
+530,West Elm Ultra Lamp,home decor,West Elm,20445.98,12311.93,334,2018-05-28,active
+531,Pottery Barn Ultra Rug,home decor,Pottery Barn,2683.83,2227.23,191,2002-07-16,active
+532,Urban Ladder Studio Mirror,home decor,Urban Ladder,5516.96,3453.15,2860,2006-09-25,out_of_stock
+533,Wayfair Lite Vase,home decor,Wayfair,3737.01,2726.39,2981,2010-05-25,active
+534,Urban Ladder Lite Mirror,home decor,Urban Ladder,7594.76,5573.94,2836,2026-02-07,active
+535,IKEA Prime Wall Art,home decor,IKEA,1899.60,1571.42,2601,2017-06-10,discontinued
+536,DecorMania Ultra Candle Set,home decor,DecorMania,3952.29,2337.82,1067,2004-12-02,active
+537,Pepperfry Essential Vase,home decor,Pepperfry,2195.00,1187.09,4909,2001-01-06,active
+538,West Elm Smart Candle Set,home decor,West Elm,9751.14,8225.95,1137,2005-04-30,discontinued
+539,Wayfair Edge Candle Set,home decor,Wayfair,2049.81,981.11,3227,2016-05-24,discontinued
+540,DecorMania Essential Lamp,home decor,DecorMania,17481.54,14624.80,3421,2005-10-27,active
+541,Urban Ladder Max Candle Set,home decor,Urban Ladder,6920.12,4913.12,2304,2020-12-04,out_of_stock
+542,DecorMania Classic Candle Set,home decor,DecorMania,1079.90,883.04,2934,2005-06-30,discontinued
+543,Wayfair Studio Lamp,home decor,Wayfair,15734.59,7530.66,2501,2010-09-11,active
+544,HomeCentre Smart Cushion,home decor,HomeCentre,15770.94,11259.59,4713,2020-04-21,discontinued
+545,Wayfair Premium Candle Set,home decor,Wayfair,20870.09,16791.68,2925,2026-03-30,discontinued
+546,DecorMania Premium Vase,home decor,DecorMania,13982.66,9979.46,2883,2018-03-09,out_of_stock
+547,HomeCentre Ultra Candle Set,home decor,HomeCentre,12068.93,8429.09,4654,2008-09-30,active
+548,HomeCentre Air Cushion,home decor,HomeCentre,16121.11,8660.32,4103,2024-04-04,discontinued
+549,Pepperfry Pro Wall Art,home decor,Pepperfry,16826.43,12013.93,4134,2016-09-10,active
+550,Urban Ladder Neo Cushion,home decor,Urban Ladder,13376.41,8780.89,4987,2017-01-22,active
+551,DecorMania Plus Vase,home decor,DecorMania,3025.25,2180.93,3735,2023-08-01,active
+552,DecorMania Elite Cushion,home decor,DecorMania,4490.82,3174.14,2003,2013-11-18,active
+553,Wayfair Compact Wall Art,home decor,Wayfair,254.89,165.96,465,2011-06-04,active
+554,Urban Ladder Edge Cushion,home decor,Urban Ladder,1312.82,767.25,3193,2026-10-10,active
+555,Pepperfry Studio Rug,home decor,Pepperfry,11324.72,5965.10,3075,2012-10-10,active
+556,Urban Ladder Smart Wall Art,home decor,Urban Ladder,7126.67,3564.87,1345,2020-05-28,active
+557,Pepperfry Neo Lamp,home decor,Pepperfry,22386.27,17695.99,48,2000-01-31,out_of_stock
+558,Pottery Barn Air Lamp,home decor,Pottery Barn,18432.92,10196.24,3404,2023-09-18,discontinued
+559,Pepperfry Pro Wall Art,home decor,Pepperfry,7582.09,4500.16,2340,2019-07-15,active
+560,Pepperfry Modern Candle Set,home decor,Pepperfry,4151.04,1930.14,49,2007-07-24,active
+561,Wayfair Max Mirror,home decor,Wayfair,5774.53,4527.47,1818,2017-12-03,discontinued
+562,Pepperfry Compact Candle Set,home decor,Pepperfry,7017.85,5734.01,2412,2008-05-06,discontinued
+563,HomeCentre Lite Vase,home decor,HomeCentre,245.25,169.74,721,2012-02-11,active
+564,Pottery Barn Plus Candle Set,home decor,Pottery Barn,10448.80,8114.97,4723,2022-10-31,out_of_stock
+565,HomeCentre Studio Lamp,home decor,HomeCentre,8961.20,7091.88,261,2001-07-25,out_of_stock
+566,HomeCentre Essential Mirror,home decor,HomeCentre,9894.94,6306.39,962,2013-04-23,active
+567,Pottery Barn Neo Lamp,home decor,Pottery Barn,2706.16,1752.05,670,2003-09-18,active
+568,DecorMania Pro Mirror,home decor,DecorMania,13484.33,8701.21,1158,2025-02-23,active
+569,Pepperfry Classic Rug,home decor,Pepperfry,8473.47,6646.03,3369,2022-03-25,out_of_stock
+570,West Elm Smart Cushion,home decor,West Elm,12125.00,9656.37,3180,2001-06-22,active
+571,West Elm Premium Wall Art,home decor,West Elm,400.17,223.59,2444,2012-11-28,active
+572,DecorMania Lite Wall Art,home decor,DecorMania,12067.66,7465.74,2356,2013-05-09,active
+573,IKEA Ultra Cushion,home decor,IKEA,14419.92,6756.14,2556,2023-01-03,active
+574,Urban Ladder Plus Vase,home decor,Urban Ladder,1101.60,809.10,4045,2024-04-01,out_of_stock
+575,Wayfair Neo Cushion,home decor,Wayfair,17082.58,12670.81,4788,2006-02-26,out_of_stock
+576,HomeCentre Elite Rug,home decor,HomeCentre,21708.71,16395.13,1133,2006-05-22,active
+577,HomeCentre Plus Rug,home decor,HomeCentre,7620.42,4541.22,2338,2004-05-04,out_of_stock
+578,IKEA Eco Mirror,home decor,IKEA,23632.23,17896.58,2423,2010-07-09,active
+579,Urban Ladder Air Rug,home decor,Urban Ladder,9939.08,6006.93,864,2009-10-06,active
+580,DecorMania Modern Rug,home decor,DecorMania,893.62,469.53,2337,2011-11-07,active
+581,HomeCentre Premium Mirror,home decor,HomeCentre,17368.15,9614.35,4756,2010-01-22,active
+582,Urban Ladder Pro Rug,home decor,Urban Ladder,24119.15,17755.05,4047,2025-02-05,active
+583,Pottery Barn Air Mirror,home decor,Pottery Barn,12884.97,7621.50,955,2004-02-27,active
+584,DecorMania Premium Lamp,home decor,DecorMania,15073.45,10776.90,4523,2011-10-08,out_of_stock
+585,HomeCentre Neo Mirror,home decor,HomeCentre,24853.21,17175.07,4757,2007-04-28,discontinued
+586,HomeCentre Pro Mirror,home decor,HomeCentre,18327.82,12021.55,2483,2001-11-02,active
+587,HomeCentre Edge Wall Art,home decor,HomeCentre,24953.59,14508.56,4404,2026-07-12,active
+588,HomeCentre Smart Wall Art,home decor,HomeCentre,17455.54,10753.09,2976,2012-02-23,active
+589,Pepperfry Premium Mirror,home decor,Pepperfry,2568.13,1481.92,3848,2026-05-17,out_of_stock
+590,West Elm Edge Candle Set,home decor,West Elm,5887.84,3351.64,580,2012-03-22,active
+591,Urban Ladder Modern Mirror,home decor,Urban Ladder,20781.96,10204.28,4372,2012-07-19,active
+592,West Elm Plus Lamp,home decor,West Elm,4343.12,2972.50,1960,2022-07-05,active
+593,Urban Ladder Plus Mirror,home decor,Urban Ladder,415.12,237.05,1391,2019-08-23,discontinued
+594,DecorMania Edge Wall Art,home decor,DecorMania,16379.15,13424.91,2868,2008-07-08,discontinued
+595,Wayfair Plus Candle Set,home decor,Wayfair,3122.63,2192.20,2214,2023-12-02,active
+596,IKEA Essential Mirror,home decor,IKEA,3101.58,1947.88,413,2025-03-15,discontinued
+597,Wayfair Modern Candle Set,home decor,Wayfair,14502.58,8569.28,576,2013-07-06,active
+598,Pepperfry Neo Vase,home decor,Pepperfry,7515.19,3856.73,1618,2005-08-03,discontinued
+599,Wayfair Premium Lamp,home decor,Wayfair,8115.29,4680.87,530,2014-08-26,active
+600,Pepperfry Prime Mirror,home decor,Pepperfry,23211.33,14168.95,3464,2001-06-06,active
+601,Parker Edge Folder Set,stationaries,Parker,694.61,587.20,222,2007-05-16,active
+602,Parker Pro Planner,stationaries,Parker,1371.81,774.90,1057,2003-04-07,active
+603,Parker Compact Planner,stationaries,Parker,1410.18,797.59,148,2002-06-04,out_of_stock
+604,Classmate Pro Folder Set,stationaries,Classmate,1187.35,914.47,1573,2014-08-14,active
+605,Pilot Prime Pen Set,stationaries,Pilot,805.95,443.87,4780,2006-09-30,out_of_stock
+606,Classmate Essential Folder Set,stationaries,Classmate,2293.19,1576.63,3159,2024-07-25,out_of_stock
+607,Faber-Castell Studio Pen Set,stationaries,Faber-Castell,1912.04,866.37,2087,2009-08-17,active
+608,Camlin Air Folder Set,stationaries,Camlin,953.07,478.45,3293,2012-05-03,out_of_stock
+609,Stabilo Classic Planner,stationaries,Stabilo,240.41,145.98,1862,2018-04-15,active
+610,Pilot Essential Notebook,stationaries,Pilot,1667.89,827.55,3484,2004-07-08,active
+611,Parker Prime Folder Set,stationaries,Parker,466.08,287.12,3135,2025-09-04,active
+612,Stabilo Lite Planner,stationaries,Stabilo,55.23,45.00,466,2013-05-31,out_of_stock
+613,Pilot Neo Stapler,stationaries,Pilot,1110.41,675.22,3157,2018-03-31,active
+614,Camlin Lite Planner,stationaries,Camlin,1293.18,899.65,2702,2015-02-20,discontinued
+615,Pilot Essential Folder Set,stationaries,Pilot,2190.89,1752.32,2707,2009-04-18,out_of_stock
+616,Classmate Prime Stapler,stationaries,Classmate,926.05,769.45,4660,2022-04-05,active
+617,Pilot Ultra Marker Pack,stationaries,Pilot,1190.53,540.50,682,2022-04-10,active
+618,Camlin Ultra Stapler,stationaries,Camlin,391.02,194.76,4124,2015-07-17,discontinued
+619,Stabilo Prime Notebook,stationaries,Stabilo,553.76,434.32,4438,2001-08-14,active
+620,Parker Compact Planner,stationaries,Parker,2155.45,1459.99,423,2002-10-16,discontinued
+621,Kokuyo Eco Marker Pack,stationaries,Kokuyo,1222.97,939.95,2222,2008-10-19,out_of_stock
+622,Classmate Compact Stapler,stationaries,Classmate,1717.19,802.03,881,2021-08-24,out_of_stock
+623,Stabilo Air Marker Pack,stationaries,Stabilo,773.31,570.92,4894,2019-02-18,active
+624,Classmate Plus Notebook,stationaries,Classmate,66.69,51.75,1515,2014-07-02,discontinued
+625,Classmate Prime Planner,stationaries,Classmate,433.33,307.81,2419,2007-03-10,out_of_stock
+626,Classmate Eco Stapler,stationaries,Classmate,335.78,188.54,610,2017-01-26,active
+627,Parker Pro Notebook,stationaries,Parker,313.21,164.39,20,2023-01-07,active
+628,Parker Elite Pen Set,stationaries,Parker,347.03,250.49,2933,2012-09-01,active
+629,Staedtler Premium Planner,stationaries,Staedtler,2082.16,1656.42,2447,2007-02-01,active
+630,Pilot Pro Stapler,stationaries,Pilot,1019.47,587.51,1296,2013-09-03,active
+631,Pilot Pro Notebook,stationaries,Pilot,2018.40,1048.78,520,2014-01-29,active
+632,Pilot Essential Pen Set,stationaries,Pilot,2039.01,1491.42,281,2002-08-29,active
+633,Staedtler Air Pen Set,stationaries,Staedtler,730.50,377.11,4637,2020-09-21,out_of_stock
+634,Pilot Smart Notebook,stationaries,Pilot,1015.28,751.72,2277,2006-05-09,active
+635,Staedtler Max Stapler,stationaries,Staedtler,2429.14,1963.16,4591,2021-08-28,out_of_stock
+636,Parker Max Folder Set,stationaries,Parker,2445.87,1235.46,4151,2016-01-23,discontinued
+637,Camlin Compact Folder Set,stationaries,Camlin,61.25,44.66,601,2008-11-17,active
+638,Parker Compact Pen Set,stationaries,Parker,1204.58,568.52,3251,2020-01-04,discontinued
+639,Pilot Elite Notebook,stationaries,Pilot,125.58,79.86,4989,2011-03-30,out_of_stock
+640,Faber-Castell Plus Stapler,stationaries,Faber-Castell,1501.00,803.45,4770,2007-07-26,active
+641,Parker Edge Marker Pack,stationaries,Parker,905.59,413.53,1206,2019-04-13,discontinued
+642,Parker Lite Pen Set,stationaries,Parker,704.67,542.69,1697,2018-06-26,active
+643,Staedtler Max Notebook,stationaries,Staedtler,462.84,212.81,2283,2005-07-11,active
+644,Parker Premium Pen Set,stationaries,Parker,2231.42,1495.00,3634,2016-10-10,active
+645,Staedtler Plus Notebook,stationaries,Staedtler,1154.27,619.07,4373,2021-07-18,active
+646,Parker Ultra Marker Pack,stationaries,Parker,1029.66,872.90,3010,2023-05-19,out_of_stock
+647,Staedtler Ultra Marker Pack,stationaries,Staedtler,1331.85,1067.96,395,2019-11-04,active
+648,Pilot Max Folder Set,stationaries,Pilot,959.94,443.08,284,2024-04-10,active
+649,Camlin Premium Folder Set,stationaries,Camlin,466.59,317.05,597,2013-06-23,active
+650,Stabilo Compact Folder Set,stationaries,Stabilo,420.94,220.72,2349,2008-08-27,active
+651,Pilot Plus Pen Set,stationaries,Pilot,1750.80,812.59,459,2020-08-29,out_of_stock
+652,Faber-Castell Air Folder Set,stationaries,Faber-Castell,995.43,747.38,832,2006-01-04,active
+653,Pilot Plus Marker Pack,stationaries,Pilot,2076.99,1310.23,3401,2010-01-14,out_of_stock
+654,Camlin Neo Pen Set,stationaries,Camlin,2266.02,1495.84,3959,2008-05-16,active
+655,Staedtler Eco Planner,stationaries,Staedtler,400.81,224.55,3947,2025-08-31,out_of_stock
+656,Camlin Plus Marker Pack,stationaries,Camlin,497.19,337.31,3487,2013-03-31,active
+657,Staedtler Classic Planner,stationaries,Staedtler,2012.37,1028.85,3931,2019-10-03,active
+658,Stabilo Elite Notebook,stationaries,Stabilo,621.35,378.48,4748,2011-03-13,active
+659,Parker Essential Planner,stationaries,Parker,179.86,89.94,2414,2024-03-12,out_of_stock
+660,Staedtler Elite Marker Pack,stationaries,Staedtler,1102.19,654.65,4664,2015-04-24,out_of_stock
+661,Parker Edge Stapler,stationaries,Parker,2408.33,1459.22,4793,2021-06-20,active
+662,Staedtler Elite Stapler,stationaries,Staedtler,2461.65,1504.28,989,2006-10-27,active
+663,Stabilo Essential Marker Pack,stationaries,Stabilo,2028.64,964.89,4426,2024-12-10,active
+664,Kokuyo Ultra Planner,stationaries,Kokuyo,1213.09,589.02,3441,2010-01-18,active
+665,Classmate Pro Pen Set,stationaries,Classmate,53.46,29.57,2916,2019-05-18,out_of_stock
+666,Camlin Premium Pen Set,stationaries,Camlin,1317.37,886.79,2576,2020-09-12,active
+667,Classmate Prime Folder Set,stationaries,Classmate,1299.46,1096.13,3116,2003-04-23,discontinued
+668,Camlin Edge Notebook,stationaries,Camlin,609.40,360.67,3550,2017-02-10,active
+669,Faber-Castell Prime Stapler,stationaries,Faber-Castell,1465.80,794.32,1584,2005-06-19,active
+670,Classmate Lite Planner,stationaries,Classmate,1427.13,700.29,3876,2022-03-04,active
+671,Pilot Neo Marker Pack,stationaries,Pilot,588.33,331.50,4738,2021-04-20,out_of_stock
+672,Parker Modern Marker Pack,stationaries,Parker,1946.41,896.58,1174,2016-08-02,out_of_stock
+673,Stabilo Ultra Planner,stationaries,Stabilo,1727.57,1158.48,3058,2002-10-12,active
+674,Pilot Premium Marker Pack,stationaries,Pilot,724.02,525.71,4389,2010-08-25,active
+675,Camlin Essential Marker Pack,stationaries,Camlin,1369.90,782.92,2598,2015-07-20,active
+676,Parker Classic Notebook,stationaries,Parker,1391.67,896.87,2292,2001-04-08,discontinued
+677,Staedtler Lite Planner,stationaries,Staedtler,1951.40,1243.57,1467,2026-09-20,active
+678,Parker Edge Stapler,stationaries,Parker,2357.22,1181.87,4547,2003-11-25,active
+679,Staedtler Lite Marker Pack,stationaries,Staedtler,783.62,477.50,363,2013-04-15,discontinued
+680,Parker Prime Notebook,stationaries,Parker,2210.59,1169.38,4047,2011-11-15,active
+681,Stabilo Essential Stapler,stationaries,Stabilo,1436.65,942.82,4179,2018-11-10,active
+682,Camlin Classic Marker Pack,stationaries,Camlin,2304.53,1515.49,2426,2003-03-29,active
+683,Faber-Castell Premium Folder Set,stationaries,Faber-Castell,319.00,205.18,282,2019-10-02,active
+684,Pilot Modern Stapler,stationaries,Pilot,700.05,490.73,1988,2024-12-13,active
+685,Pilot Eco Pen Set,stationaries,Pilot,393.01,274.57,3820,2021-12-21,active
+686,Staedtler Neo Planner,stationaries,Staedtler,1846.12,1491.69,1424,2009-09-14,out_of_stock
+687,Classmate Prime Marker Pack,stationaries,Classmate,1458.12,683.13,4460,2004-11-29,active
+688,Classmate Smart Stapler,stationaries,Classmate,440.92,298.43,3185,2008-10-28,active
+689,Stabilo Edge Marker Pack,stationaries,Stabilo,677.28,535.72,2193,2004-09-16,active
+690,Stabilo Essential Notebook,stationaries,Stabilo,1655.07,790.02,2444,2019-08-07,active
+691,Camlin Essential Folder Set,stationaries,Camlin,563.77,285.69,550,2000-09-02,active
+692,Pilot Edge Marker Pack,stationaries,Pilot,1825.50,1249.74,2365,2017-04-04,active
+693,Parker Modern Marker Pack,stationaries,Parker,175.64,100.20,3666,2004-11-01,active
+694,Kokuyo Modern Planner,stationaries,Kokuyo,389.01,180.06,2518,2010-06-24,discontinued
+695,Parker Max Folder Set,stationaries,Parker,1955.68,1126.09,1312,2025-08-29,active
+696,Parker Lite Marker Pack,stationaries,Parker,1413.87,777.88,4419,2000-10-24,active
+697,Stabilo Elite Pen Set,stationaries,Stabilo,120.63,64.83,2064,2014-12-10,active
+698,Classmate Essential Stapler,stationaries,Classmate,2202.98,1380.44,3618,2013-03-20,active
+699,Classmate Edge Notebook,stationaries,Classmate,2064.29,1050.49,3567,2024-09-07,active
+700,Camlin Neo Planner,stationaries,Camlin,2471.32,1974.68,4936,2007-01-12,discontinued
+701,Nilkamal Studio Bed Frame,furniture,Nilkamal,63056.67,41217.40,901,2012-05-01,active
+702,Durian Eco Table,furniture,Durian,90239.70,56558.46,3534,2022-08-29,active
+703,Nilkamal Modern Bookshelf,furniture,Nilkamal,48056.07,31166.72,2178,2024-12-01,discontinued
+704,Durian Essential Chair,furniture,Durian,85042.64,46698.58,4080,2006-11-18,active
+705,Urban Ladder Ultra Cabinet,furniture,Urban Ladder,76100.10,53310.78,1198,2007-10-19,active
+706,Durian Elite Chair,furniture,Durian,62444.18,38586.95,4337,2020-08-10,active
+707,Pepperfry Essential Desk,furniture,Pepperfry,75856.44,60926.58,870,2023-09-18,active
+708,Ashley Edge Desk,furniture,Ashley,75649.99,64055.25,1292,2000-06-04,active
+709,Ashley Eco Sofa,furniture,Ashley,94360.00,78861.10,831,2020-03-22,discontinued
+710,Durian Plus Sofa,furniture,Durian,73104.77,48458.31,2472,2005-08-27,discontinued
+711,Nilkamal Air Bookshelf,furniture,Nilkamal,23272.80,18226.98,1854,2011-07-08,active
+712,Nilkamal Premium Bed Frame,furniture,Nilkamal,91801.26,74512.28,2611,2003-06-25,active
+713,Durian Modern Bed Frame,furniture,Durian,87582.88,57590.87,4525,2012-10-09,active
+714,IKEA Lite Desk,furniture,IKEA,45104.91,36458.54,2748,2000-07-22,discontinued
+715,Nilkamal Max Table,furniture,Nilkamal,34764.92,19274.38,4541,2005-02-05,out_of_stock
+716,Ashley Lite Bed Frame,furniture,Ashley,42767.85,33091.65,132,2022-07-03,active
+717,IKEA Elite Chair,furniture,IKEA,44594.12,23300.42,1221,2016-10-18,active
+718,Pepperfry Smart Sofa,furniture,Pepperfry,112180.82,68582.25,3344,2007-12-31,discontinued
+719,Durian Elite Desk,furniture,Durian,84761.46,55993.09,4693,2000-05-30,active
+720,Ashley Pro Desk,furniture,Ashley,69542.79,52135.46,2964,2021-03-27,active
+721,IKEA Neo Bed Frame,furniture,IKEA,53956.36,44490.94,2480,2017-12-27,out_of_stock
+722,Wayfair Ultra Bookshelf,furniture,Wayfair,28524.50,15491.08,60,2000-08-28,active
+723,Urban Ladder Air Table,furniture,Urban Ladder,118083.04,72141.93,1001,2004-09-18,active
+724,Pepperfry Pro Cabinet,furniture,Pepperfry,50831.94,35974.62,1758,2024-01-24,active
+725,Wayfair Smart Table,furniture,Wayfair,48400.94,38977.01,605,2019-07-29,out_of_stock
+726,Ashley Lite Sofa,furniture,Ashley,45630.49,38282.72,3452,2021-12-12,active
+727,IKEA Prime Bed Frame,furniture,IKEA,11303.49,5604.29,731,2017-11-17,active
+728,Pepperfry Lite Desk,furniture,Pepperfry,49375.62,23436.09,4882,2020-02-19,discontinued
+729,Durian Ultra Sofa,furniture,Durian,115066.28,95195.52,2401,2002-11-13,discontinued
+730,Pepperfry Prime Chair,furniture,Pepperfry,41723.83,26928.06,2663,2025-07-12,active
+731,IKEA Eco Sofa,furniture,IKEA,92247.18,59205.74,3599,2020-12-08,active
+732,Godrej Studio Bookshelf,furniture,Godrej,108519.11,76891.12,229,2007-04-14,active
+733,Godrej Modern Desk,furniture,Godrej,85356.99,43952.39,3283,2000-05-23,out_of_stock
+734,Godrej Prime Bookshelf,furniture,Godrej,82331.42,40547.47,3900,2010-05-28,out_of_stock
+735,Godrej Prime Sofa,furniture,Godrej,83030.65,66463.66,184,2012-12-12,active
+736,IKEA Air Bookshelf,furniture,IKEA,9087.84,4302.30,4106,2005-10-24,active
+737,Urban Ladder Eco Bookshelf,furniture,Urban Ladder,23778.12,18860.52,2602,2016-09-13,active
+738,Wayfair Classic Bed Frame,furniture,Wayfair,32303.36,27417.71,1470,2020-05-07,discontinued
+739,Pepperfry Max Sofa,furniture,Pepperfry,86232.50,44511.05,1438,2014-07-02,active
+740,Godrej Ultra Bed Frame,furniture,Godrej,96196.13,78211.50,4774,2017-09-30,active
+741,Durian Smart Cabinet,furniture,Durian,48975.45,27372.07,273,2023-07-23,active
+742,Urban Ladder Compact Desk,furniture,Urban Ladder,48271.47,28099.86,4280,2018-04-11,active
+743,Godrej Eco Bookshelf,furniture,Godrej,115970.44,98510.47,1649,2014-03-17,discontinued
+744,IKEA Lite Cabinet,furniture,IKEA,75279.99,62167.15,4607,2016-03-02,active
+745,Godrej Eco Desk,furniture,Godrej,82235.47,58200.20,3425,2015-07-02,active
+746,Ashley Eco Sofa,furniture,Ashley,48462.49,26448.04,4527,2002-01-09,active
+747,Nilkamal Prime Sofa,furniture,Nilkamal,26937.00,14360.95,3675,2017-07-22,active
+748,Wayfair Ultra Sofa,furniture,Wayfair,89112.09,65461.16,3257,2013-11-25,active
+749,Ashley Smart Chair,furniture,Ashley,23464.24,13518.14,257,2003-03-13,active
+750,Nilkamal Compact Cabinet,furniture,Nilkamal,7793.80,5594.57,2848,2012-11-09,active
+751,Ashley Smart Bookshelf,furniture,Ashley,49279.07,30548.60,4681,2024-01-21,out_of_stock
+752,Wayfair Pro Desk,furniture,Wayfair,13911.98,7417.79,4646,2002-11-08,active
+753,Ashley Air Table,furniture,Ashley,48620.98,31124.39,2935,2015-05-16,active
+754,Ashley Pro Cabinet,furniture,Ashley,50039.86,33981.17,980,2006-03-15,discontinued
+755,Wayfair Modern Table,furniture,Wayfair,87743.43,57181.24,218,2017-11-29,out_of_stock
+756,Godrej Air Bed Frame,furniture,Godrej,43138.80,21500.96,1789,2003-09-16,active
+757,Wayfair Air Table,furniture,Wayfair,90782.20,76967.52,4701,2002-04-05,active
+758,Godrej Studio Table,furniture,Godrej,38035.03,30611.57,2984,2003-03-02,active
+759,Durian Eco Cabinet,furniture,Durian,29678.27,18256.95,3530,2001-11-07,active
+760,Durian Smart Cabinet,furniture,Durian,3136.62,1905.91,920,2014-04-01,active
+761,Ashley Pro Bookshelf,furniture,Ashley,116428.12,62676.88,723,2011-08-22,active
+762,Wayfair Plus Sofa,furniture,Wayfair,52282.44,44180.87,3488,2006-12-18,active
+763,IKEA Lite Sofa,furniture,IKEA,53561.86,35839.36,3477,2001-02-13,active
+764,Durian Classic Chair,furniture,Durian,80186.46,49255.97,1395,2021-08-26,active
+765,Urban Ladder Pro Desk,furniture,Urban Ladder,82210.79,39689.80,809,2003-05-03,active
+766,Wayfair Air Chair,furniture,Wayfair,99720.37,81791.80,4278,2001-02-22,active
+767,Wayfair Ultra Bed Frame,furniture,Wayfair,86640.25,50507.11,2465,2008-10-24,discontinued
+768,Wayfair Neo Chair,furniture,Wayfair,38015.06,29676.91,4363,2001-08-10,active
+769,Wayfair Premium Sofa,furniture,Wayfair,76314.24,40771.31,3064,2012-11-26,active
+770,Nilkamal Modern Desk,furniture,Nilkamal,96367.14,60102.12,42,2014-08-20,active
+771,Wayfair Prime Sofa,furniture,Wayfair,73674.00,41563.46,1861,2008-04-27,out_of_stock
+772,Urban Ladder Max Table,furniture,Urban Ladder,105406.02,71991.83,2797,2002-06-29,active
+773,Urban Ladder Premium Chair,furniture,Urban Ladder,74945.77,39957.98,696,2007-12-17,out_of_stock
+774,Pepperfry Elite Sofa,furniture,Pepperfry,6446.59,4333.35,922,2011-08-05,discontinued
+775,Nilkamal Ultra Table,furniture,Nilkamal,73474.02,48020.86,2759,2000-04-01,active
+776,Ashley Studio Bookshelf,furniture,Ashley,88578.77,50021.21,3772,2023-02-19,active
+777,IKEA Classic Table,furniture,IKEA,85583.09,51871.31,628,2014-07-23,active
+778,Ashley Compact Sofa,furniture,Ashley,70656.75,37033.42,3217,2017-08-25,active
+779,Godrej Essential Table,furniture,Godrej,56665.15,28267.76,1906,2003-11-19,active
+780,Ashley Air Chair,furniture,Ashley,12151.52,7463.64,2067,2010-09-18,active
+781,Durian Ultra Bed Frame,furniture,Durian,106849.75,80688.93,351,2019-02-03,active
+782,Pepperfry Compact Bed Frame,furniture,Pepperfry,59051.86,42431.47,4939,2026-04-02,out_of_stock
+783,Urban Ladder Modern Cabinet,furniture,Urban Ladder,109306.73,53480.69,1266,2001-04-15,discontinued
+784,IKEA Smart Desk,furniture,IKEA,48157.84,38972.79,3937,2000-04-07,active
+785,Godrej Studio Bookshelf,furniture,Godrej,29834.37,24285.44,3701,2019-10-07,active
+786,Godrej Essential Bookshelf,furniture,Godrej,68200.74,42662.32,616,2003-01-31,active
+787,Durian Premium Desk,furniture,Durian,100237.94,78836.51,4516,2015-10-23,out_of_stock
+788,Nilkamal Lite Chair,furniture,Nilkamal,111287.67,57183.13,1049,2003-08-31,active
+789,Nilkamal Pro Sofa,furniture,Nilkamal,60815.33,42567.77,3107,2007-08-03,active
+790,Nilkamal Smart Cabinet,furniture,Nilkamal,81131.19,41779.36,4079,2024-05-29,active
+791,Urban Ladder Classic Bookshelf,furniture,Urban Ladder,99103.49,46798.10,1742,2016-03-17,active
+792,Nilkamal Neo Chair,furniture,Nilkamal,26178.54,18863.97,964,2013-07-26,active
+793,Durian Modern Bookshelf,furniture,Durian,5189.91,2780.10,4049,2025-06-23,active
+794,Durian Elite Sofa,furniture,Durian,102039.75,83351.68,4066,2016-03-21,active
+795,Godrej Pro Sofa,furniture,Godrej,101890.13,56205.50,1688,2014-12-22,active
+796,Ashley Lite Chair,furniture,Ashley,107398.15,68680.66,1747,2010-09-30,active
+797,Ashley Modern Table,furniture,Ashley,118924.14,73515.37,759,2008-02-28,active
+798,Ashley Neo Chair,furniture,Ashley,56756.34,34516.32,2026,2000-10-30,active
+799,Urban Ladder Premium Bookshelf,furniture,Urban Ladder,75612.94,54909.22,3780,2015-07-24,active
+800,IKEA Lite Cabinet,furniture,IKEA,94704.00,45258.89,4735,2019-04-17,active
+801,Hisense Ultra OLED TV,TV,Hisense,173509.45,134673.31,749,2019-01-01,out_of_stock
+802,Panasonic Neo QLED TV,TV,Panasonic,38980.08,27805.75,45,2019-02-19,active
+803,Samsung Premium OLED TV,TV,Samsung,117020.38,91192.93,613,2008-09-15,active
+804,TCL Max LED TV,TV,TCL,260329.74,166052.24,891,2002-11-11,active
+805,OnePlus Compact OLED TV,TV,OnePlus,66104.12,39021.89,3674,2006-03-30,active
+806,Sony Compact Smart TV,TV,Sony,175461.93,134278.50,4108,2015-04-05,out_of_stock
+807,Xiaomi Ultra OLED TV,TV,Xiaomi,221705.39,164120.88,2183,2007-05-08,active
+808,Panasonic Lite QLED TV,TV,Panasonic,220603.74,161072.46,2302,2009-07-31,active
+809,Hisense Prime OLED TV,TV,Hisense,256248.07,144305.11,4873,2019-07-20,active
+810,TCL Edge QLED TV,TV,TCL,123382.59,75363.88,2980,2002-10-13,active
+811,Samsung Air OLED TV,TV,Samsung,142102.75,89633.70,962,2019-12-01,out_of_stock
+812,LG Premium Smart TV,TV,LG,267698.32,127938.37,1623,2005-03-30,active
+813,OnePlus Neo LED TV,TV,OnePlus,183623.78,124049.24,3631,2005-03-01,discontinued
+814,Xiaomi Eco OLED TV,TV,Xiaomi,122456.67,77420.81,170,2001-08-21,active
+815,LG Lite Smart TV,TV,LG,157003.13,75050.14,1429,2011-01-16,active
+816,LG Classic Smart TV,TV,LG,94123.37,58353.16,1693,2004-04-14,active
+817,Panasonic Neo OLED TV,TV,Panasonic,124514.76,61004.69,4778,2002-07-31,discontinued
+818,Hisense Eco QLED TV,TV,Hisense,148259.17,100368.24,679,2020-04-12,discontinued
+819,Panasonic Max QLED TV,TV,Panasonic,53714.41,42458.88,4691,2001-11-14,active
+820,Hisense Lite LED TV,TV,Hisense,185882.70,89742.85,2586,2018-04-11,active
+821,Hisense Classic QLED TV,TV,Hisense,93659.62,75312.57,2465,2025-01-14,active
+822,OnePlus Smart LED TV,TV,OnePlus,202242.75,150116.63,1690,2022-07-24,discontinued
+823,OnePlus Premium QLED TV,TV,OnePlus,279448.03,202407.68,1521,2022-04-13,discontinued
+824,Xiaomi Pro OLED TV,TV,Xiaomi,145795.96,72057.77,4812,2025-09-20,out_of_stock
+825,LG Eco LED TV,TV,LG,57663.65,34345.48,4927,2006-11-18,active
+826,Sony Ultra Smart TV,TV,Sony,101726.98,48386.46,2360,2000-03-08,out_of_stock
+827,OnePlus Ultra QLED TV,TV,OnePlus,270016.90,204302.27,737,2018-08-20,active
+828,Sony Eco LED TV,TV,Sony,135633.73,114725.75,2629,2003-05-02,active
+829,Xiaomi Classic QLED TV,TV,Xiaomi,16116.23,13630.46,3621,2017-03-07,active
+830,Xiaomi Lite OLED TV,TV,Xiaomi,111318.22,69556.65,3789,2015-05-28,active
+831,TCL Elite QLED TV,TV,TCL,287410.67,164485.97,11,2010-11-13,discontinued
+832,Sony Essential LED TV,TV,Sony,248642.23,159727.24,3583,2013-06-07,active
+833,TCL Ultra OLED TV,TV,TCL,45113.60,36669.59,1294,2022-12-28,out_of_stock
+834,Sony Prime Smart TV,TV,Sony,261773.53,175468.18,4378,2015-05-02,active
+835,Xiaomi Premium Smart TV,TV,Xiaomi,144491.58,113879.96,616,2010-07-16,active
+836,LG Eco QLED TV,TV,LG,150902.93,125167.88,1949,2006-08-30,active
+837,Xiaomi Edge LED TV,TV,Xiaomi,114438.06,59613.01,4834,2015-10-15,active
+838,TCL Max OLED TV,TV,TCL,203690.10,139939.85,1827,2001-12-23,discontinued
+839,Samsung Studio QLED TV,TV,Samsung,292383.45,185718.11,514,2014-01-26,out_of_stock
+840,Panasonic Edge OLED TV,TV,Panasonic,205232.79,158190.04,2561,2025-01-03,active
+841,TCL Smart QLED TV,TV,TCL,84247.64,53492.37,4165,2026-03-30,active
+842,TCL Premium QLED TV,TV,TCL,177948.33,95606.69,2629,2025-04-20,out_of_stock
+843,Xiaomi Prime QLED TV,TV,Xiaomi,54785.22,29648.20,2394,2013-07-11,discontinued
+844,Samsung Premium LED TV,TV,Samsung,63580.95,49234.36,4224,2016-03-29,active
+845,TCL Plus QLED TV,TV,TCL,149828.93,74032.36,1491,2018-03-28,active
+846,OnePlus Classic OLED TV,TV,OnePlus,123908.42,98764.14,3820,2004-01-19,active
+847,Hisense Lite OLED TV,TV,Hisense,35794.64,26596.72,1094,2019-03-15,active
+848,Samsung Neo QLED TV,TV,Samsung,69384.72,53370.99,3320,2018-01-20,active
+849,Sony Classic QLED TV,TV,Sony,185205.56,104166.52,2169,2015-06-26,active
+850,Xiaomi Edge Smart TV,TV,Xiaomi,196152.89,152734.93,4752,2022-05-21,discontinued
+851,Samsung Edge OLED TV,TV,Samsung,22407.37,18004.54,704,2024-07-29,active
+852,Xiaomi Studio QLED TV,TV,Xiaomi,141064.78,75350.86,2359,2020-07-23,active
+853,Xiaomi Lite Smart TV,TV,Xiaomi,210097.46,175169.32,1113,2004-05-06,active
+854,Samsung Neo QLED TV,TV,Samsung,276529.87,172878.86,4398,2020-04-13,active
+855,Xiaomi Max Smart TV,TV,Xiaomi,163389.34,98131.84,3950,2021-01-16,active
+856,Sony Premium OLED TV,TV,Sony,93009.32,73813.38,700,2011-11-29,active
+857,Hisense Studio OLED TV,TV,Hisense,295114.67,191924.85,1587,2017-03-05,active
+858,OnePlus Compact OLED TV,TV,OnePlus,272604.99,190856.49,1863,2016-05-18,active
+859,TCL Ultra QLED TV,TV,TCL,295842.07,233006.43,2016,2002-08-15,discontinued
+860,Hisense Studio OLED TV,TV,Hisense,141751.14,85923.62,2844,2013-05-20,active
+861,Samsung Lite Smart TV,TV,Samsung,23627.57,13743.44,959,2010-12-19,active
+862,Panasonic Lite LED TV,TV,Panasonic,249180.71,158712.37,3160,2025-08-16,active
+863,LG Premium OLED TV,TV,LG,288301.63,171732.42,4622,2003-08-01,active
+864,LG Prime QLED TV,TV,LG,177480.96,125176.18,4224,2009-11-05,active
+865,Hisense Compact QLED TV,TV,Hisense,111202.09,80435.47,2123,2022-06-07,active
+866,Samsung Premium QLED TV,TV,Samsung,141591.78,111574.50,2428,2001-02-18,active
+867,Xiaomi Premium Smart TV,TV,Xiaomi,223876.75,156114.93,2648,2026-02-20,active
+868,Panasonic Lite LED TV,TV,Panasonic,146561.22,82476.51,440,2010-01-26,active
+869,Sony Studio LED TV,TV,Sony,44686.99,24770.19,4225,2003-10-21,active
+870,LG Elite QLED TV,TV,LG,65818.06,34865.88,4811,2016-07-13,active
+871,Samsung Neo OLED TV,TV,Samsung,211901.40,168381.91,3436,2025-04-09,out_of_stock
+872,Sony Compact OLED TV,TV,Sony,191586.47,162530.70,4223,2012-11-06,active
+873,Panasonic Ultra QLED TV,TV,Panasonic,56049.02,42615.98,1292,2012-08-28,active
+874,Hisense Prime Smart TV,TV,Hisense,73577.93,35825.52,253,2013-01-21,discontinued
+875,Sony Smart QLED TV,TV,Sony,81925.93,39899.50,4855,2024-10-01,active
+876,Samsung Classic LED TV,TV,Samsung,235927.98,134113.31,569,2001-05-05,out_of_stock
+877,Panasonic Ultra LED TV,TV,Panasonic,107378.68,77930.15,480,2014-09-14,active
+878,Samsung Smart LED TV,TV,Samsung,193343.99,107486.59,2065,2017-06-12,out_of_stock
+879,LG Edge QLED TV,TV,LG,240428.58,172787.27,4425,2015-05-15,active
+880,Panasonic Smart OLED TV,TV,Panasonic,147849.47,76233.74,4330,2017-01-22,active
+881,LG Pro LED TV,TV,LG,95378.20,52574.98,3699,2003-06-27,active
+882,Samsung Prime QLED TV,TV,Samsung,236778.99,147724.97,694,2015-10-25,active
+883,Panasonic Ultra LED TV,TV,Panasonic,184694.16,121535.41,4602,2013-08-16,active
+884,TCL Max Smart TV,TV,TCL,74411.36,50144.65,3055,2014-02-24,active
+885,LG Elite QLED TV,TV,LG,80212.32,46948.91,1122,2009-11-30,active
+886,Sony Edge QLED TV,TV,Sony,68112.41,46989.53,90,2023-10-22,active
+887,Xiaomi Plus LED TV,TV,Xiaomi,222655.11,185833.78,3241,2019-03-12,active
+888,Sony Smart Smart TV,TV,Sony,94242.48,63016.67,970,2011-03-05,active
+889,Sony Neo OLED TV,TV,Sony,16285.74,13592.39,4734,2011-10-16,out_of_stock
+890,OnePlus Eco OLED TV,TV,OnePlus,282358.17,160640.65,696,2012-08-20,out_of_stock
+891,TCL Air Smart TV,TV,TCL,221108.54,104548.23,583,2021-08-25,active
+892,Panasonic Modern Smart TV,TV,Panasonic,121419.54,81837.22,4453,2006-12-07,active
+893,LG Lite OLED TV,TV,LG,250997.29,185160.11,1064,2025-12-16,discontinued
+894,Sony Max Smart TV,TV,Sony,292001.02,150646.01,4248,2013-10-12,active
+895,Hisense Prime QLED TV,TV,Hisense,31204.60,24777.73,2221,2003-08-02,active
+896,Samsung Studio QLED TV,TV,Samsung,76082.38,43568.79,4534,2004-05-24,discontinued
+897,Panasonic Air OLED TV,TV,Panasonic,84395.81,47735.39,1179,2014-02-22,active
+898,TCL Compact QLED TV,TV,TCL,13415.83,8657.67,4519,2002-06-20,active
+899,Hisense Pro QLED TV,TV,Hisense,23022.79,12872.85,4451,2000-05-26,active
+900,TCL Ultra Smart TV,TV,TCL,225068.09,133275.36,570,2016-01-14,active
+901,Haier Modern Washer Dryer,washing machine,Haier,33590.29,15298.78,4360,2018-02-07,active
+902,Bosch Elite Front Load Washer,washing machine,Bosch,72362.04,45469.21,920,2005-04-18,active
+903,Whirlpool Modern Front Load Washer,washing machine,Whirlpool,18609.27,10583.33,4435,2012-07-09,active
+904,Samsung Air Front Load Washer,washing machine,Samsung,45180.48,28509.65,3962,2002-10-22,out_of_stock
+905,Bosch Studio Front Load Washer,washing machine,Bosch,71901.26,47127.87,1473,2012-04-05,active
+906,Samsung Classic Washer Dryer,washing machine,Samsung,76571.56,48157.32,905,2001-08-17,active
+907,Bosch Elite Washer Dryer,washing machine,Bosch,29148.19,17695.49,835,2014-03-28,active
+908,Whirlpool Plus Washer Dryer,washing machine,Whirlpool,48786.13,30704.64,4945,2003-02-02,discontinued
+909,Siemens Pro Top Load Washer,washing machine,Siemens,43180.86,21217.38,4078,2005-12-19,active
+910,Samsung Modern Washer Dryer,washing machine,Samsung,38238.55,25827.73,3039,2013-11-21,active
+911,Samsung Modern Top Load Washer,washing machine,Samsung,25242.91,12300.40,1287,2012-03-14,active
+912,LG Compact Top Load Washer,washing machine,LG,78420.97,62812.86,1818,2022-01-01,active
+913,Siemens Plus Front Load Washer,washing machine,Siemens,67847.89,42917.21,1638,2016-01-04,active
+914,Whirlpool Plus Front Load Washer,washing machine,Whirlpool,87795.85,67484.38,3102,2012-08-28,active
+915,Siemens Compact Front Load Washer,washing machine,Siemens,73972.64,43024.97,2437,2026-05-26,out_of_stock
+916,Samsung Max Front Load Washer,washing machine,Samsung,71438.63,54316.86,1001,2010-01-29,active
+917,Panasonic Studio Front Load Washer,washing machine,Panasonic,26796.30,16103.34,1974,2015-11-20,discontinued
+918,LG Neo Washer Dryer,washing machine,LG,15676.15,8073.05,1698,2007-03-21,active
+919,Siemens Eco Washer Dryer,washing machine,Siemens,35779.37,27365.74,757,2009-01-31,active
+920,LG Plus Washer Dryer,washing machine,LG,29700.19,18707.63,3981,2005-01-12,active
+921,Bosch Elite Top Load Washer,washing machine,Bosch,52159.36,33539.36,4858,2026-01-15,active
+922,Samsung Smart Washer Dryer,washing machine,Samsung,74191.42,35147.07,237,2017-03-09,active
+923,Panasonic Lite Washer Dryer,washing machine,Panasonic,13770.99,7883.15,4292,2009-10-31,active
+924,Whirlpool Eco Washer Dryer,washing machine,Whirlpool,57690.16,32085.93,1105,2009-05-02,out_of_stock
+925,Siemens Elite Front Load Washer,washing machine,Siemens,31130.96,23610.84,3590,2004-08-26,discontinued
+926,Bosch Neo Front Load Washer,washing machine,Bosch,22119.58,16639.32,1003,2004-08-21,active
+927,Bosch Essential Washer Dryer,washing machine,Bosch,53608.43,43689.31,4687,2008-02-11,active
+928,Haier Smart Top Load Washer,washing machine,Haier,27825.02,19002.51,4749,2006-10-23,active
+929,Samsung Neo Front Load Washer,washing machine,Samsung,82167.89,66091.48,1497,2026-07-08,discontinued
+930,Siemens Classic Washer Dryer,washing machine,Siemens,88637.03,60594.57,4474,2023-03-10,active
+931,IFB Max Top Load Washer,washing machine,IFB,61646.17,43679.49,4957,2011-06-04,active
+932,IFB Air Top Load Washer,washing machine,IFB,85751.15,66894.58,198,2017-10-25,active
+933,Siemens Elite Washer Dryer,washing machine,Siemens,31006.26,25766.10,1726,2010-02-05,active
+934,LG Studio Top Load Washer,washing machine,LG,57421.39,36113.85,4875,2006-06-10,out_of_stock
+935,Bosch Plus Front Load Washer,washing machine,Bosch,83498.61,54325.24,4569,2017-03-18,active
+936,Panasonic Plus Front Load Washer,washing machine,Panasonic,75475.57,53432.94,3026,2007-02-19,active
+937,Bosch Elite Top Load Washer,washing machine,Bosch,26937.43,12813.59,3466,2005-05-15,out_of_stock
+938,LG Lite Washer Dryer,washing machine,LG,47963.70,25354.32,4611,2017-07-03,out_of_stock
+939,LG Studio Top Load Washer,washing machine,LG,63709.53,32580.30,167,2020-08-15,active
+940,Siemens Air Top Load Washer,washing machine,Siemens,37922.20,26337.33,1468,2018-04-12,active
+941,IFB Air Washer Dryer,washing machine,IFB,42083.79,20280.63,1343,2012-09-20,active
+942,Samsung Elite Washer Dryer,washing machine,Samsung,62720.66,38559.77,2771,2022-02-17,active
+943,Bosch Neo Top Load Washer,washing machine,Bosch,78997.45,41964.98,4879,2003-10-26,out_of_stock
+944,Bosch Edge Front Load Washer,washing machine,Bosch,73987.88,38462.85,3113,2013-06-03,active
+945,LG Neo Washer Dryer,washing machine,LG,49919.46,27323.97,4525,2006-01-10,active
+946,LG Ultra Washer Dryer,washing machine,LG,36788.17,21711.01,3579,2002-03-13,active
+947,Panasonic Air Washer Dryer,washing machine,Panasonic,13506.13,6723.39,3414,2023-08-26,active
+948,Bosch Plus Washer Dryer,washing machine,Bosch,20868.56,11959.52,2612,2018-01-02,active
+949,IFB Compact Washer Dryer,washing machine,IFB,67311.26,40883.20,3205,2001-07-02,active
+950,Whirlpool Essential Front Load Washer,washing machine,Whirlpool,24567.84,14038.71,625,2023-07-25,active
+951,Samsung Max Front Load Washer,washing machine,Samsung,33647.57,28558.79,3445,2014-12-27,active
+952,IFB Modern Top Load Washer,washing machine,IFB,49099.14,31098.72,28,2002-03-09,discontinued
+953,LG Pro Top Load Washer,washing machine,LG,87018.62,57098.76,2914,2011-09-06,discontinued
+954,Panasonic Plus Top Load Washer,washing machine,Panasonic,51129.59,26736.72,2665,2004-02-28,discontinued
+955,Bosch Plus Washer Dryer,washing machine,Bosch,23217.70,18489.99,2115,2024-09-12,discontinued
+956,Siemens Studio Front Load Washer,washing machine,Siemens,42444.31,25845.12,251,2018-08-09,active
+957,LG Elite Top Load Washer,washing machine,LG,64795.19,38079.26,4464,2000-06-01,active
+958,IFB Max Washer Dryer,washing machine,IFB,40045.61,25575.83,3321,2016-01-22,active
+959,Panasonic Air Top Load Washer,washing machine,Panasonic,20374.76,14836.42,4253,2021-08-20,discontinued
+960,IFB Plus Front Load Washer,washing machine,IFB,67056.15,48741.73,3312,2021-12-16,active
+961,IFB Compact Front Load Washer,washing machine,IFB,51451.90,27058.87,314,2022-10-08,active
+962,Bosch Prime Front Load Washer,washing machine,Bosch,28628.49,17187.82,4540,2022-08-24,active
+963,Siemens Compact Top Load Washer,washing machine,Siemens,53657.97,44051.67,104,2015-09-30,out_of_stock
+964,Panasonic Lite Front Load Washer,washing machine,Panasonic,24991.63,17243.27,3974,2002-05-15,active
+965,Haier Studio Top Load Washer,washing machine,Haier,22850.70,15160.61,1192,2020-08-17,active
+966,Bosch Studio Top Load Washer,washing machine,Bosch,45665.43,25999.91,288,2023-03-06,out_of_stock
+967,Panasonic Compact Washer Dryer,washing machine,Panasonic,45913.65,22608.42,1576,2001-06-09,active
+968,Samsung Edge Washer Dryer,washing machine,Samsung,48644.60,36173.63,4372,2007-07-12,active
+969,Siemens Lite Washer Dryer,washing machine,Siemens,15497.17,7905.36,3512,2008-06-15,active
+970,Siemens Edge Washer Dryer,washing machine,Siemens,38688.16,25866.15,2335,2025-12-26,active
+971,Samsung Edge Top Load Washer,washing machine,Samsung,48098.94,28115.91,2060,2022-09-10,discontinued
+972,IFB Ultra Washer Dryer,washing machine,IFB,86259.56,43644.99,4638,2022-11-12,active
+973,Panasonic Lite Washer Dryer,washing machine,Panasonic,85835.10,44630.85,2255,2021-07-13,out_of_stock
+974,IFB Eco Front Load Washer,washing machine,IFB,66886.22,30954.18,4285,2020-02-14,active
+975,Siemens Edge Front Load Washer,washing machine,Siemens,60239.36,46123.60,4553,2017-04-18,active
+976,Haier Ultra Top Load Washer,washing machine,Haier,25599.93,13503.40,4695,2010-02-22,active
+977,Whirlpool Neo Front Load Washer,washing machine,Whirlpool,61719.95,39296.77,190,2016-09-23,out_of_stock
+978,Panasonic Essential Washer Dryer,washing machine,Panasonic,16415.00,13245.70,332,2019-02-14,active
+979,LG Compact Front Load Washer,washing machine,LG,15184.86,10198.87,1317,2003-11-06,out_of_stock
+980,Samsung Pro Top Load Washer,washing machine,Samsung,87358.00,50052.80,317,2026-03-04,active
+981,Whirlpool Classic Top Load Washer,washing machine,Whirlpool,16093.21,8725.51,539,2025-04-07,active
+982,Haier Neo Washer Dryer,washing machine,Haier,79126.17,42118.83,822,2020-03-17,out_of_stock
+983,Samsung Classic Front Load Washer,washing machine,Samsung,62930.58,33195.09,4971,2015-11-04,active
+984,Siemens Prime Washer Dryer,washing machine,Siemens,41888.08,20482.04,36,2006-10-24,active
+985,Haier Compact Washer Dryer,washing machine,Haier,80699.20,66075.06,3638,2009-09-05,active
+986,Panasonic Max Top Load Washer,washing machine,Panasonic,75486.53,42059.61,4956,2018-02-22,active
+987,IFB Ultra Top Load Washer,washing machine,IFB,20633.37,11327.60,3802,2004-05-06,active
+988,Panasonic Classic Washer Dryer,washing machine,Panasonic,50347.42,25768.06,4939,2012-12-02,active
+989,Siemens Neo Top Load Washer,washing machine,Siemens,84459.51,62395.47,459,2003-07-02,discontinued
+990,Panasonic Modern Washer Dryer,washing machine,Panasonic,45634.60,26219.15,4791,2026-02-12,active
+991,Siemens Modern Top Load Washer,washing machine,Siemens,35126.75,24913.71,562,2013-07-18,active
+992,Siemens Modern Top Load Washer,washing machine,Siemens,53951.33,29278.11,2725,2019-02-27,discontinued
+993,Haier Premium Top Load Washer,washing machine,Haier,84652.08,65794.09,226,2019-03-24,active
+994,Haier Lite Washer Dryer,washing machine,Haier,86988.00,55691.37,1630,2011-12-06,active
+995,IFB Smart Washer Dryer,washing machine,IFB,85190.52,40391.96,3270,2012-11-21,active
+996,Panasonic Prime Washer Dryer,washing machine,Panasonic,73069.95,42394.19,2563,2002-01-13,active
+997,Haier Essential Front Load Washer,washing machine,Haier,48229.18,28929.66,1325,2026-08-28,out_of_stock
+998,Samsung Elite Washer Dryer,washing machine,Samsung,45927.41,31878.62,2845,2023-07-27,active
+999,Whirlpool Essential Top Load Washer,washing machine,Whirlpool,29649.24,13530.39,3526,2023-08-05,discontinued
+1000,IFB Edge Washer Dryer,washing machine,IFB,62711.07,53068.00,2061,2021-11-09,active
+1001,MAC Classic Mascara,cosmetics,MAC,985.73,743.28,2222,2023-11-17,out_of_stock
+1002,Maybelline Lite Compact,cosmetics,Maybelline,4099.74,3408.11,1781,2016-02-20,active
+1003,Nykaa Classic Mascara,cosmetics,Nykaa,2277.17,1480.77,1718,2011-02-08,active
+1004,L'Oreal Smart Serum,cosmetics,L'Oreal,335.83,215.52,3505,2023-05-24,active
+1005,Clinique Premium Foundation,cosmetics,Clinique,2634.41,2150.90,4460,2018-05-22,out_of_stock
+1006,Nivea Ultra Serum,cosmetics,Nivea,3074.84,2562.52,862,2020-06-19,out_of_stock
+1007,Lakme Pro Foundation,cosmetics,Lakme,3092.95,1571.59,3373,2008-04-26,active
+1008,Clinique Air Foundation,cosmetics,Clinique,2478.15,1513.59,1214,2022-04-24,active
+1009,MAC Air Foundation,cosmetics,MAC,4263.86,3366.52,3777,2000-04-17,active
+1010,Nivea Ultra Moisturizer,cosmetics,Nivea,2844.21,1919.80,4662,2003-03-21,active
+1011,The Body Shop Premium Serum,cosmetics,The Body Shop,1517.60,844.09,4947,2017-04-11,active
+1012,L'Oreal Lite Compact,cosmetics,L'Oreal,649.76,450.47,200,2003-06-01,discontinued
+1013,Lakme Lite Compact,cosmetics,Lakme,3044.78,1544.59,382,2016-01-02,active
+1014,Nykaa Smart Moisturizer,cosmetics,Nykaa,2730.05,2167.23,4277,2002-04-23,discontinued
+1015,Lakme Ultra Serum,cosmetics,Lakme,2058.76,1661.01,1333,2005-08-15,active
+1016,Clinique Lite Compact,cosmetics,Clinique,369.02,192.28,3545,2004-02-22,active
+1017,The Body Shop Elite Foundation,cosmetics,The Body Shop,1219.92,852.62,3189,2002-09-28,out_of_stock
+1018,Nykaa Pro Serum,cosmetics,Nykaa,290.26,141.18,2903,2016-07-31,active
+1019,Nivea Pro Serum,cosmetics,Nivea,2449.33,1629.90,4395,2025-06-24,out_of_stock
+1020,Nivea Compact Mascara,cosmetics,Nivea,4129.50,1936.38,4216,2026-06-09,active
+1021,Nivea Elite Serum,cosmetics,Nivea,4432.44,3303.12,3066,2018-08-15,active
+1022,Clinique Smart Compact,cosmetics,Clinique,1922.57,1234.88,4403,2010-09-18,active
+1023,Clinique Max Mascara,cosmetics,Clinique,4590.82,2229.95,2933,2012-10-03,active
+1024,MAC Max Mascara,cosmetics,MAC,4106.44,3075.74,948,2026-06-13,out_of_stock
+1025,Maybelline Pro Moisturizer,cosmetics,Maybelline,3199.09,2557.56,183,2025-09-18,active
+1026,Maybelline Prime Lipstick,cosmetics,Maybelline,3692.43,2046.26,930,2024-11-11,active
+1027,Nivea Edge Moisturizer,cosmetics,Nivea,1815.06,1219.22,3854,2009-10-17,out_of_stock
+1028,Maybelline Smart Lipstick,cosmetics,Maybelline,1670.36,1034.62,4803,2022-10-17,active
+1029,Lakme Edge Compact,cosmetics,Lakme,4908.63,3881.03,139,2006-05-13,active
+1030,Lakme Pro Moisturizer,cosmetics,Lakme,2462.13,1495.79,4075,2018-05-10,active
+1031,Maybelline Smart Lipstick,cosmetics,Maybelline,1460.35,1051.11,2544,2025-02-10,active
+1032,MAC Eco Foundation,cosmetics,MAC,1275.19,637.38,4431,2010-09-08,discontinued
+1033,Clinique Classic Lipstick,cosmetics,Clinique,791.17,482.04,3706,2008-12-06,out_of_stock
+1034,Lakme Prime Mascara,cosmetics,Lakme,4156.72,3483.54,3303,2017-06-19,discontinued
+1035,L'Oreal Plus Mascara,cosmetics,L'Oreal,1670.12,1364.88,1167,2013-10-29,active
+1036,The Body Shop Plus Mascara,cosmetics,The Body Shop,3990.86,3121.11,2802,2023-05-08,out_of_stock
+1037,Lakme Studio Foundation,cosmetics,Lakme,4483.63,2737.06,3058,2021-06-28,discontinued
+1038,MAC Pro Mascara,cosmetics,MAC,2836.59,1575.67,4191,2015-12-10,out_of_stock
+1039,The Body Shop Neo Moisturizer,cosmetics,The Body Shop,2989.14,1812.11,2716,2002-03-21,active
+1040,Lakme Compact Serum,cosmetics,Lakme,925.09,715.84,832,2025-09-25,active
+1041,The Body Shop Premium Lipstick,cosmetics,The Body Shop,3751.93,2326.19,4126,2020-06-10,active
+1042,Nykaa Prime Serum,cosmetics,Nykaa,866.07,404.48,4297,2021-05-21,discontinued
+1043,The Body Shop Compact Compact,cosmetics,The Body Shop,4591.56,3830.38,1263,2011-11-08,discontinued
+1044,The Body Shop Elite Foundation,cosmetics,The Body Shop,3129.94,2421.01,3079,2007-03-30,discontinued
+1045,Nivea Ultra Lipstick,cosmetics,Nivea,4167.02,2197.89,110,2024-06-11,active
+1046,Maybelline Edge Moisturizer,cosmetics,Maybelline,1230.48,562.07,2854,2007-06-18,discontinued
+1047,The Body Shop Neo Compact,cosmetics,The Body Shop,3200.17,2286.50,4131,2017-10-10,active
+1048,The Body Shop Max Lipstick,cosmetics,The Body Shop,3149.72,2337.45,4617,2015-11-15,active
+1049,Clinique Modern Compact,cosmetics,Clinique,2096.51,1373.66,3188,2015-08-02,discontinued
+1050,The Body Shop Max Foundation,cosmetics,The Body Shop,4099.83,2835.12,2842,2010-08-20,active
+1051,Nivea Elite Compact,cosmetics,Nivea,3734.95,1933.70,3873,2006-01-15,out_of_stock
+1052,Clinique Air Moisturizer,cosmetics,Clinique,1111.99,908.23,572,2024-11-17,active
+1053,L'Oreal Edge Mascara,cosmetics,L'Oreal,1661.31,749.41,2553,2007-08-17,discontinued
+1054,Lakme Premium Compact,cosmetics,Lakme,4317.09,3623.60,2134,2023-08-24,out_of_stock
+1055,Nykaa Pro Moisturizer,cosmetics,Nykaa,354.40,295.75,3078,2000-08-14,out_of_stock
+1056,Maybelline Neo Compact,cosmetics,Maybelline,866.30,453.96,4756,2016-12-17,discontinued
+1057,Lakme Elite Lipstick,cosmetics,Lakme,1720.97,1254.39,2637,2007-01-01,active
+1058,MAC Modern Compact,cosmetics,MAC,645.59,389.02,2716,2017-02-11,active
+1059,Maybelline Neo Lipstick,cosmetics,Maybelline,2763.06,1572.85,219,2011-07-08,active
+1060,Clinique Premium Compact,cosmetics,Clinique,3591.15,3024.40,2950,2004-01-02,active
+1061,The Body Shop Smart Serum,cosmetics,The Body Shop,1025.23,673.22,2941,2006-11-09,active
+1062,Maybelline Max Foundation,cosmetics,Maybelline,2127.12,1122.89,24,2023-11-21,active
+1063,Clinique Premium Serum,cosmetics,Clinique,4227.89,2703.00,2014,2024-04-11,discontinued
+1064,Maybelline Compact Lipstick,cosmetics,Maybelline,1162.26,891.96,2294,2012-08-14,active
+1065,Lakme Lite Compact,cosmetics,Lakme,615.56,326.13,424,2013-04-24,active
+1066,MAC Classic Mascara,cosmetics,MAC,3054.22,2288.78,4306,2003-01-07,discontinued
+1067,Clinique Plus Foundation,cosmetics,Clinique,1188.45,835.55,397,2010-06-28,active
+1068,Lakme Essential Serum,cosmetics,Lakme,2960.65,1621.51,4651,2022-11-08,active
+1069,Nivea Max Serum,cosmetics,Nivea,783.39,608.61,883,2023-06-24,active
+1070,MAC Elite Compact,cosmetics,MAC,2934.88,2170.23,4504,2006-10-27,out_of_stock
+1071,Lakme Classic Foundation,cosmetics,Lakme,1708.86,1080.31,2411,2013-01-25,active
+1072,The Body Shop Eco Compact,cosmetics,The Body Shop,2963.56,1773.30,3061,2010-02-26,active
+1073,L'Oreal Neo Lipstick,cosmetics,L'Oreal,952.06,594.51,4498,2024-10-24,active
+1074,Nivea Eco Compact,cosmetics,Nivea,718.82,391.60,2062,2004-05-31,active
+1075,Nykaa Ultra Mascara,cosmetics,Nykaa,4394.36,2516.50,3415,2025-03-17,discontinued
+1076,Maybelline Edge Serum,cosmetics,Maybelline,2366.42,1440.26,2169,2003-02-13,active
+1077,Maybelline Classic Serum,cosmetics,Maybelline,2963.91,1872.17,13,2010-02-19,active
+1078,Lakme Ultra Compact,cosmetics,Lakme,440.56,324.71,888,2020-08-12,active
+1079,Nykaa Max Foundation,cosmetics,Nykaa,3588.85,2740.04,3190,2014-09-09,discontinued
+1080,Nivea Elite Serum,cosmetics,Nivea,3308.85,2354.79,2713,2020-02-17,discontinued
+1081,Nivea Plus Compact,cosmetics,Nivea,4188.34,2041.45,2707,2022-01-16,active
+1082,Maybelline Eco Compact,cosmetics,Maybelline,3801.34,2448.87,1262,2006-10-09,active
+1083,The Body Shop Modern Moisturizer,cosmetics,The Body Shop,894.22,579.64,1932,2005-07-09,active
+1084,The Body Shop Essential Moisturizer,cosmetics,The Body Shop,2221.07,1745.16,941,2001-09-06,active
+1085,The Body Shop Neo Lipstick,cosmetics,The Body Shop,1070.81,868.91,1389,2004-05-26,active
+1086,L'Oreal Lite Mascara,cosmetics,L'Oreal,3430.43,1828.65,3975,2021-04-02,active
+1087,Nykaa Essential Compact,cosmetics,Nykaa,4434.55,2522.84,3877,2019-07-09,active
+1088,Nivea Pro Compact,cosmetics,Nivea,189.06,99.80,257,2005-08-23,active
+1089,Nivea Max Foundation,cosmetics,Nivea,4071.51,2856.51,3822,2021-04-29,active
+1090,MAC Studio Foundation,cosmetics,MAC,390.18,286.43,2291,2005-08-22,active
+1091,Nivea Lite Serum,cosmetics,Nivea,3794.87,2931.45,4887,2007-09-08,out_of_stock
+1092,The Body Shop Neo Mascara,cosmetics,The Body Shop,3846.68,2236.56,3256,2015-07-30,discontinued
+1093,Lakme Compact Mascara,cosmetics,Lakme,1022.27,518.35,4317,2021-06-01,discontinued
+1094,Lakme Compact Mascara,cosmetics,Lakme,1368.39,740.95,1592,2009-09-25,active
+1095,MAC Compact Mascara,cosmetics,MAC,4863.28,4098.16,163,2000-03-17,active
+1096,Maybelline Neo Moisturizer,cosmetics,Maybelline,2853.38,2206.79,686,2018-04-06,out_of_stock
+1097,Nykaa Neo Serum,cosmetics,Nykaa,4746.85,2482.66,500,2005-08-18,out_of_stock
+1098,Nivea Neo Compact,cosmetics,Nivea,3238.86,2654.38,1853,2016-10-10,active
+1099,L'Oreal Edge Lipstick,cosmetics,L'Oreal,3993.58,3041.57,2917,2011-08-11,active
+1100,The Body Shop Ultra Lipstick,cosmetics,The Body Shop,1426.13,834.04,3978,2002-07-14,out_of_stock
+1101,Calvin Klein Pro Eau de Parfum,perfumes,Calvin Klein,4771.36,3745.59,28,2026-07-22,active
+1102,Davidoff Edge Body Mist,perfumes,Davidoff,12247.54,8742.28,2685,2019-06-13,active
+1103,Versace Elite Eau de Parfum,perfumes,Versace,22242.29,16514.69,1516,2017-08-23,active
+1104,Chanel Smart Eau de Toilette,perfumes,Chanel,15254.50,12608.04,3882,2015-01-08,out_of_stock
+1105,Versace Compact Eau de Toilette,perfumes,Versace,1576.65,1113.78,4858,2026-03-19,active
+1106,Gucci Plus Eau de Parfum,perfumes,Gucci,13284.46,6252.53,1878,2003-03-13,active
+1107,YSL Pro Cologne,perfumes,YSL,2460.65,1212.13,1143,2018-09-17,discontinued
+1108,Gucci Edge Body Mist,perfumes,Gucci,17885.93,14922.76,764,2024-03-09,out_of_stock
+1109,Versace Modern Cologne,perfumes,Versace,1267.98,851.98,787,2019-01-23,out_of_stock
+1110,Calvin Klein Compact Eau de Parfum,perfumes,Calvin Klein,8507.48,6230.51,167,2016-03-09,out_of_stock
+1111,Chanel Premium Eau de Parfum,perfumes,Chanel,10934.51,8077.95,268,2007-08-20,out_of_stock
+1112,Chanel Air Body Mist,perfumes,Chanel,22514.01,14265.77,15,2024-06-19,discontinued
+1113,Chanel Plus Cologne,perfumes,Chanel,8872.12,6740.78,3363,2012-12-13,active
+1114,Chanel Elite Body Mist,perfumes,Chanel,11179.81,6717.10,1541,2012-12-16,active
+1115,Dior Prime Eau de Toilette,perfumes,Dior,15716.08,10613.48,2751,2006-07-09,active
+1116,Hugo Boss Modern Cologne,perfumes,Hugo Boss,21710.68,14650.17,750,2007-01-01,active
+1117,Davidoff Plus Eau de Toilette,perfumes,Davidoff,22057.63,16481.99,254,2013-08-18,active
+1118,Davidoff Premium Cologne,perfumes,Davidoff,5161.41,4184.93,2564,2020-06-17,discontinued
+1119,Versace Plus Eau de Toilette,perfumes,Versace,7119.44,5314.49,4518,2017-03-30,discontinued
+1120,YSL Smart Body Mist,perfumes,YSL,17531.68,8399.18,3331,2009-09-14,active
+1121,Davidoff Eco Eau de Toilette,perfumes,Davidoff,19283.65,13045.97,2761,2018-04-29,active
+1122,Chanel Classic Eau de Toilette,perfumes,Chanel,11040.55,8891.48,3754,2023-01-18,active
+1123,Gucci Plus Eau de Parfum,perfumes,Gucci,14748.82,11156.82,2388,2000-10-05,active
+1124,Dior Edge Eau de Parfum,perfumes,Dior,1304.88,1098.58,588,2006-07-12,active
+1125,Versace Lite Eau de Parfum,perfumes,Versace,3352.82,2356.46,1336,2025-08-04,active
+1126,Versace Eco Body Mist,perfumes,Versace,16470.09,9197.70,3919,2023-08-14,active
+1127,Gucci Studio Cologne,perfumes,Gucci,19808.24,13260.21,3109,2001-06-09,active
+1128,Chanel Compact Body Mist,perfumes,Chanel,19223.16,12853.73,4883,2017-03-11,discontinued
+1129,Hugo Boss Elite Eau de Toilette,perfumes,Hugo Boss,16145.40,12880.78,4935,2016-04-01,active
+1130,Versace Edge Eau de Toilette,perfumes,Versace,4179.13,2378.63,758,2003-02-02,active
+1131,YSL Premium Eau de Toilette,perfumes,YSL,12125.17,9485.90,4472,2000-01-13,out_of_stock
+1132,Chanel Elite Body Mist,perfumes,Chanel,13897.20,7348.93,1583,2016-07-28,discontinued
+1133,Dior Smart Eau de Parfum,perfumes,Dior,11070.05,6735.48,4538,2007-12-15,active
+1134,YSL Ultra Cologne,perfumes,YSL,5932.85,4735.50,4651,2001-03-21,out_of_stock
+1135,YSL Classic Eau de Toilette,perfumes,YSL,13815.85,10734.25,4707,2020-06-18,active
+1136,Dior Classic Eau de Toilette,perfumes,Dior,15557.11,12933.09,1918,2000-08-17,discontinued
+1137,Chanel Air Cologne,perfumes,Chanel,2974.21,2520.26,3888,2016-09-07,active
+1138,Dior Plus Eau de Toilette,perfumes,Dior,22218.11,16849.89,669,2025-12-26,active
+1139,Calvin Klein Eco Cologne,perfumes,Calvin Klein,2579.52,1250.82,3678,2024-01-28,discontinued
+1140,Davidoff Studio Cologne,perfumes,Davidoff,3742.51,2885.85,2741,2008-09-16,out_of_stock
+1141,YSL Neo Eau de Toilette,perfumes,YSL,4748.35,2349.19,1488,2000-06-09,active
+1142,Chanel Ultra Eau de Toilette,perfumes,Chanel,17426.07,9968.93,1291,2013-06-23,active
+1143,Dior Ultra Eau de Parfum,perfumes,Dior,17032.23,8259.39,24,2000-06-02,active
+1144,Calvin Klein Lite Body Mist,perfumes,Calvin Klein,20177.51,14407.49,4173,2025-04-30,out_of_stock
+1145,YSL Essential Eau de Parfum,perfumes,YSL,3642.71,2517.36,4224,2024-06-08,active
+1146,Gucci Compact Eau de Toilette,perfumes,Gucci,6618.12,4271.43,635,2018-11-07,active
+1147,Gucci Premium Eau de Parfum,perfumes,Gucci,1807.97,961.69,529,2021-12-01,active
+1148,Versace Smart Body Mist,perfumes,Versace,4976.40,2668.84,4055,2016-12-19,active
+1149,YSL Edge Body Mist,perfumes,YSL,17681.40,10749.17,1637,2020-03-25,active
+1150,Versace Premium Cologne,perfumes,Versace,3965.30,2951.40,542,2001-05-16,discontinued
+1151,Dior Ultra Cologne,perfumes,Dior,710.13,477.79,3405,2015-02-12,out_of_stock
+1152,YSL Classic Eau de Parfum,perfumes,YSL,20964.28,12540.61,2588,2008-09-01,active
+1153,Calvin Klein Air Cologne,perfumes,Calvin Klein,21921.80,10387.22,3394,2017-10-11,active
+1154,YSL Plus Cologne,perfumes,YSL,20349.99,13180.00,2397,2025-01-14,out_of_stock
+1155,YSL Plus Body Mist,perfumes,YSL,5328.58,2965.71,1492,2017-09-15,active
+1156,Davidoff Smart Body Mist,perfumes,Davidoff,21551.25,16357.68,57,2021-08-02,active
+1157,Davidoff Compact Eau de Parfum,perfumes,Davidoff,22384.49,10618.66,1700,2003-05-16,active
+1158,Calvin Klein Plus Cologne,perfumes,Calvin Klein,14830.89,9164.65,771,2009-07-02,active
+1159,Dior Ultra Cologne,perfumes,Dior,13416.63,6504.00,2166,2018-02-11,active
+1160,Chanel Lite Eau de Parfum,perfumes,Chanel,15317.39,6903.51,4414,2026-05-19,active
+1161,YSL Air Body Mist,perfumes,YSL,13668.06,6172.07,3018,2026-08-22,active
+1162,Dior Ultra Eau de Parfum,perfumes,Dior,21911.46,11941.64,2032,2016-07-27,active
+1163,Hugo Boss Essential Cologne,perfumes,Hugo Boss,10535.05,6841.05,4919,2008-07-08,active
+1164,Dior Elite Body Mist,perfumes,Dior,12386.01,9506.30,4036,2000-05-27,active
+1165,Gucci Edge Eau de Toilette,perfumes,Gucci,21984.61,10210.72,983,2025-07-11,active
+1166,Calvin Klein Air Eau de Parfum,perfumes,Calvin Klein,20052.02,10764.71,4663,2007-03-15,active
+1167,Hugo Boss Premium Body Mist,perfumes,Hugo Boss,6261.10,3354.34,339,2003-12-08,active
+1168,Chanel Smart Eau de Parfum,perfumes,Chanel,4320.68,2570.14,4424,2012-03-03,active
+1169,Versace Ultra Body Mist,perfumes,Versace,16491.87,11485.81,1971,2016-12-22,discontinued
+1170,Calvin Klein Classic Body Mist,perfumes,Calvin Klein,3122.62,1448.55,3307,2023-11-30,discontinued
+1171,Dior Lite Eau de Toilette,perfumes,Dior,10999.03,9328.19,1461,2024-02-29,discontinued
+1172,Gucci Ultra Eau de Parfum,perfumes,Gucci,23399.26,13830.13,3263,2005-06-27,active
+1173,Calvin Klein Modern Body Mist,perfumes,Calvin Klein,12488.13,10248.71,2374,2026-03-04,out_of_stock
+1174,Gucci Compact Eau de Toilette,perfumes,Gucci,6783.66,4546.22,75,2015-05-09,active
+1175,YSL Edge Eau de Toilette,perfumes,YSL,5455.00,4207.58,831,2019-05-03,active
+1176,Chanel Air Body Mist,perfumes,Chanel,11213.14,6943.66,575,2021-06-22,active
+1177,Gucci Smart Cologne,perfumes,Gucci,4253.15,3400.90,3931,2015-12-26,discontinued
+1178,Dior Modern Body Mist,perfumes,Dior,11777.80,6627.33,4198,2016-10-25,active
+1179,Gucci Prime Eau de Toilette,perfumes,Gucci,1629.19,1277.95,831,2006-02-23,active
+1180,Dior Neo Eau de Toilette,perfumes,Dior,18266.98,8567.70,3205,2018-11-07,discontinued
+1181,Dior Modern Eau de Parfum,perfumes,Dior,12425.44,7532.02,788,2007-02-09,out_of_stock
+1182,Calvin Klein Modern Body Mist,perfumes,Calvin Klein,17234.94,14570.37,2158,2007-03-07,active
+1183,Hugo Boss Classic Eau de Toilette,perfumes,Hugo Boss,10974.60,7769.35,163,2011-05-14,active
+1184,YSL Studio Cologne,perfumes,YSL,9816.86,5738.94,2051,2022-09-23,active
+1185,Versace Elite Eau de Parfum,perfumes,Versace,23034.19,19517.40,4128,2002-10-23,discontinued
+1186,Gucci Neo Cologne,perfumes,Gucci,23032.35,17703.69,2911,2021-09-28,out_of_stock
+1187,Chanel Smart Eau de Parfum,perfumes,Chanel,10600.77,5476.41,703,2022-03-26,out_of_stock
+1188,Gucci Pro Eau de Parfum,perfumes,Gucci,4554.76,2138.40,2492,2021-12-05,active
+1189,Gucci Lite Eau de Parfum,perfumes,Gucci,8874.13,6171.03,973,2001-05-30,active
+1190,Dior Prime Body Mist,perfumes,Dior,9558.72,5412.29,1464,2004-03-22,active
+1191,Dior Neo Body Mist,perfumes,Dior,19685.13,15817.80,2276,2023-03-05,active
+1192,Davidoff Pro Cologne,perfumes,Davidoff,16618.34,13975.17,3954,2006-05-31,discontinued
+1193,Calvin Klein Ultra Eau de Parfum,perfumes,Calvin Klein,10029.78,5882.95,2991,2011-02-20,out_of_stock
+1194,Calvin Klein Air Eau de Toilette,perfumes,Calvin Klein,1847.48,872.79,1324,2010-02-10,active
+1195,Chanel Premium Eau de Parfum,perfumes,Chanel,4537.08,3826.77,1088,2004-10-28,active
+1196,Davidoff Elite Cologne,perfumes,Davidoff,16314.72,10463.64,178,2007-11-18,discontinued
+1197,Hugo Boss Classic Cologne,perfumes,Hugo Boss,11611.30,8464.28,4646,2008-11-01,active
+1198,Hugo Boss Edge Eau de Toilette,perfumes,Hugo Boss,3270.40,2028.47,229,2006-07-06,active
+1199,Davidoff Air Cologne,perfumes,Davidoff,20105.16,11719.16,305,2006-01-04,active
+1200,Dior Elite Eau de Toilette,perfumes,Dior,21080.37,17160.86,3749,2007-05-14,active
