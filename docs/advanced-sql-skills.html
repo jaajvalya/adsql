@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advanced SQL Skills</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --surface: #1a2332;
+      --border: #2d3a4d;
+      --text: #e7ecf3;
+      --muted: #9aa8bc;
+      --accent: #5eb1ff;
+      --code-bg: #0b1016;
+      --code-border: #243044;
+      --heading: #f3f6fb;
+      --link: #7ec8ff;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f7f8fa;
+        --surface: #ffffff;
+        --border: #d8dee8;
+        --text: #1c2430;
+        --muted: #5a6a7e;
+        --accent: #0b6bcb;
+        --code-bg: #f0f3f7;
+        --code-border: #d0d7e2;
+        --heading: #0f1720;
+        --link: #0b6bcb;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "IBM Plex Sans", "Segoe UI", "Helvetica Neue", sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .wrap {
+      max-width: 52rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    h1 {
+      font-size: 2.1rem;
+      line-height: 1.2;
+      color: var(--heading);
+      margin: 0 0 0.75rem;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      font-size: 1.45rem;
+      color: var(--heading);
+      margin: 2.75rem 0 0.85rem;
+      padding-top: 0.5rem;
+      border-top: 1px solid var(--border);
+    }
+    h3 {
+      font-size: 1.05rem;
+      color: var(--accent);
+      margin: 1.35rem 0 0.4rem;
+      font-weight: 600;
+    }
+    p, li { color: var(--text); }
+    .intro { color: var(--muted); margin-bottom: 1.5rem; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem 1.1rem;
+      margin: 1.5rem 0 2rem;
+    }
+    nav.toc h2 {
+      border: 0;
+      margin: 0 0 0.6rem;
+      padding: 0;
+      font-size: 1rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    nav.toc ol {
+      margin: 0;
+      padding-left: 1.25rem;
+    }
+    nav.toc li { margin: 0.25rem 0; }
+    pre {
+      background: var(--code-bg);
+      border: 1px solid var(--code-border);
+      border-radius: 8px;
+      padding: 1rem 1.1rem;
+      overflow-x: auto;
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+    code {
+      font-family: "IBM Plex Mono", "SF Mono", "Menlo", "Consolas", monospace;
+      font-size: 0.92em;
+    }
+    p code, li code {
+      background: var(--code-bg);
+      border: 1px solid var(--code-border);
+      border-radius: 4px;
+      padding: 0.05em 0.35em;
+    }
+    pre code {
+      background: none;
+      border: 0;
+      padding: 0;
+      font-size: inherit;
+      color: var(--text);
+    }
+    .note {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 0.6rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Advanced SQL Skills</h1>
+    <p class="intro">A practical reference for ten advanced SQL topics you will use in analytics, application backends, and warehouse work. Prefer portable standard SQL; Postgres or warehouse variants are noted where they matter.</p>
+
+    <nav class="toc" aria-label="Table of contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#window-functions">Window functions</a></li>
+        <li><a href="#ctes-recursion">CTEs &amp; recursion</a></li>
+        <li><a href="#complex-joins-set-logic">Complex joins &amp; set logic</a></li>
+        <li><a href="#aggregations-that-scale">Aggregations that scale</a></li>
+        <li><a href="#query-performance">Query performance</a></li>
+        <li><a href="#data-modeling-for-queries">Data modeling for queries</a></li>
+        <li><a href="#transactions-concurrency">Transactions &amp; concurrency</a></li>
+        <li><a href="#advanced-dml">Advanced DML</a></li>
+        <li><a href="#temporal-analytic-patterns">Temporal &amp; analytic patterns</a></li>
+        <li><a href="#engine-specific-depth">Engine-specific depth</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="window-functions">1. Window functions</h2>
+
+    <h3>Definition</h3>
+    <p>Window functions compute a value for each row using a related set of rows (the <em>window</em>) without collapsing those rows the way <code>GROUP BY</code> does. They power rankings, running totals, moving averages, and “previous/next row” comparisons while keeping detail grain intact.</p>
+
+    <h3>Syntax</h3>
+    <pre><code>&lt;window_function&gt;([expr])
+  OVER (
+    [PARTITION BY col, ...]
+    [ORDER BY col [ASC|DESC], ...]
+    [ROWS | RANGE | GROUPS BETWEEN &lt;frame_start&gt; AND &lt;frame_end&gt;]
+  )
+
+-- Common functions: ROW_NUMBER(), RANK(), DENSE_RANK(),
+-- LAG(), LEAD(), SUM(), AVG(), FIRST_VALUE(), NTILE(n)</code></pre>
+
+    <h3>Example</h3>
+    <pre><code>-- Monthly revenue by store with prior month and 3-month rolling average
+SELECT
+  store_id,
+  month_start,
+  revenue,
+  LAG(revenue) OVER (
+    PARTITION BY store_id ORDER BY month_start
+  ) AS prior_month_revenue,
+  AVG(revenue) OVER (
+    PARTITION BY store_id
+    ORDER BY month_start
+    ROWS BETWEEN 2 PRECEDING AND CURRENT ROW
+  ) AS rolling_3mo_avg,
+  RANK() OVER (
+    PARTITION BY month_start ORDER BY revenue DESC
+  ) AS revenue_rank_that_month
+FROM store_monthly_revenue;</code></pre>
+    <p class="note">Expected result notes: one row per store-month; <code>prior_month_revenue</code> is NULL for the first month of each store; <code>rolling_3mo_avg</code> uses up to three months ending at the current row; ranks restart each month.</p>
+
+    <h2 id="ctes-recursion">2. CTEs &amp; recursion</h2>
+
+    <h3>Definition</h3>
+    <p>A Common Table Expression (<code>WITH</code>) names a temporary result you can reference in the rest of the statement. Recursive CTEs repeatedly union a <em>seed</em> (anchor) with a <em>recursive</em> member that reads the CTE itself—ideal for hierarchies, graphs, and sequence generation (within recursion / cycle limits).</p>
+
+    <h3>Syntax</h3>
+    <pre><code>WITH [RECURSIVE] cte_name [(col1, col2, ...)] AS (
+  -- anchor
+  SELECT ...
+  UNION ALL   -- or UNION to dedupe
+  -- recursive member: SELECT ... FROM cte_name ...
+  SELECT ...
+  FROM cte_name
+  WHERE &lt;termination_condition&gt;
+)
+SELECT ... FROM cte_name;
+
+-- Postgres: CYCLE / SEARCH clauses (SQL:2011+) help detect cycles
+-- and control traversal order. Warehouses often have depth caps.</code></pre>
+
+    <h3>Example</h3>
+    <pre><code>-- Org chart: employee → manager chain up to the CEO
+WITH RECURSIVE reports AS (
+  SELECT
+    employee_id,
+    full_name,
+    manager_id,
+    0 AS depth,
+    CAST(full_name AS VARCHAR(500)) AS path
+  FROM employees
+  WHERE employee_id = 42          -- starting person
+
+  UNION ALL
+
+  SELECT
+    e.employee_id,
+    e.full_name,
+    e.manager_id,
+    r.depth + 1,
+    CAST(r.path || ' &gt; ' || e.full_name AS VARCHAR(500))
+  FROM employees e
+  INNER JOIN reports r ON e.employee_id = r.manager_id
+  WHERE r.depth &lt; 20              -- safety bound
+)
+SELECT employee_id, full_name, depth, path
+FROM reports
+ORDER BY depth;</code></pre>
+    <p class="note">Expected result notes: depth 0 is employee 42; subsequent rows walk managers toward the root; <code>path</code> shows the chain; recursion stops at the CEO (<code>manager_id</code> NULL) or the depth bound.</p>
+
+    <h2 id="complex-joins-set-logic">3. Complex joins &amp; set logic</h2>
+
+    <h3>Definition</h3>
+    <p>Beyond simple equi-joins: outer joins preserve unmatched rows; self-joins compare a table to itself; anti-joins find rows with no match; semi-joins find rows with at least one match. Set operators (<code>UNION</code>, <code>INTERSECT</code>, <code>EXCEPT</code> / <code>MINUS</code>) combine result sets of compatible shapes.</p>
+
+    <h3>Syntax</h3>
+    <pre><code>-- Join forms
+FROM a INNER JOIN b ON a.key = b.key
+FROM a LEFT  JOIN b ON a.key = b.key
+FROM a FULL  JOIN b ON a.key = b.key   -- not on all engines (e.g. MySQL)
+
+-- Anti-join (no match in b)
+FROM a LEFT JOIN b ON a.key = b.key WHERE b.key IS NULL
+-- or: WHERE NOT EXISTS (SELECT 1 FROM b WHERE b.key = a.key)
+
+-- Semi-join
+WHERE EXISTS (SELECT 1 FROM b WHERE b.key = a.key)
+
+-- Set ops (same column count/types; UNION removes dupes, UNION ALL keeps them)
+SELECT ... FROM q1
+UNION [ALL] | INTERSECT [ALL] | EXCEPT [ALL]
+SELECT ... FROM q2;
+
+-- Oracle often uses MINUS instead of EXCEPT.
+-- Prefer EXISTS / NOT EXISTS over IN / NOT IN when NULLs may appear.</code></pre>
+
+    <h3>Example</h3>
+    <pre><code>-- Customers who ordered in 2024 but never in 2025,
+-- plus customers who appear in both loyalty and premium lists
+WITH ordered_2024 AS (
+  SELECT DISTINCT customer_id FROM orders WHERE order_year = 2024
+),
+ordered_2025 AS (
+  SELECT DISTINCT customer_id FROM orders WHERE order_year = 2025
+),
+churn_risk AS (
+  SELECT customer_id FROM ordered_2024
+  EXCEPT
+  SELECT customer_id FROM ordered_2025
+),
+elite AS (
+  SELECT customer_id FROM loyalty_members
+  INTERSECT
+  SELECT customer_id FROM premium_tier
+)
+SELECT
+  c.customer_id,
+  c.email,
+  CASE WHEN e.customer_id IS NOT NULL THEN 'elite' ELSE 'standard' END AS segment
+FROM churn_risk c
+LEFT JOIN elite e ON e.customer_id = c.customer_id;</code></pre>
+    <p class="note">Expected result notes: only 2024-only customers; <code>segment</code> is <code>elite</code> when the customer is in both loyalty and premium; otherwise <code>standard</code>.</p>
+
+    <h2 id="aggregations-that-scale">4. Aggregations that scale</h2>
+
+    <h3>Definition</h3>
+    <p>Aggregation collapses many rows into summaries. At scale you combine grouping sets, filtered aggregates, approximate distincts, and staged rollups so you scan once (or less) instead of running many separate queries. Warehouses add approximate functions and materialized aggregates for large fact tables.</p>
+
+    <h3>Syntax</h3>
+    <pre><code>SELECT
+  dim1,
+  dim2,
+  COUNT(*) AS n,
+  COUNT(DISTINCT user_id) AS users,          -- exact; can be expensive
+  SUM(amount) FILTER (WHERE status = 'paid') AS paid_amount,  -- SQL:2003; Postgres
+  GROUPING(dim1) AS is_dim1_total
+FROM fact
+GROUP BY GROUPING SETS (
+  (dim1, dim2),
+  (dim1),
+  ()
+);
+
+-- Approx distinct (warehouse / Postgres variants):
+-- BigQuery: APPROX_COUNT_DISTINCT(user_id)
+-- FILTER (WHERE ...) on Postgres/many warehouses;
+-- elsewhere: SUM(CASE WHEN ... THEN amount END)</code></pre>
+
+    <h3>Example</h3>
+    <pre><code>-- One pass: daily and monthly paid GMV plus order counts
+SELECT
+  DATE_TRUNC('month', order_ts) AS month_bucket,
+  DATE_TRUNC('day',   order_ts) AS day_bucket,
+  COUNT(*) FILTER (WHERE status = 'paid') AS paid_orders,
+  SUM(amount) FILTER (WHERE status = 'paid') AS paid_gmv,
+  COUNT(DISTINCT customer_id) FILTER (WHERE status = 'paid') AS paid_customers,
+  GROUPING(DATE_TRUNC('day', order_ts)) AS is_month_only_total
+FROM orders
+WHERE order_ts &gt;= TIMESTAMP '2025-01-01'
+  AND order_ts &lt;  TIMESTAMP '2026-01-01'
+GROUP BY GROUPING SETS (
+  (DATE_TRUNC('month', order_ts), DATE_TRUNC('day', order_ts)),
+  (DATE_TRUNC('month', order_ts))
+)
+ORDER BY month_bucket, is_month_only_total, day_bucket;</code></pre>
+    <p class="note">Expected result notes: detail rows have a real <code>day_bucket</code> and <code>is_month_only_total = 0</code>; month rollup rows have NULL <code>day_bucket</code> and <code>is_month_only_total = 1</code>. On BigQuery, swap <code>DATE_TRUNC</code> for <code>DATE_TRUNC(order_ts, MONTH)</code> / <code>DAY</code> and consider <code>APPROX_COUNT_DISTINCT</code> for huge tables.</p>
+
+    <h2 id="query-performance">5. Query performance</h2>
+
+    <h3>Definition</h3>
+    <p>Performance work means reducing scanned bytes, avoiding bad join/filter plans, and matching physical layout (indexes, partitions, clustering) to access patterns. Measure with <code>EXPLAIN</code> / <code>EXPLAIN ANALYZE</code> (or warehouse query profiles), then fix selectivity, predicates, and join order—not premature micro-optimizations.</p>
+
+    <h3>Syntax</h3>
+    <pre><code>-- Postgres
+EXPLAIN (ANALYZE, BUFFERS, FORMAT TEXT)
+SELECT ...;
+
+-- Typical levers (conceptual)
+-- 1) Sargable predicates: col = :v  /  col &gt;= :start AND col &lt; :end
+--    Avoid: WHERE YEAR(col) = 2025  (often disables index/partition prune)
+-- 2) Covering indexes: CREATE INDEX ON t (filter_cols) INCLUDE (select_cols);  -- PG
+-- 3) Partition prune: filter on partition key
+-- 4) Statistics: ANALYZE t;  (or warehouse equivalent)</code></pre>
+
+    <h3>Example</h3>
+    <pre><code>-- Before: non-sargable date filter + late filter on huge fact
+-- WHERE EXTRACT(YEAR FROM order_ts) = 2025 AND status = 'paid'
+
+-- After: range on partition/index key + selective filters first
+EXPLAIN (ANALYZE, BUFFERS)
+SELECT
+  o.order_id,
+  o.customer_id,
+  o.amount
+FROM orders o
+INNER JOIN customers c
+  ON c.customer_id = o.customer_id
+ AND c.region = 'APAC'
+WHERE o.order_ts &gt;= TIMESTAMP '2025-01-01'
+  AND o.order_ts &lt;  TIMESTAMP '2026-01-01'
+  AND o.status = 'paid'
+  AND o.amount &gt;= 100;</code></pre>
+    <p class="note">Expected result notes: plan should show index or partition pruning on <code>order_ts</code> (and ideally <code>status</code> if indexed/clustered); join starts from the smaller filtered customer set when stats support it. Re-run <code>EXPLAIN ANALYZE</code> after index or stats changes and compare actual rows vs estimates.</p>
+
+    <h2 id="data-modeling-for-queries">6. Data modeling for queries</h2>
+
+    <h3>Definition</h3>
+    <p>Physical and logical design that makes the queries you actually run cheap and correct: star/snowflake schemas for analytics, normalized OLTP for write integrity, grain clarity, surrogate vs natural keys, and denormalization where read patterns dominate. Modeling for queries means designing tables around access paths, not only around entities.</p>
+
+    <h3>Syntax</h3>
+    <pre><code>-- Star-schema sketch (analytics)
+CREATE TABLE dim_customer (
+  customer_sk   BIGINT PRIMARY KEY,
+  customer_nk   VARCHAR(64) NOT NULL,  -- business key
+  region        VARCHAR(32),
+  valid_from    TIMESTAMP NOT NULL,
+  valid_to      TIMESTAMP,             -- SCD Type 2 window
+  is_current    BOOLEAN NOT NULL
+);
+
+CREATE TABLE fact_orders (
+  order_id      BIGINT,
+  order_date_sk INT NOT NULL,          -- FK → dim_date
+  customer_sk   BIGINT NOT NULL,       -- FK → dim_customer
+  product_sk    BIGINT NOT NULL,
+  amount        NUMERIC(18, 2) NOT NULL,
+  PRIMARY KEY (order_id)
+);
+
+CREATE INDEX fact_orders_date_cust
+  ON fact_orders (order_date_sk, customer_sk);</code></pre>
+
+    <h3>Example</h3>
+    <pre><code>-- Query-friendly grain: one row per order line in the fact,
+-- attributes live in dims (avoid repeating region on every fact row)
+SELECT
+  d.calendar_month,
+  c.region,
+  SUM(f.amount) AS gmv
+FROM fact_orders f
+JOIN dim_date d
+  ON d.date_sk = f.order_date_sk
+JOIN dim_customer c
+  ON c.customer_sk = f.customer_sk
+ AND c.is_current = TRUE
+WHERE d.calendar_year = 2025
+GROUP BY d.calendar_month, c.region
+ORDER BY d.calendar_month, c.region;</code></pre>
+    <p class="note">Expected result notes: month × region GMV for 2025 using current customer attributes; SCD2 dims keep history via <code>customer_sk</code> / validity windows when you need “as-of” reporting instead of <code>is_current</code>.</p>
+
+    <h2 id="transactions-concurrency">7. Transactions &amp; concurrency</h2>
+
+    <h3>Definition</h3>
+    <p>A transaction groups statements into an atomic unit (commit or rollback). Isolation levels control what concurrent transactions see (dirty reads, non-repeatable reads, phantoms). Engines implement locking and/or MVCC; understanding anomalies and retry patterns prevents lost updates and write skew.</p>
+
+    <h3>Syntax</h3>
+    <pre><code>BEGIN;                    -- START TRANSACTION
+  -- DML here
+  SAVEPOINT sp1;          -- optional nested rollback point
+  -- more DML
+  ROLLBACK TO SAVEPOINT sp1;
+COMMIT;                   -- or ROLLBACK;
+
+SET TRANSACTION ISOLATION LEVEL
+  READ UNCOMMITTED
+  | READ COMMITTED      -- common default (Postgres, many OLTP)
+  | REPEATABLE READ
+  | SERIALIZABLE;
+
+-- Postgres advisory / row locks
+SELECT * FROM accounts WHERE id = 1 FOR UPDATE;
+SELECT * FROM accounts WHERE id = 1 FOR UPDATE SKIP LOCKED;
+
+-- Warehouse note: many cloud warehouses treat each statement as
+-- auto-commit and offer limited multi-statement transactional DML.</code></pre>
+
+    <h3>Example</h3>
+    <pre><code>-- Transfer funds safely under READ COMMITTED + row locks
+BEGIN;
+SET TRANSACTION ISOLATION LEVEL READ COMMITTED;
+
+SELECT balance INTO STRICT v_from
+FROM accounts
+WHERE account_id = 1001
+FOR UPDATE;
+
+SELECT balance INTO STRICT v_to
+FROM accounts
+WHERE account_id = 2002
+FOR UPDATE;
+
+UPDATE accounts
+SET balance = balance - 50.00,
+    updated_at = CURRENT_TIMESTAMP
+WHERE account_id = 1001
+  AND balance &gt;= 50.00;
+
+-- If no row updated, rollback (insufficient funds)
+UPDATE accounts
+SET balance = balance + 50.00,
+    updated_at = CURRENT_TIMESTAMP
+WHERE account_id = 2002;
+
+INSERT INTO ledger (from_id, to_id, amount, created_at)
+VALUES (1001, 2002, 50.00, CURRENT_TIMESTAMP);
+
+COMMIT;</code></pre>
+    <p class="note">Expected result notes: both account rows are locked for the duration of the transaction so a concurrent transfer cannot interleave mid-update; on conflict under <code>SERIALIZABLE</code>, retry the whole transaction. In application SQL (without PL/pgSQL <code>INTO</code>), check <code>ROW_COUNT</code> after the debit <code>UPDATE</code> before committing.</p>
+
+    <h2 id="advanced-dml">8. Advanced DML</h2>
+
+    <h3>Definition</h3>
+    <p>Beyond single-table <code>INSERT</code>/<code>UPDATE</code>/<code>DELETE</code>: upserts (<code>MERGE</code> / <code>ON CONFLICT</code>), multi-table patterns, <code>RETURNING</code> for post-write values, bulk staging loads, and idempotent write designs. Advanced DML keeps pipelines restartable and APIs free of read-after-write races.</p>
+
+    <h3>Syntax</h3>
+    <pre><code>-- Upsert (Postgres)
+INSERT INTO target AS t (id, payload, version)
+VALUES (1, '{"x":1}', 1)
+ON CONFLICT (id) DO UPDATE
+SET payload = EXCLUDED.payload,
+    version = t.version + 1
+WHERE t.version &lt; EXCLUDED.version;   -- conditional update
+
+-- MERGE (SQL standard; Postgres 15+, BigQuery, Snowflake, SQL Server, Oracle)
+MERGE INTO target t
+USING source s
+ON t.id = s.id
+WHEN MATCHED AND s.deleted THEN DELETE
+WHEN MATCHED THEN UPDATE SET payload = s.payload
+WHEN NOT MATCHED THEN INSERT (id, payload) VALUES (s.id, s.payload);
+
+-- RETURNING (Postgres, some others)
+UPDATE orders
+SET status = 'shipped'
+WHERE order_id = 9
+RETURNING order_id, status, shipped_at;</code></pre>
+
+    <h3>Example</h3>
+    <pre><code>-- Idempotent nightly load from staging: insert new, update changed, soft-delete missing
+MERGE INTO dim_product AS d
+USING (
+  SELECT product_nk, name, category, is_active
+  FROM staging_product
+) AS s
+ON d.product_nk = s.product_nk
+WHEN MATCHED AND (
+     d.name IS DISTINCT FROM s.name
+  OR d.category IS DISTINCT FROM s.category
+  OR d.is_active IS DISTINCT FROM s.is_active
+) THEN UPDATE SET
+  name = s.name,
+  category = s.category,
+  is_active = s.is_active,
+  updated_at = CURRENT_TIMESTAMP
+WHEN NOT MATCHED THEN INSERT (product_nk, name, category, is_active, updated_at)
+VALUES (s.product_nk, s.name, s.category, s.is_active, CURRENT_TIMESTAMP);
+
+-- Soft-delete products absent from this feed (separate pass)
+UPDATE dim_product d
+SET is_active = FALSE,
+    updated_at = CURRENT_TIMESTAMP
+WHERE d.is_active = TRUE
+  AND NOT EXISTS (
+    SELECT 1 FROM staging_product s WHERE s.product_nk = d.product_nk
+  );</code></pre>
+    <p class="note">Expected result notes: rerunning the same staging file should change zero (or few) rows after the first apply; missing keys become inactive rather than hard-deleted; use <code>IS DISTINCT FROM</code> so NULL-safe comparisons work.</p>
+
+    <h2 id="temporal-analytic-patterns">9. Temporal &amp; analytic patterns</h2>
+
+    <h3>Definition</h3>
+    <p>Patterns that treat time as a first-class dimension: as-of / point-in-time joins, slowly changing dimensions, sessionization, cohort retention, period-over-period, and gaps-and-islands. Analytic SQL answers “what was true then?” and “how did this evolve?”—not only “what is true now?”</p>
+
+    <h3>Syntax</h3>
+    <pre><code>-- As-of join (SCD2 attribute as of event time)
+FROM events e
+JOIN dim_customer c
+  ON c.customer_nk = e.customer_nk
+ AND e.event_ts &gt;= c.valid_from
+ AND (c.valid_to IS NULL OR e.event_ts &lt; c.valid_to);
+
+-- Gaps &amp; islands / sessionization:
+LAG(event_ts) OVER (PARTITION BY user_id ORDER BY event_ts)
+-- new session when gap &gt; interval</code></pre>
+
+    <h3>Example</h3>
+    <pre><code>-- Sessionize clicks (30-minute inactivity timeout), then count sessions per day
+WITH ordered AS (
+  SELECT
+    user_id,
+    event_ts,
+    LAG(event_ts) OVER (
+      PARTITION BY user_id ORDER BY event_ts
+    ) AS prev_ts
+  FROM clicks
+),
+flagged AS (
+  SELECT
+    user_id,
+    event_ts,
+    CASE
+      WHEN prev_ts IS NULL THEN 1
+      WHEN event_ts - prev_ts &gt; INTERVAL '30 minutes' THEN 1
+      ELSE 0
+    END AS is_new_session
+  FROM ordered
+),
+sessionized AS (
+  SELECT
+    user_id,
+    event_ts,
+    SUM(is_new_session) OVER (
+      PARTITION BY user_id
+      ORDER BY event_ts
+      ROWS UNBOUNDED PRECEDING
+    ) AS session_nbr
+  FROM flagged
+)
+SELECT
+  CAST(event_ts AS DATE) AS click_date,
+  COUNT(DISTINCT (user_id, session_nbr)) AS sessions
+FROM sessionized
+GROUP BY CAST(event_ts AS DATE)
+ORDER BY click_date;</code></pre>
+    <p class="note">Expected result notes: a new <code>session_nbr</code> starts after a 30+ minute gap (or at the user’s first event); daily <code>sessions</code> counts distinct user-session pairs. For as-of customer attributes, join SCD2 dims with the validity predicate above instead of <code>is_current</code>.</p>
+
+    <h2 id="engine-specific-depth">10. Engine-specific depth</h2>
+
+    <h3>Definition</h3>
+    <p>Portable SQL gets you far; production systems lean on engine strengths—Postgres JSON/arrays and GIN indexes for semi-structured OLTP, or warehouse partitioning/clustering for petabyte scans. Use these features deliberately where standards stop.</p>
+
+    <h3>Syntax</h3>
+    <pre><code>-- Postgres: JSONB + array + GIN
+CREATE TABLE events (
+  id         BIGSERIAL PRIMARY KEY,
+  payload    JSONB NOT NULL,
+  tags       TEXT[] NOT NULL DEFAULT '{}'
+);
+
+CREATE INDEX events_payload_gin ON events USING GIN (payload);
+CREATE INDEX events_tags_gin    ON events USING GIN (tags);
+
+-- Containment / path queries
+SELECT * FROM events
+WHERE payload @&gt; '{"type":"purchase"}'::jsonb
+  AND tags @&gt; ARRAY['mobile', 'checkout'];
+
+-- BigQuery / Snowflake (warehouse) layout — conceptual DDL
+-- BigQuery:
+--   CREATE TABLE ... PARTITION BY DATE(event_ts)
+--     CLUSTER BY user_id, event_type AS ...
+-- Snowflake:
+--   CREATE TABLE ... CLUSTER BY (DATE(event_ts), user_id) ...
+--   ALTER TABLE ... RESUME RECLUSTER;  -- as needed</code></pre>
+
+    <h3>Example</h3>
+    <pre><code>-- Postgres: extract purchase totals from JSONB with index-friendly filter
+SELECT
+  id,
+  payload-&gt;&gt;'currency' AS currency,
+  (payload-&gt;'totals'-&gt;&gt;'amount')::NUMERIC AS amount
+FROM events
+WHERE payload @&gt; '{"type":"purchase","channel":"mobile"}'::jsonb
+  AND payload-&gt;'totals'-&gt;&gt;'amount' IS NOT NULL
+ORDER BY amount DESC
+LIMIT 50;
+
+-- Warehouse note (BigQuery-style): prune partitions + prune clusters
+SELECT
+  user_id,
+  COUNT(*) AS purchases,
+  SUM(amount) AS gmv
+FROM `proj.analytics.events`
+WHERE event_date BETWEEN '2025-11-01' AND '2025-11-30'  -- partition key
+  AND event_type = 'purchase'                            -- cluster-friendly filter
+GROUP BY user_id
+ORDER BY gmv DESC
+LIMIT 100;</code></pre>
+    <p class="note">Expected result notes (Postgres): GIN on <code>payload</code> accelerates <code>@&gt;</code> containment; expression lookups like <code>(payload-&gt;'totals'-&gt;&gt;'amount')</code> may still need an expression index if filtered often. Expected result notes (warehouse): restricting <code>event_date</code> (partition) and <code>event_type</code> (cluster) cuts scanned bytes vs a full table scan; confirm in the job’s bytes-processed / partition stats.</p>
+
+    <footer>
+      Prefer measuring with real plans and data volumes; syntax above is illustrative and may need small dialect tweaks for your engine.
+    </footer>
+  </div>
+</body>
+</html>
