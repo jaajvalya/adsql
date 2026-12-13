@@ -2,8 +2,10 @@
 """Generate synthetic ecommerce rows and optionally load them into PostgreSQL.
 
 Defaults to 100_000 rows per table with unique integer PKs and FK-safe refs.
-Uses the stdlib + local ``psql`` (COPY FROM STDIN). No passwords in this file —
-pass them via PGPASSWORD or a .pgpass file.
+Uses the stdlib + local ``psql`` (COPY FROM STDIN). Credentials come from a
+``.env`` file (``PGUSER``, ``PGPASSWORD``, and optionally ``PGHOST`` /
+``PGPORT`` / ``PGDATABASE``). Existing process env vars win over ``.env``.
+Never commit real secrets — use ``.env.example`` as a template.
 
 Examples
 --------
@@ -11,8 +13,9 @@ Examples
 python3 generate_ecommerce_data.py --out-dir /tmp/ecom_csv --rows 100000
 
 # Apply DDL + load into datahive (destructive: drops ecom_* tables first)
-PGPASSWORD='…' python3 generate_ecommerce_data.py \\
-  --host localhost --port 5432 --user postgres --dbname datahive \\
+# Put PGUSER / PGPASSWORD in .env (repo root or scripts/), then:
+python3 generate_ecommerce_data.py \\
+  --host localhost --port 5432 --dbname datahive \\
   --rows 100000 --apply-ddl --load --yes
 
 Load order: customers → products → buys → returns → warranty →
@@ -30,6 +33,62 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 from typing import Iterable, Iterator, Sequence
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+REPO_ROOT = SCRIPT_DIR.parents[2]  # …/adsql
+
+
+def load_dotenv(path: Path, *, override: bool = False) -> bool:
+    """Load KEY=VALUE pairs from a .env file into os.environ (stdlib only).
+
+    Skips blank lines and comments. Does not override existing env vars unless
+    ``override`` is True. Returns True if the file was found and read.
+    """
+    if not path.is_file():
+        return False
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.startswith("export "):
+            line = line[7:].strip()
+        if "=" not in line:
+            continue
+        key, _, value = line.partition("=")
+        key = key.strip()
+        value = value.strip()
+        if len(value) >= 2 and value[0] == value[-1] and value[0] in "'\"":
+            value = value[1:-1]
+        if not key:
+            continue
+        if override or key not in os.environ:
+            os.environ[key] = value
+    return True
+
+
+def resolve_dotenv(explicit: Path | None) -> Path | None:
+    """Pick .env path: --env-file, else first hit among common locations."""
+    if explicit is not None:
+        return explicit
+    candidates = (
+        Path.cwd() / ".env",
+        SCRIPT_DIR / ".env",
+        REPO_ROOT / ".env",
+        SCRIPT_DIR.parent / ".env",  # docs/ecommerce-data/.env
+    )
+    for path in candidates:
+        if path.is_file():
+            return path
+    return None
+
+
+def bootstrap_env(env_file: Path | None = None) -> Path | None:
+    """Load .env before argparse defaults are read. Returns path used, if any."""
+    path = resolve_dotenv(env_file)
+    if path is None:
+        return None
+    load_dotenv(path, override=False)
+    return path
 
 DATE_START = date(2000, 1, 1)
 DATE_END = date(2026, 12, 13)
@@ -454,8 +513,12 @@ def rows_to_csv_bytes(header: list[str], rows: Iterator[list[str]]) -> tuple[byt
 
 def psql_env(args: argparse.Namespace) -> dict[str, str]:
     env = os.environ.copy()
+    # CLI --password overrides .env / process env for the child psql only.
     if args.password:
         env["PGPASSWORD"] = args.password
+    elif not env.get("PGPASSWORD"):
+        # Keep key absent rather than empty — psql will then try peer/.pgpass.
+        env.pop("PGPASSWORD", None)
     return env
 
 
@@ -541,7 +604,19 @@ def copy_table(args: argparse.Namespace, table: str, header: list[str], rows: It
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
+    # Pre-parse --env-file so .env is loaded before defaults are bound.
+    pre = argparse.ArgumentParser(add_help=False)
+    pre.add_argument("--env-file", type=Path, default=None)
+    pre_args, _ = pre.parse_known_args(argv)
+    loaded = bootstrap_env(pre_args.env_file)
+
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument(
+        "--env-file",
+        type=Path,
+        default=None,
+        help="Path to .env with PGUSER/PGPASSWORD (default: search cwd, scripts/, repo root)",
+    )
     p.add_argument("--rows", type=int, default=100_000, help="Rows per table (default: 100000)")
     p.add_argument(
         "--out-dir",
@@ -551,17 +626,21 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     )
     p.add_argument("--host", default=os.environ.get("PGHOST", "localhost"))
     p.add_argument("--port", type=int, default=int(os.environ.get("PGPORT", "5432")))
-    p.add_argument("--user", default=os.environ.get("PGUSER", "postgres"))
+    p.add_argument(
+        "--user",
+        default=os.environ.get("PGUSER", "postgres"),
+        help="Postgres user (default: PGUSER from .env/env, else postgres)",
+    )
     p.add_argument("--dbname", default=os.environ.get("PGDATABASE", "datahive"))
     p.add_argument(
         "--password",
         default=None,
-        help="Optional; prefer PGPASSWORD env var instead of argv",
+        help="Optional override; default is PGPASSWORD from .env or the environment",
     )
     p.add_argument(
         "--ddl",
         type=Path,
-        default=Path(__file__).resolve().parent.parent / "ddl" / "01_create_ecommerce_tables.sql",
+        default=SCRIPT_DIR.parent / "ddl" / "01_create_ecommerce_tables.sql",
     )
     p.add_argument("--apply-ddl", action="store_true", help="Run DDL (drops/recreates ecom_* tables)")
     p.add_argument("--load", action="store_true", help="COPY generated rows into PostgreSQL")
@@ -577,7 +656,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         action="store_true",
         help="Required together with --apply-ddl to confirm destructive reset",
     )
-    return p.parse_args(argv)
+    args = p.parse_args(argv)
+    args.env_file_loaded = loaded
+    # Normalize password: CLI wins, else PGPASSWORD from .env/env.
+    if args.password is None:
+        args.password = os.environ.get("PGPASSWORD") or None
+    return args
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -585,6 +669,21 @@ def main(argv: list[str] | None = None) -> int:
     n = args.rows
     if n < 1:
         raise SystemExit("--rows must be >= 1")
+
+    if args.env_file_loaded:
+        print(f"Loaded credentials from {args.env_file_loaded}", flush=True)
+    elif args.load or args.apply_ddl:
+        print(
+            "No .env found (searched cwd, scripts/, repo root). "
+            "Relying on process env / defaults. Copy .env.example → .env.",
+            flush=True,
+        )
+
+    if (args.load or args.apply_ddl) and not (args.password or os.environ.get("PGPASSWORD")):
+        raise SystemExit(
+            "PGPASSWORD is required for --load/--apply-ddl. "
+            "Set it in .env (see .env.example) or pass --password."
+        )
 
     # Parent/child caps: each table gets exactly n rows; FKs wrap within n.
     caps = {"customers": n, "products": n, "buys": n}
