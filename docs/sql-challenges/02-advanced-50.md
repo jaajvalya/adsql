@@ -1,209 +1,308 @@
 # Advanced SQL — 50 challenges
-
 **Database:** `datahive` · **Schema:** `public` · **Engine:** PostgreSQL  
-
-Push into windows, cohorts, funnels, gaps/islands, recursion, LATERAL, and performance-conscious patterns. Still one set-based query (CTEs fine) unless noted.
+Each challenge includes a **Description** (business context), **Prompt** (exact deliverable), **Tables**, and **Skills**.
+Write one set-based query (CTEs allowed) unless noted. Freeze “today” as `DATE '2026-12-13'` when an as-of date is needed.
 
 ---
 
 ### A-01 · RFM segmentation
-Build Recency / Frequency / Monetary for each customer from completed buys (recency = days since last order vs a fixed as-of date `2026-12-13`). Score each RFM component 1–5 with `NTILE(5)` and concatenate to an RFM string.  
-**Skills:** windows, NTILE, multi-metric CTE
+**Description:** Classic CRM segmentation using Recency, Frequency, and Monetary value from completed purchases.  
+**Prompt:** As-of DATE '2026-12-13'. For each customer with ≥1 completed buy compute: recency_days = as_of - max(order_date), frequency = count distinct order_id (or count lines—document your choice), monetary = sum(line_total). Score each of R,F,M with NTILE(5) (decide whether high recency_days is bad—invert ranking so recent buyers get high R). Return customer_id, r,f,m, rfm_code text like '543'.  
+**Tables:** `ecom_buy_products_tbl`, `ecom_customer_tbl`  
+**Skills:** NTILE, multi-metric CTE
 
 ### A-02 · Customer cohort retention
-Cohort = month of first completed order. For each cohort month and months-since-first (0..11), compute % of cohort customers who purchased again in that offset month.  
-**Skills:** cohorting, date_trunc, retention matrix
+**Description:** Classic month cohort retention for completed orders.  
+**Prompt:** Cohort_month = date_trunc('month', first completed order_date). For each cohort_month and month_offset 0..11, compute retained_customers / cohort_size. Return cohort_month, month_offset, cohort_size, retained_customers, retention_pct (2 decimals).  
+**Tables:** `ecom_buy_products_tbl`  
+**Skills:** cohorts, DATE_TRUNC, retention matrix
 
 ### A-03 · Month-over-month GMV
-Monthly completed GMV with MoM $ and % change using `LAG`.  
-**Skills:** time series, LAG
+**Description:** Track completed GMV by month and MoM change.  
+**Prompt:** Aggregate monthly completed GMV. Return month_start, gmv, prev_gmv, mom_delta, mom_pct. Use LAG. Order by month_start.  
+**Tables:** `ecom_buy_products_tbl`  
+**Skills:** LAG, time series
 
 ### A-04 · Year-over-year category GMV
-For each category and month, compare to same month previous year (`LAG(…, 12)` or self-join on year-month).  
-**Skills:** YoY
+**Description:** Compare each category-month to the same month one year earlier.  
+**Prompt:** Grain: category, year_month. Return category, year_month, gmv, gmv_ly, yoy_pct. Only keep rows where gmv_ly is not null (or show nulls for first year).  
+**Tables:** `ecom_buy_products_tbl`, `ecom_products_tbl`  
+**Skills:** YoY comparison
 
 ### A-05 · Moving 7-order average
-Per customer, order lines by date and compute moving average of `line_total` over current row and 6 preceding rows.  
-**Skills:** window frame `ROWS BETWEEN`
+**Description:** Smoothing spend for a customer using a trailing window of lines.  
+**Prompt:** Choose one customer with many lines. Order by order_date, buy_id. Return buy_id, order_date, line_total, moving_avg_7 = AVG(line_total) OVER (ORDER BY … ROWS BETWEEN 6 PRECEDING AND CURRENT ROW).  
+**Tables:** `ecom_buy_products_tbl`  
+**Skills:** window frame ROWS
 
 ### A-06 · Sessionize purchases (gaps & islands)
-Treat a customer’s orders as one “shopping bout” if consecutive order dates are ≤ 7 days apart. Label bout_id and count bouts per customer.  
-**Skills:** gaps-and-islands, LAG + cumulative sum
+**Description:** Group a customer’s order dates into bouts separated by gaps > 7 days.  
+**Prompt:** Per customer, distinct order dates sorted; flag new_bout when gap > 7 or first row; bout_id = cumulative sum of flags. Return customer_id, bout_count and optionally bout-level start/end dates.  
+**Tables:** `ecom_buy_products_tbl`  
+**Skills:** gaps-and-islands
 
 ### A-07 · First and second purchase attributes
-Per customer: first order_date, second order_date, days between, first category vs second category.  
-**Skills:** ROW_NUMBER / LEAD, conditional joins
+**Description:** Characterize the jump from first to second purchase.  
+**Prompt:** Per customer with ≥2 completed orders: first_order_date, second_order_date, days_between, first_category, second_category (category from a representative line on that date). Return these columns for such customers.  
+**Tables:** `ecom_buy_products_tbl`, `ecom_products_tbl`  
+**Skills:** ROW_NUMBER / LEAD
 
-### A-08 · Product affinity (pairs)
-Among orders with ≥ 2 lines, find top 30 product_id pairs bought together (same `order_id`), unordered pairs (`a < b`), with support count.  
-**Skills:** self-join on order_id, combinatorial
+### A-08 · Product affinity pairs
+**Description:** Find products frequently bought together on the same order_id.  
+**Prompt:** Consider orders with ≥2 distinct product_ids. Emit unordered pairs (product_a < product_b) with support_count. Return top 30 pairs by support_count.  
+**Tables:** `ecom_buy_products_tbl`  
+**Skills:** market basket self-join
 
 ### A-09 · Market basket lift (lite)
-For the top 10 pairs from A-08, compute approximate lift vs independent frequency (pair_rate / (rate_a * rate_b)).  
-**Skills:** probability-style SQL
+**Description:** Rough lift for the top pairs from A-08.  
+**Prompt:** Using distinct order_id as transactions: P(A), P(B), P(A∩B), lift = P(A∩B)/(P(A)*P(B)). Return pair, support, lift for top 10 pairs by support (or by lift). Document denominator (orders vs lines).  
+**Tables:** `ecom_buy_products_tbl`  
+**Skills:** association lift
 
-### A-10 · Funnel: view→buy→return→complaint
-Define funnel stages with available data: (1) customer exists, (2) has buy, (3) has return, (4) has product complaint. Counts and conversion rates stage-to-stage.  
-**Skills:** funnel, LEFT JOIN aggregates
+### A-10 · Funnel buy→return→complaint
+**Description:** Build a crude lifecycle funnel from registration through post-purchase issues.  
+**Prompt:** Stages: (1) all customers, (2) customers with ≥1 buy, (3) with ≥1 return, (4) with ≥1 product complaint. Return stage, customers, conversion_from_previous_pct.  
+**Tables:** `customers`, `buys`, `returns`, `product_complaints`  
+**Skills:** funnel conversion
 
 ### A-11 · Survival-style warranty
-For warranties, compute remaining days to `end_date` from as-of date; histogram buckets (expired / <30 / 30–90 / 90–365 / 365+).  
-**Skills:** CASE banding, date math
+**Description:** Bucket remaining warranty life as of a fixed date.  
+**Prompt:** as_of = DATE '2026-12-13'. remaining_days = end_date - as_of. Band: expired (<0), <30, 30-90, 90-365, 365+. Return band, warranty_count. Order bands logically.  
+**Tables:** `ecom_product_warranty_tbl`  
+**Skills:** date banding
 
 ### A-12 · Claim hazard by category
-Rate of `status = 'claimed'` warranties per category vs all warranties in that category.  
+**Description:** Which categories see more claimed warranties?  
+**Prompt:** Join warranty to products. Return category, warranties, claimed, claim_rate_pct. Order by claim_rate_pct descending; require warranties >= 100 if volume is huge (adjust threshold if needed).  
+**Tables:** `ecom_product_warranty_tbl`, `ecom_products_tbl`  
 **Skills:** ratio metrics
 
 ### A-13 · Repeat returners
-Customers with ≥ 3 distinct return_ids; show their top return `reason` (mode) and total returned qty.  
-**Skills:** mode via DISTINCT ON or array_agg
+**Description:** Heavy return users and their most common return reason.  
+**Prompt:** Customers with COUNT(DISTINCT return_id) >= 3. Return customer_id, full_name, returns, total_return_qty, top_reason (modal reason). Use DISTINCT ON or statistical mode pattern.  
+**Tables:** `ecom_return_products_tbl`, `ecom_customer_tbl`  
+**Skills:** mode via DISTINCT ON / ARRAY_AGG
 
 ### A-14 · Return lag distribution
-Days from buy `order_date` to `return_date`; percentiles p50/p90/p99 with `percentile_cont`.  
-**Skills:** ordered-set aggregates
+**Description:** How long after purchase do returns happen?  
+**Prompt:** lag_days = return_date - order_date. Return p50, p90, p99 using percentile_cont(…) WITHIN GROUP (ORDER BY lag_days). Filter to non-negative lags.  
+**Tables:** `ecom_return_products_tbl`, `ecom_buy_products_tbl`  
+**Skills:** percentile_cont
 
 ### A-15 · Percentage of order value returned
-Per `order_id`, sum buy line_totals vs imputed return value (`return.quantity * buy.unit_price`); return rate. Flag orders > 50% returned.  
-**Skills:** dual aggregation, careful joins
+**Description:** Estimate what fraction of an order’s GMV was returned.  
+**Prompt:** Per order_id: order_gmv = sum buy line_total; returned_value ≈ sum(return.quantity * buy.unit_price) joined via buy_id. Return order_id, order_gmv, returned_value, return_pct. Flag return_pct > 50.  
+**Tables:** `returns`, `buys`  
+**Skills:** dual aggregation
 
 ### A-16 · Complaint after return sequence
-Customers who filed a product complaint on a `buy_id` that also has a return, with complaint_date ≥ return_date. Count and sample 20.  
-**Skills:** multi-event sequencing
+**Description:** Find purchase lines that were returned and later complained about.  
+**Prompt:** Join on buy_id where complaint_date >= return_date. Return count of such buy_ids and a sample of 20 rows (buy_id, return_date, complaint_date, complaint_type).  
+**Tables:** `returns`, `product_complaints`  
+**Skills:** event sequencing
 
-### A-17 · Service complaint without buy — abuse?
-Among service complaints with NULL buy_id, what share of those customers still have other buys elsewhere?  
-**Skills:** NULL semantics, EXISTS
+### A-17 · Service complaint without buy
+**Description:** Among untethered service complaints, how often is the customer still a buyer elsewhere?  
+**Prompt:** Filter service complaints with buy_id IS NULL. Compute share whose customer_id EXISTS in buys. Return untethered_complaints, with_other_buys, pct.  
+**Tables:** `ecom_service_complaints_tbl`, `ecom_buy_products_tbl`  
+**Skills:** NULL + EXISTS
 
-### A-18 · Net promoter-ish proxy
-Define “detractor” = customer with any escalated complaint (product or service) or ≥2 returns; “passive” = exactly one return and no escalation; else “promoter” among buyers. Distribution.  
+### A-18 · Detractor / promoter proxy
+**Description:** Proxy NPS-like segments from behavioral signals (not a real NPS survey).  
+**Prompt:** Among customers with ≥1 buy: detractor = any escalated product/service complaint OR ≥2 returns; passive = exactly one return and no escalation; else promoter. Return segment, customers, pct.  
+**Tables:** `buys`, `returns`, `complaints`  
 **Skills:** classification CTE
 
 ### A-19 · Offer stacking conflict
-True overlap: same `product_id`, two offers with overlapping `[start_date, end_date]` and both in (`active`,`scheduled`). List conflicting offer_id pairs.  
+**Description:** True date-range conflicts for the same product.  
+**Prompt:** Find offer pairs on the same product_id with overlapping [start_date,end_date], offer_id_a < offer_id_b, preferably status in ('active','scheduled'). Return product_id, offer_id_a, offer_id_b, overlap details.  
+**Tables:** `ecom_products_offers_tbl`  
 **Skills:** interval overlap self-join
 
 ### A-20 · Best offer as-of purchase
-For each buy line, find the offer (if any) for that product active on `order_date` with the highest effective discount; break ties by offer_id. Use `LATERAL` or window.  
-**Skills:** LATERAL / DISTINCT ON
+**Description:** For each buy line, attach the best offer valid on order_date for that product.  
+**Prompt:** Offer valid if start_date <= order_date <= end_date. Prefer highest discount_pct for percent type, or define a comparable score. Return buy_id, product_id, order_date, offer_id (nullable), discount_type, discount fields. Use LATERAL or DISTINCT ON.  
+**Tables:** `buys`, `offers`  
+**Skills:** LATERAL or DISTINCT ON
 
 ### A-21 · Discounted GMV estimate
-Using A-20 logic, estimate GMV if the best active percent/amount offer applied (cap at line_total). Compare to raw GMV.  
-**Skills:** pricing logic in SQL
+**Description:** Estimate revenue if the best applicable offer had been applied.  
+**Prompt:** Using completed lines and best offer: for percent, discounted = line_total * (1 - discount_pct/100); for amount, discounted = GREATEST(line_total - discount_amount*quantity, 0) (document assumption). Return raw_gmv, estimated_discounted_gmv, estimated_discount.  
+**Tables:** `buys`, `offers (+ A-20 pattern)`  
+**Skills:** pricing logic
 
 ### A-22 · Price vs catalog drift
-Compare buy `unit_price` to product `price`; summarize % of lines where unit_price differs by > 5%.  
+**Description:** Detect selling prices that diverge from catalog price.  
+**Prompt:** Join buys to products. pct_diff = abs(unit_price - price)/NULLIF(price,0). Return share of lines with pct_diff > 0.05, and average pct_diff.  
+**Tables:** `buys`, `products`  
 **Skills:** relative difference
 
 ### A-23 · Margin leakage
-Completed lines: `(unit_price - cost) * quantity` as margin using catalog `cost`. Categories with lowest total margin despite high GMV.  
+**Description:** Categories with high GMV but weak estimated margin using catalog cost.  
+**Prompt:** Completed lines: margin = (unit_price - cost)*quantity. Return category, gmv, margin, margin_pct. Order by gmv descending and highlight low margin_pct.  
+**Tables:** `buys`, `products`  
 **Skills:** economic metrics
 
 ### A-24 · ABC inventory (revenue)
-Rank products by completed GMV; cumulative % of GMV; label A (≤80%), B (≤95%), C (rest).  
-**Skills:** cumulative window + bands
+**Description:** Pareto classify SKUs by completed GMV contribution.  
+**Prompt:** Per product_id completed GMV; order descending; running_pct = cumulative gmv / total gmv. Label A if running_pct <= 0.80, B if <= 0.95 else C. Return class, product_count, gmv.  
+**Tables:** `buys`, `products`  
+**Skills:** cumulative window
 
 ### A-25 · Slow movers
-Active products with no completed sale in the last 365 days before as-of `2026-12-13`, yet `stock_qty > 100`.  
+**Description:** Active, well-stocked products with no recent completed sales.  
+**Prompt:** as_of = DATE '2026-12-13'. Active products with stock_qty > 100 and no completed buy with order_date >= as_of - 365. Return product_id, product_name, category, stock_qty.  
+**Tables:** `products`, `buys`  
 **Skills:** anti-join with date bound
 
 ### A-26 · Stock cover proxy
-For each product, avg daily completed qty over last 180 days (as-of fixed date); `stock_qty / NULLIF(avg_daily,0)` as days cover. Top/bottom 20.  
+**Description:** Approximate days of cover from recent sell-through.  
+**Prompt:** For each product, avg_daily_qty over completed sales in last 180 days before as_of; days_cover = stock_qty / NULLIF(avg_daily_qty,0). Return top 20 and bottom 20 with finite cover (exclude null/infinite).  
+**Tables:** `products`, `buys`  
 **Skills:** rate metrics
 
-### A-27 · Customer lifetime value (simple)
-Per customer: lifespan days (first→last completed order), total GMV, GMV per active day. Top 50 by GMV/day with lifespan ≥ 30.  
+### A-27 · Simple customer LTV
+**Description:** Rough LTV intensity: GMV per day of observed lifespan.  
+**Prompt:** Completed buys only. lifespan_days = max(order_date)-min(order_date); require lifespan_days >= 30. gmv_per_day = gmv/lifespan_days. Return top 50 customers by gmv_per_day with full_name.  
+**Tables:** `buys`, `customers`  
 **Skills:** lifetime metrics
 
 ### A-28 · Churn proxy label
-Label buyer as churned if last completed order older than 365 days before as-of date and customer.status isn’t already `churned`. Compare SQL label vs `status` column agreement rate.  
-**Skills:** labeling vs stored attribute
+**Description:** Compare a behavioral churn rule to the status column.  
+**Prompt:** Buyer is behaviorally_churned if last completed order < as_of - 365. Compare to status = 'churned'. Return a confusion-style summary: both, behavior_only, status_only, neither.  
+**Tables:** `buys`, `customers`  
+**Skills:** label vs stored attribute
 
-### A-29 · State migration
-Among customers whose status is `churned`, what fraction still have a completed buy after their… (no status history — instead: churned customers who purchased in 2025–2026). Data-quality style insight.  
-**Skills:** inconsistent state detection
+### A-29 · State migration inconsistency
+**Description:** Churned flag vs recent purchasing activity.  
+**Prompt:** Among status='churned', what fraction still have a completed buy with order_date >= DATE '2025-01-01'? Return churned_customers, with_recent_buy, pct.  
+**Tables:** `customers`, `buys`  
+**Skills:** data quality
 
-### A-30 · Payment success proxy
-Cancellation/refund rate by `payment_method` with Wilson-style caution: also show volume; require methods with ≥ 1000 lines.  
-**Skills:** rates with volume floor
+### A-30 · Payment cancel/refund rate
+**Description:** Risk by payment method with a minimum volume filter.  
+**Prompt:** Per payment_method: lines, cancelled_or_refunded, rate_pct. Keep methods with lines >= 1000. Order by rate_pct descending.  
+**Tables:** `ecom_buy_products_tbl`  
+**Skills:** rates + volume floor
 
 ### A-31 · Pivot payment × status
-Crosstab counts of payment_method vs order_status (dynamic CASE pivot).  
+**Description:** Crosstab counts for payment_method vs order_status.  
+**Prompt:** One row per payment_method; columns for each order_status value using SUM(CASE…). Include a total column.  
+**Tables:** `ecom_buy_products_tbl`  
 **Skills:** wide pivot
 
-### A-32 · JSON build for order ticket
-For 10 sample `order_id`s, build `jsonb_build_object` / `json_agg` of line items (product_id, qty, line_total).  
-**Skills:** JSON aggregation
+### A-32 · JSON order ticket
+**Description:** Emit a JSON document per order for API-like consumption.  
+**Prompt:** Pick 10 order_ids. For each, return order_id and ticket jsonb containing customer_id and an items array of {buy_id, product_id, quantity, line_total}.  
+**Tables:** `ecom_buy_products_tbl`  
+**Skills:** json_agg / jsonb_build_object
 
 ### A-33 · Array agg categories per customer
-Per customer, distinct categories purchased (completed) as a sorted array; customers with ≥ 5 categories.  
-**Skills:** `ARRAY_AGG(DISTINCT … ORDER BY …)`
+**Description:** Which customers shop across many categories?  
+**Prompt:** Completed buys joined to products. Return customer_id, categories (sorted unique array), category_count for category_count >= 5. Order by category_count descending.  
+**Tables:** `buys`, `products`  
+**Skills:** ARRAY_AGG DISTINCT ORDER BY
 
-### A-34 · Recursive category rollup (synthetic)
-Using `generate_series` or a small recursive CTE that walks year 2000→2026, left join monthly GMV so missing months appear as 0.  
-**Skills:** recursive CTE or generate_series spine
+### A-34 · Year spine with recursive/series
+**Description:** Ensure every year 2000–2026 appears even with zero GMV.  
+**Prompt:** Build a year spine, left join yearly completed GMV, coalesce to 0. Return year, gmv.  
+**Tables:** `buys`  
+**Skills:** recursive CTE or generate_series
 
-### A-35 · Calendar spine sales
-Daily completed GMV for 2024 with zeros for days without sales (`generate_series` + LEFT JOIN).  
-**Skills:** time spine
+### A-35 · Calendar spine daily sales
+**Description:** Daily completed GMV for 2024 including zero days.  
+**Prompt:** generate_series(DATE '2024-01-01', DATE '2024-12-31', '1 day') left join daily aggregates. Return day, gmv.  
+**Tables:** `ecom_buy_products_tbl`  
+**Skills:** generate_series
 
-### A-36 · Median and MAD of line_total
-Overall median line_total and median absolute deviation.  
-**Skills:** `percentile_cont`, nested aggregates
+### A-36 · Median and MAD
+**Description:** Robust stats for line_total on completed lines.  
+**Prompt:** Return median_line_total and mad = median(|line_total - median|). May need nested subquery/CTE for MAD.  
+**Tables:** `ecom_buy_products_tbl`  
+**Skills:** ordered-set aggregates
 
-### A-37 · Outlier lines
-Lines with `line_total` > mean + 3*stddev (completed only). Count and % of GMV they represent.  
-**Skills:** sigma outliers
+### A-37 · Outlier lines (3σ)
+**Description:** Flag extreme completed line totals.  
+**Prompt:** Compute mean and stddev of completed line_total. Outliers where line_total > mean + 3*stddev. Return outlier_count, outlier_gmv, outlier_gmv_pct_of_total.  
+**Tables:** `ecom_buy_products_tbl`  
+**Skills:** mean/stddev outliers
 
-### A-38 · Rank dense vs row_number ties
-Demonstrate products with identical price in a category: show `RANK`, `DENSE_RANK`, `ROW_NUMBER` side by side for one category.  
+### A-38 · RANK vs DENSE_RANK vs ROW_NUMBER
+**Description:** Demonstrate tie-handling differences on equal prices.  
+**Prompt:** Pick one category that has duplicate prices if possible. Return product_id, price, rank_r, rank_d, row_n side by side ordered by price DESC.  
+**Tables:** `ecom_products_tbl`  
 **Skills:** ranking semantics
 
-### A-39 · Top-N per group (lateral)
-For each category, top 3 products by completed GMV using `LATERAL` or window filter.  
-**Skills:** top-N-per-group
+### A-39 · Top-N per category
+**Description:** Top 3 products by completed GMV inside each category.  
+**Prompt:** Return category, product_id, product_name, gmv, rn where rn <= 3. Prefer LATERAL or ROW_NUMBER pattern.  
+**Tables:** `buys`, `products`  
+**Skills:** LATERAL or window filter
 
-### A-40 · Exclusion — bought A never B
-Customers who bought category `mobile` but never `laptop` (completed).  
-**Skills:** relational division / anti-pattern
+### A-40 · Bought mobile never laptop
+**Description:** Customers who bought mobile but never laptop (completed).  
+**Prompt:** Return customer_id (and full_name) satisfying the set difference. Use NOT EXISTS or EXCEPT-style logic.  
+**Tables:** `buys`, `products`  
+**Skills:** relational exclusion
 
-### A-41 · Relational division — bought all of set
-Customers who purchased at least one completed line in every one of: `mobile`, `laptop`, `TV`.  
-**Skills:** HAVING COUNT DISTINCT = 3
+### A-41 · Bought all of a category set
+**Description:** Customers who purchased all of mobile, laptop, and TV at least once (completed).  
+**Prompt:** HAVING COUNT(DISTINCT category) FILTER (WHERE category IN (...)) = 3 or equivalent. Return customer_id, full_name.  
+**Tables:** `buys`, `products`  
+**Skills:** relational division
 
-### A-42 · Graph-ish: complaint–return–buy triangle
-Count buy_ids that simultaneously have a return and a product complaint.  
+### A-42 · Return + complaint triangle
+**Description:** buy_ids that have both a return and a product complaint.  
+**Prompt:** Return count of such buy_ids and optionally list buy_id, has_return, has_complaint.  
+**Tables:** `buys`, `returns`, `product_complaints`  
 **Skills:** multi-presence
 
 ### A-43 · Window + FILTER combo
-Per customer: total lines, completed lines, refunded lines using window `COUNT(*) FILTER` partitioned by customer (result grain = buy line).  
-**Skills:** window FILTER
+**Description:** Line-grain result with per-customer conditional window counts.  
+**Prompt:** Return buy_id, customer_id, order_status, cust_total_lines, cust_completed_lines, cust_refunded_lines using COUNT(*) FILTER (…) OVER (PARTITION BY customer_id). Limit 100 sample rows.  
+**Tables:** `ecom_buy_products_tbl`  
+**Skills:** window COUNT FILTER
 
 ### A-44 · Deduplicate dirty orders
-Assume possible duplicate lines: same customer_id, product_id, order_date, quantity — keep lowest buy_id via window; report how many would be dropped (synthetic check even if few).  
-**Skills:** dedupe pattern
+**Description:** Hypothetical duplicate detection on natural key columns.  
+**Prompt:** Define duplicate key: customer_id, product_id, order_date, quantity. rn = ROW_NUMBER() OVER (PARTITION BY key ORDER BY buy_id). Report would_drop = COUNT(*) FILTER (WHERE rn > 1).  
+**Tables:** `ecom_buy_products_tbl`  
+**Skills:** dedupe with ROW_NUMBER
 
-### A-45 · Explain-friendly rewrite
-Write two equivalent queries for “top 10 products by completed GMV”: (1) GROUP BY + ORDER BY LIMIT, (2) window RANK. Note which you prefer and why (comment in SQL). Run `EXPLAIN (ANALYZE, BUFFERS)` mentally or in UI.  
-**Skills:** plan awareness
+### A-45 · Two plans for top-10 GMV
+**Description:** Write two equivalent approaches for top 10 products by completed GMV and compare plans.  
+**Prompt:** (1) GROUP BY + ORDER BY + LIMIT 10. (2) aggregate then RANK()/ROW_NUMBER filter rn<=10. Include SQL comments on which you prefer. Optionally run EXPLAIN (ANALYZE, BUFFERS).  
+**Tables:** `buys`, `products`  
+**Skills:** EXPLAIN awareness
 
-### A-46 · Partial index hypothetical
-Propose (in comments) a partial index supporting “open product complaints by date”. Write the query that would use it and the `CREATE INDEX` statement (do not require applying in prod).  
+### A-46 · Partial index design
+**Description:** Design (don’t require applying) a partial index for open-ish complaints by date.  
+**Prompt:** Write: (a) the target query filtering status IN ('open','in_progress','escalated') ordered by complaint_date; (b) a CREATE INDEX … WHERE status IN (…) statement in comments or as a non-executed script.  
+**Tables:** `ecom_product_complaints_tbl`  
 **Skills:** indexing design
 
-### A-47 · Serializable conflict scenario (reasoning + SQL)
-Write a transaction script (comments + SQL) showing two sessions adjusting `stock_qty` for the same product; what isolation level prevents lost updates? Include the safe `UPDATE … WHERE stock_qty >= :qty`.  
+### A-47 · Lost-update stock scenario
+**Description:** Demonstrate a safe stock decrement pattern and discuss isolation.  
+**Prompt:** Provide a commented script with BEGIN; UPDATE ecom_products_tbl SET stock_qty = stock_qty - :q WHERE product_id = :id AND stock_qty >= :q RETURNING *; COMMIT; Explain in comments why WHERE stock_qty >= :q matters and which isolation level helps.  
+**Tables:** `ecom_products_tbl`  
 **Skills:** concurrency
 
-### A-48 · SCD-ish offer history
-Treat offers as versions: for each product, reconstruct timeline of offer status changes ordered by start_date; compute days each offer was the “current” one until next start.  
-**Skills:** LEAD timeline
+### A-48 · Offer timeline with LEAD
+**Description:** For each product, order offers by start_date and compute effective intervals until the next offer starts.  
+**Prompt:** Return product_id, offer_id, start_date, next_start, effective_end = LEAST(end_date, next_start - 1 day) or similar documented rule, days_effective.  
+**Tables:** `ecom_products_offers_tbl`  
+**Skills:** SCD-ish timeline
 
-### A-49 · Multi-grain fact validation
-Assert that sum of line_total at buy grain equals sum of per-order totals you roll up — write a single query returning `buy_grain_gmv`, `order_grain_gmv`, `delta`.  
+### A-49 · Buy vs order grain reconciliation
+**Description:** Prove line-grain GMV equals rolled-up order-grain GMV.  
+**Prompt:** Compute buy_grain_gmv = SUM(line_total) and order_grain_gmv = SUM(order_total) from a per-order subquery. Return both and delta (should be 0).  
+**Tables:** `ecom_buy_products_tbl`  
 **Skills:** reconciliation
 
 ### A-50 · Capstone dashboard SQL
-One script with multiple CTEs ending in several final SELECTs (or a UNION ALL with `section` labels) covering: (a) MTD GMV vs prior MTD, (b) top 5 categories, (c) return rate, (d) open complaints, (e) active offer count. As-of `2026-12-13`.  
+**Description:** Ship a mini executive dashboard as one SQL script with labeled sections.  
+**Prompt:** As-of DATE '2026-12-13'. Output via UNION ALL of section rows OR multiple final SELECTs in one script covering: (a) MTD completed GMV vs prior MTD; (b) top 5 categories by MTD GMV; (c) return rate (returns / buy lines) MTD; (d) open product complaints count; (e) count of active offers. Each section must be clearly labeled.  
+**Tables:** `multiple tables`  
 **Skills:** analytics engineering capstone
 
 ---
@@ -216,5 +315,4 @@ One script with multiple CTEs ending in several final SELECTs (or a UNION ALL wi
 
 - `order_id` is **not** unique — always aggregate carefully.
 - Service complaints may have **both** `buy_id` and `order_id` null.
-- Large tables: prefer selective filters and aggregations; use `LIMIT` while exploring.
-- Freeze “today” as `DATE '2026-12-13'` for reproducible answers across machines.
+- Prefer selective filters while exploring large tables.
