@@ -1,7 +1,12 @@
 -- Bulk load synthetic ecommerce data aiming for >= 1 GiB per table.
--- Run as: psql -v ON_ERROR_STOP=1 -d adsql_ecom -f load_1gb.sql
+-- Run as: psql -v ON_ERROR_STOP=1 -d datahive -f load_1gb_generate.sql
+-- (or -d adsql_ecom). Requires real TABLES in search_path — not views.
+--
+-- Tip: if DataGrip/schema browser is set to a non-public schema, either
+-- switch to public or run: SET search_path TO public;
 
 \timing on
+SET search_path TO public;
 SET synchronous_commit = off;
 SET maintenance_work_mem = '2GB';
 SET work_mem = '256MB';
