@@ -1,4 +1,4 @@
-# Ecommerce SQL challenges (intermediate & advanced)
+# Ecommerce SQL / PySpark challenges (intermediate & advanced)
 
 Practice against the live Postgres ecommerce schema on **vidvan**:
 
@@ -32,14 +32,22 @@ SET search_path TO public;
 |------|----------|
 | [01-intermediate-50.md](01-intermediate-50.md) | 50 intermediate challenges |
 | [02-advanced-50.md](02-advanced-50.md) | 50 advanced challenges |
-| [03-intermediate-50-solutions.md](03-intermediate-50-solutions.md) | Reference SQL for I-01…I-50 |
-| [04-advanced-50-solutions.md](04-advanced-50-solutions.md) | Reference SQL for A-01…A-50 |
+| [03-intermediate-50-solutions.md](03-intermediate-50-solutions.md) | Reference **SQL** for I-01…I-50 |
+| [04-advanced-50-solutions.md](04-advanced-50-solutions.md) | Reference **SQL** for A-01…A-50 |
+| [05-intermediate-50-pyspark-solutions.md](05-intermediate-50-pyspark-solutions.md) | Reference **PySpark** for I-01…I-50 |
+| [06-advanced-50-pyspark-solutions.md](06-advanced-50-pyspark-solutions.md) | Reference **PySpark** for A-01…A-50 |
 
-Each challenge has **Description**, **Prompt**, **Tables**, and **Skills**. Try the challenge first, then check the matching solution file.
+Each challenge has **Description**, **Prompt**, **Tables**, and **Skills**. Try the challenge first, then check SQL and/or PySpark solutions.
 
 ## How to practice
 
 1. Read **Description** then **Prompt**.
-2. Write SQL in DataGrip / `psql` against `datahive.public`.
-3. Compare with the solution query (equivalent formulations are OK).
-4. Freeze as-of dates as `DATE '2026-12-13'` when needed.
+2. Solve in SQL (`psql` / DataGrip) and/or PySpark (DataFrame API).
+3. Compare with the matching solution file (equivalent formulations are OK).
+4. Freeze as-of dates as `DATE '2026-12-13'` / `AS_OF = "2026-12-13"` when needed.
+
+### PySpark notes
+
+- Load tables over JDBC from `datahive` (see setup block in the PySpark solution files).
+- Add the Postgres JDBC driver, e.g. `--packages org.postgresql:postgresql:42.7.4`.
+- Prefer reading credentials from env / `.env` (`PGUSER`, `PGPASSWORD`) — never commit secrets.
