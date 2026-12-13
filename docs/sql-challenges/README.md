@@ -33,11 +33,20 @@ SET search_path TO public;
 | [01-intermediate-50.md](01-intermediate-50.md) | 50 intermediate challenges |
 | [02-advanced-50.md](02-advanced-50.md) | 50 advanced challenges |
 
+Each challenge has:
+
+| Field | Meaning |
+|-------|---------|
+| **Description** | Business context — why the query matters |
+| **Prompt** | Exact deliverable (columns, filters, ordering) |
+| **Tables** | Relations to use |
+| **Skills** | SQL techniques practiced |
+
 ## How to practice
 
-1. Read the prompt; note the **skills** tag.
+1. Read **Description** then **Prompt**.
 2. Write SQL in DataGrip / `psql` against `datahive.public`.
-3. Check row counts, NULLs, and edge cases (cancelled orders, nullable service FKs, multi-line `order_id`).
-4. Prefer set-based SQL; avoid row-by-row thinking.
+3. Check NULLs, cancelled orders, multi-line `order_id`, and as-of `DATE '2026-12-13'`.
+4. Prefer set-based SQL.
 
-Solutions are intentionally omitted so you struggle productively. Ask for a solution key later if you want one.
+Solutions are omitted by default — ask if you want a solution key.
