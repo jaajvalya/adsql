@@ -37,7 +37,7 @@ SET search_path TO public;
 | [05-intermediate-50-pyspark-solutions.md](05-intermediate-50-pyspark-solutions.md) | Reference **PySpark** for I-01…I-50 |
 | [06-advanced-50-pyspark-solutions.md](06-advanced-50-pyspark-solutions.md) | Reference **PySpark** for A-01…A-50 |
 
-Each challenge has **Description**, **Prompt**, **Tables**, and **Skills**. Try the challenge first, then check SQL and/or PySpark solutions.
+Each challenge has **Description**, **Question**, **Prompt**, **Tables**, and **Skills**. Try the challenge first, then check SQL and/or PySpark solutions.
 
 ## How to practice
 
